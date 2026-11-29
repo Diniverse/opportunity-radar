@@ -137,6 +137,9 @@ select{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:v
 .toast button{border:1.5px solid color-mix(in srgb,var(--surface) 35%,transparent);background:transparent;color:var(--surface);border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:700;cursor:pointer}
 .toast button:hover{background:color-mix(in srgb,var(--surface) 15%,transparent)}
 .toast .undo{border-color:var(--sun);color:var(--sun)}
+.tipbox{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow)}
+.tipbox span{font-size:13.5px;color:var(--muted)}
+.tipbox textarea{font:inherit;font-size:14px;width:100%;min-width:0;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--surface-2);color:var(--ink);resize:vertical}
 .empty{grid-column:1/-1;text-align:center;padding:48px 18px;border:2px dashed var(--line);border-radius:18px;color:var(--muted)}
 .empty b{display:block;font-family:var(--display);font-size:22px;color:var(--ink);margin-bottom:4px}
 footer{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
@@ -358,10 +361,10 @@ header.top .mark i{background:var(--sunlit);box-shadow:0 0 0 2px var(--dye)}
     </div>
     <div class="fgroup"><div class="flabel">What</div><div class="pills" id="fBand" role="group" aria-label="What"></div></div>
     <div class="fgroup"><div class="flabel">Where</div><div class="pills" id="fWorld" role="group" aria-label="Where"></div></div>
+    <div class="fgroup"><div class="flabel">Field</div><div class="pills" id="fDisc" role="group" aria-label="Field"></div></div>
     <details class="adv" id="adv">
       <summary><span>More filters</span><span class="badge" id="advCount" hidden></span></summary>
       <div class="advbody">
-        <div class="fgroup"><div class="flabel">Discipline</div><div class="pills" id="fDisc" role="group" aria-label="Discipline"></div></div>
         <div class="fgroup"><div class="flabel">Focus</div><div class="pills" id="fFocus" role="group" aria-label="Focus"></div></div>
         <div class="fgroup" id="gSector"><div class="flabel">Job sector</div><div class="pills" id="fSector" role="group" aria-label="Job sector"></div></div>
         <div class="toggles">
@@ -399,6 +402,12 @@ header.top .mark i{background:var(--sunlit);box-shadow:0 0 0 2px var(--dye)}
     <a class="linkbtn" href="https://diniverse.github.io/opportunity-radar/data/deadlines.ics" target="_blank" rel="noopener">Subscribe to all deadlines</a>
     <a class="linkbtn" id="kitLink" hidden href="https://claude.ai/artifact/XSiKkVqxyX6V8zBjDQTvyb" target="_blank" rel="noopener">My application kit</a>
   </footer>
+  <section class="tipbox" id="tipBox" hidden aria-label="Send a call to the Radar">
+    <b>Seen a call on Instagram or elsewhere?</b>
+    <span>Paste the link or the caption. Tomorrow's search checks it (free? eligible? deadline?) and adds it if it fits.</span>
+    <textarea id="tipText" rows="3" placeholder="Paste a link, an Instagram caption or the organiser's name"></textarea>
+    <div><button class="btn go" id="tipSend">Send to the Radar</button> <span id="tipNote" class="via"></span></div>
+  </section>
   <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 </div>
 
@@ -554,7 +563,7 @@ function render(){
   document.querySelectorAll(".tray[data-zoom]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.zoom===S.zoom));
   document.querySelectorAll(".mode").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===S.mode));
   renderBento();
-  {const n=S.disc.size+S.focus.size+S.sector.size+(S.entry?1:0)+(S.spons?1:0)+(S.closed?1:0)+(S.intl?0:1);$("advCount").hidden=!n;$("advCount").textContent=n+" on";}
+  {const n=S.focus.size+S.sector.size+(S.entry?1:0)+(S.spons?1:0)+(S.closed?1:0)+(S.intl?0:1);$("advCount").hidden=!n;$("advCount").textContent=n+" on";}
   $("cOpen").textContent=base.filter(reviewable).length;
   $("cSoon").textContent=base.filter(o=>{const d=days(o.deadline);return reviewable(o)&&d!==null&&d<=7}).length;
   $("cNew").textContent=base.filter(o=>o.found&&(days(o.found)??-99)>=-7).length;
@@ -643,6 +652,11 @@ $("tIntl").checked=S.intl;$("tIntl").addEventListener("change",e=>{S.intl=e.targ
 $("tClosed").addEventListener("change",e=>{S.closed=e.target.checked;render()});
 $("tSpons").addEventListener("change",e=>{S.spons=e.target.checked;render()});
 $("reset").addEventListener("click",()=>{Object.assign(S,{place:"",band:"",world:"all",disc:new Set(),focus:new Set(),sector:new Set(),spons:false,q:"",entry:false,closed:false,view:"active"});$("q").value="";$("tSpons").checked=false;$("tEntry").checked=false;$("tClosed").checked=false;saveUI();render()});
+$("tipSend").addEventListener("click",async()=>{
+  const v=$("tipText").value.trim();if(!v||!S.db){$("tipNote").textContent="Paste something first.";return}
+  try{await S.db.doc("tips/t"+Date.now()).set({text:v.slice(0,4000),at:new Date().toISOString(),done:false});$("tipText").value="";$("tipNote").textContent="Sent. It'll be checked in the next morning's run."}
+  catch(e){$("tipNote").textContent="That didn't send. Try again in a moment."}
+});
 $("icsBtn").addEventListener("click",()=>{
   const list=S.opps.filter(o=>["saved","applied"].includes(st(o.id))&&o.deadline&&days(o.deadline)>=0);
   if(!list.length){$("storeNote").textContent="Save something with a closing date first, then add it to your calendar.";return}
@@ -767,7 +781,7 @@ render();
 (async()=>{
   const db=window.claude?.use?await window.claude.use("db").catch(()=>null):null;
   if(db){
-    S.db=db;$("storeNote").textContent="Saved, Applied, Hidden and your hide reasons sync to your account, so the daily searches can learn from them.";$("icsBtn").hidden=true;$("kitLink").hidden=false;
+    S.db=db;$("storeNote").textContent="Saved, Applied, Hidden and your hide reasons sync to your account, so the daily searches can learn from them.";$("icsBtn").hidden=true;$("kitLink").hidden=false;$("tipBox").hidden=false;
     let meta=null;
     db.collection("opps").onSnapshot(s=>{load(s.docs.map(d=>({id:d.id,...d.data()})));stamp(meta)},()=>{$("lastRun").textContent="Couldn't load opportunities. Refresh to try again."});
     db.collection("status").onSnapshot(s=>{const m={},r={};s.docs.forEach(d=>{const x=d.data();if(x.state)m[d.id]=x.state;if(x.reason)r[d.id]=x.reason});S.status=m;S.reasons=r;render()},()=>{});
