@@ -1,0 +1,4251 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Opportunity Radar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Opportunity Radar deadlines
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2200-residency-switzerland-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: 2200 Residency 2027 for emerging artists (Flims / Furka Pa
+ ss)
+DESCRIPTION:2200 · Art & open calls · end of November round\; next round
+  end of May 2027 · https://2200.ch
+URL:https://2200.ch
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 2200 Residency 2027 for emerging artists (Flims /
+  Furka Pass)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:500-capp-street-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: 500 Capp Street Artist Open Call 2027 (exhibition + archiv
+ e residency)
+DESCRIPTION:500 Capp Street / David Ireland House · Art & open calls · P
+ acific time (8 hrs behind UK) · http://500cappstreet.org/opencall/
+URL:http://500cappstreet.org/opencall/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 500 Capp Street Artist Open Call 2027 (exhibition
+  + archive residency)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a4-chengdu-residency-2028@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: A4 Residency Art Center International Residency Fellowship
+  2028
+DESCRIPTION:A4 Art Museum · Art & open calls · https://www.a4artmuseum.c
+ om/en/a4-residencyartcenter/residing/latest-recruitment/
+URL:https://www.a4artmuseum.com/en/a4-residencyartcenter/residing/latest-r
+ ecruitment/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: A4 Residency Art Center International Residency F
+ ellowship 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aberdeen-ahrc-dla-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: AHRC Doctoral Landscape Award Studentships 2027
+DESCRIPTION:University of Aberdeen · PhDs & research · 12 noon GMT · ht
+ tps://www.abdn.ac.uk/pgrc/new-students/ahrc-dla/
+URL:https://www.abdn.ac.uk/pgrc/new-students/ahrc-dla/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: AHRC Doctoral Landscape Award Studentships 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ace-music-creators-growth-fund-r2-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Closes: Music Creators Growth Fund\, Round 2 (£10k–£20k for ar
+ tists\, producers and collectives)
+DESCRIPTION:Arts Council England · Funding & grants · Round 2 opens 6 Ja
+ n 2027\; decisions 29 Mar 2027 · https://www.bpi.co.uk/news/13342108
+URL:https://www.bpi.co.uk/news/13342108
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Music Creators Growth Fund\, Round 2 (£10k–£2
+ 0k for artists\, producers and collectives)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adaf-2027-its-alive@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: 23rd Athens Digital Arts Festival 2027 open call: "IT'S AL
+ IVE..."
+DESCRIPTION:Athens Digital Arts Festival (ADAF) · Calls for papers & fest
+ ivals · https://2027.adaf.gr/its-alive/
+URL:https://2027.adaf.gr/its-alive/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 23rd Athens Digital Arts Festival 2027 open call:
+  "IT'S ALIVE..."
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adkx-air-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: Adirondack Experience Artist-in-Residence 2027
+DESCRIPTION:Adirondack Experience (ADKX)\, The Museum on Blue Mountain Lak
+ e · Art & open calls · 5:00pm EST = 22:00 GMT\; residencies run June\, 
+ July\, August or September 2027 · https://www.theadkx.org/adirondack-exp
+ erience-artist-in-residence/
+URL:https://www.theadkx.org/adirondack-experience-artist-in-residence/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Adirondack Experience Artist-in-Residence 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:africa-rising-music-conference-2027-artists@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: Africa Rising Music Conference 2027: call for artists and 
+ speakers
+DESCRIPTION:Africa Rising Music Conference (ARMC) · Calls for papers & fe
+ stivals · Time not stated\; event 21-22 May 2027 at Constitution Hill ·
+  https://musicinafrica.net/magazine/open-call-2027-africa-rising-music-co
+ nference-artists-and-speakers/
+URL:https://musicinafrica.net/magazine/open-call-2027-africa-rising-music-
+ conference-artists-and-speakers/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Africa Rising Music Conference 2027: call for art
+ ists and speakers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:alternativa-film-festival-2027-africa-shorts@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Closes: Alternativa Film Festival 2027 open call (African shorts c
+ ompetition)
+DESCRIPTION:Alternativa Film Festival · Calls for papers & festivals · 1
+  Mar 2027\, 23:59 AoE (11:59 UK on 2 Mar) · https://alternativa.film/fes
+ tival/open-call-2027
+URL:https://alternativa.film/festival/open-call-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Alternativa Film Festival 2027 open call (African
+  shorts competition)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:am-journal-42-machine-intelligence-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: AM Journal of Art and Media Studies No. 42 (April 2027): c
+ all for papers on art and machine intelligence
+DESCRIPTION:Faculty of Media and Communications\, Belgrade · PhDs & resea
+ rch · Belgrade time (CET\, UTC+1): 23:00 UK on 10 Jan if midnight cut-of
+ f. · https://fmkjournals.fmk.edu.rs/index.php/AM/announcement/view/20
+URL:https://fmkjournals.fmk.edu.rs/index.php/AM/announcement/view/20
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: AM Journal of Art and Media Studies No. 42 (April
+  2027): call for papers on art and machine intelligence
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-light-festival-16@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Amsterdam Light Festival Edition 16 Open Call
+DESCRIPTION:Amsterdam Light Festival · Art & open calls · https://amster
+ damlightfestival.com/en/open-call/
+URL:https://amsterdamlightfestival.com/en/open-call/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Amsterdam Light Festival Edition 16 Open Call
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anf-kekere-storytellers-fund@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: Kekere Storytellers Fund
+DESCRIPTION:Africa No Filter · Funding & grants · Rolling until end of 2
+ 026 or until filled\; apply early · https://africanofilter.org/what-we-d
+ o/community/kekere-storytellers-fund/
+URL:https://africanofilter.org/what-we-do/community/kekere-storytellers-fu
+ nd/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Kekere Storytellers Fund
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:antennae-decay-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Antennae: The Journal of Nature in Visual Culture – 'DEC
+ AY' issue
+DESCRIPTION:Antennae · Calls for papers & festivals · proposal deadline\
+ ; time zone not stated · https://www.antennae.org.uk/submissions-1
+URL:https://www.antennae.org.uk/submissions-1
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Antennae: The Journal of Nature in Visual Culture
+  – 'DECAY' issue
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:anzja-open-issue-july-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: Australian and New Zealand Journal of Art: Open Issue (Jul
+ y 2027) call for papers
+DESCRIPTION:Art Association of Australia and New Zealand (AAANZ) · PhDs &
+  research · Australian time likely (AEST\, UTC+10): midnight 15 Jan ther
+ e is 14:00 UK on 15 Jan\, so submit by 14 Jan UK. · https://aaanz.info/j
+ ournals/anzja-call-for-papers/
+URL:https://aaanz.info/journals/anzja-call-for-papers/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Australian and New Zealand Journal of Art: Open I
+ ssue (July 2027) call for papers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aoyf-human-rights-photo-prize-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Closes: 7th AOYF Human Rights Photography Prize 2027
+DESCRIPTION:Act On Your Future Foundation / Centre de la photographie Gen
+ ève · Art & open calls · 23:59 Swiss time · https://www.actonyourfutu
+ re.org/prix-2027.html
+URL:https://www.actonyourfuture.org/prix-2027.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 7th AOYF Human Rights Photography Prize 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:apexart-international-open-call-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Closes: apexart International Open Call (2027–28 season)
+DESCRIPTION:apexart · Funding & grants · window opens 1 Feb 2027 · http
+ s://apexart.org/opencallsprocess.php
+URL:https://apexart.org/opencallsprocess.php
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: apexart International Open Call (2027–28 season
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:are-2027-artistic-research-exhibition@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Closes: ARE 2027: Artistic Research Exhibition open call
+DESCRIPTION:WIRE by FilmEU\, hosted by VŠMU (Academy of Performing Arts i
+ n Bratislava) · Calls for papers & festivals · https://www.ulusofona.pt
+ /en/news/are-2027-open-call
+URL:https://www.ulusofona.pt/en/news/are-2027-open-call
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: ARE 2027: Artistic Research Exhibition open call
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aries-dtp-coastal-marine-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Closes: ARIES NERC DTP PhD Studentships (October 2027): coastal\, 
+ estuarine & marine projects
+DESCRIPTION:ARIES Doctoral Training Partnership (UEA\, Plymouth\, Essex\, 
+ Kent and partners) · PhDs & research · 23:59 GMT (UK time) · https://w
+ ww.plymouth.ac.uk/student-life/your-studies/research-degrees/doctoral-tra
+ ining-partnerships/aries-doctoral-training-opportunities
+URL:https://www.plymouth.ac.uk/student-life/your-studies/research-degrees/
+ doctoral-training-partnerships/aries-doctoral-training-opportunities
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: ARIES NERC DTP PhD Studentships (October 2027): c
+ oastal\, estuarine & marine projects
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:arles-curatorial-research-grant-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Rencontres d'Arles Curatorial Research Grant 2027
+DESCRIPTION:Les Rencontres d'Arles · Funding & grants · https://www.renc
+ ontres-arles.com/fr/bourse-de-recherche-curatoriale-2027
+URL:https://www.rencontres-arles.com/fr/bourse-de-recherche-curatoriale-20
+ 27
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Rencontres d'Arles Curatorial Research Grant 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:articule-proposals-2027-28@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Closes: articule Call for Proposals 2027–2028 programming
+DESCRIPTION:articule (artist-run centre) · Art & open calls · 23:59 EST 
+ = 04:59 GMT on 15 Dec · https://www.articule.org/en/events/call-for-prop
+ osals-2027-2028
+URL:https://www.articule.org/en/events/call-for-proposals-2027-2028
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: articule Call for Proposals 2027–2028 programmi
+ ng
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:asri-biocreative-overflow-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Closes: ASRI Special Issue #35: 'Biocreative Overflow: Matter\, Co
+ nsciousness\, and Perception'
+DESCRIPTION:ASRI. Arte y Sociedad. Revista de Investigación (Universidad 
+ Rey Juan Carlos) · Calls for papers & festivals · Publication 31 Octobe
+ r 2027\; confirm the time zone (CET/CEST) on the call · https://revistaa
+ sri.com/en/announcement
+URL:https://revistaasri.com/en/announcement
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: ASRI Special Issue #35: 'Biocreative Overflow: Ma
+ tter\, Consciousness\, and Perception'
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:auckland-doctoral-scholarship-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Closes: University of Auckland Doctoral Scholarship (2027 rounds)
+DESCRIPTION:University of Auckland | Waipapa Taumata Rau · PhDs & researc
+ h · Apply for the programme by 1 Feb 2027 (NZDT\, roughly 31 Jan UK)\; l
+ ater rounds 1 May and 1 Aug 2027 · https://www.auckland.ac.nz/en/for/cur
+ rent-students/cs-scholarships-and-awards/doctoral-scholarships/university
+ -of-auckland-doctoral-scholarships.html
+URL:https://www.auckland.ac.nz/en/for/current-students/cs-scholarships-and
+ -awards/doctoral-scholarships/university-of-auckland-doctoral-scholarship
+ s.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: University of Auckland Doctoral Scholarship (2027
+  rounds)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:autograph-our-bodies-unruly@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Call for Photographs: Our Bodies that are Unruly
+DESCRIPTION:Autograph · Art & open calls · 10am GMT · https://autograph
+ .org.uk/blog/news/call-for-photographs-our-bodies-that-are-unruly/
+URL:https://autograph.org.uk/blog/news/call-for-photographs-our-bodies-tha
+ t-are-unruly/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Call for Photographs: Our Bodies that are Unruly
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barnsley-fc-media-executive-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Closes: Media Executive (Media & Social)
+DESCRIPTION:Barnsley FC · Graduate schemes & jobs · https://irecruit.efl
+ .com/vacancies/3525/media-executive-media--social.html
+URL:https://irecruit.efl.com/vacancies/3525/media-executive-media--social.
+ html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Media Executive (Media & Social)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbc-studios-nhu-trainee-researcher-africa-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Trainee Researcher\, Natural History Unit (new landmark se
+ ries on Africa)
+DESCRIPTION:BBC Studios (via Creative Access) · Graduate schemes & jobs 
+ · 23:59 UK time · https://opportunities.creativeaccess.org.uk/job/train
+ ee-researcher-48584
+URL:https://opportunities.creativeaccess.org.uk/job/trainee-researcher-485
+ 84
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Trainee Researcher\, Natural History Unit (new la
+ ndmark series on Africa)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbc-writers-open-call-2026-27@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: BBC Writers Open Call 2026–27 (Voices\, Scripted and Wri
+ ters' Access Group)
+DESCRIPTION:BBC Writers · Art & open calls · 12 noon UK time · https://
+ opportunitiesforyouth.org/2026/11/16/bbc-writers-open-call-2026-2027-subm
+ it-your-original-drama-or-comedy-drama-script-for-bbc-writing-development
+ -opportunities/
+URL:https://opportunitiesforyouth.org/2026/11/16/bbc-writers-open-call-202
+ 6-2027-submit-your-original-drama-or-comedy-drama-script-for-bbc-writing-
+ development-opportunities/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: BBC Writers Open Call 2026–27 (Voices\, Scripte
+ d and Writers' Access Group)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bcu-ahrc-dla-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Closes: AHRC Doctoral Landscape Awards (Sept 2027 entry)
+DESCRIPTION:Birmingham City University · PhDs & research · 12 noon UK ·
+  https://www.bcu.ac.uk/research/doctoral-landscape-awards
+URL:https://www.bcu.ac.uk/research/doctoral-landscape-awards
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: AHRC Doctoral Landscape Awards (Sept 2027 entry)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bdmg-project-assistant-collections-reimagined@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Closes: Project Assistant – Collections Reimagined (museum store
+ s development)
+DESCRIPTION:Bradford District Museums & Galleries · Graduate schemes & jo
+ bs · UK time\; confirm year on listing · https://www.museumdevelopmentn
+ orth.org.uk/bradford-and-district-museums-and-galleries-project-assistant
+ -collections-reimagined/
+URL:https://www.museumdevelopmentnorth.org.uk/bradford-and-district-museum
+ s-and-galleries-project-assistant-collections-reimagined/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Project Assistant – Collections Reimagined (mus
+ eum stores development)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beam-camp-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: 2027 Beam Camp Project Open Call
+DESCRIPTION:Beam Center · Art & open calls · https://virginiaagrootfound
+ ation.org/grants/
+URL:https://virginiaagrootfoundation.org/grants/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 2027 Beam Camp Project Open Call
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bernheim-air-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Bernheim Arboretum Artist in Residence 2027
+DESCRIPTION:Bernheim Arboretum and Research Forest · Art & open calls · 
+ midnight EST (05:00 GMT on 1 Dec) · https://bernheim.org/news/call-for-2
+ 027-artist-in-residence/
+URL:https://bernheim.org/news/call-for-2027-artist-in-residence/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Bernheim Arboretum Artist in Residence 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beyond-the-blue-planet-symposium-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: CFP: Beyond the Blue Planet – Outer Space\, Inner Space\
+ , and Extraterrestrial Oceans (online symposium)
+DESCRIPTION:Haunted Shores Research Network · Calls for papers & festival
+ s · https://call-for-papers.sas.upenn.edu/node/107551
+URL:https://call-for-papers.sas.upenn.edu/node/107551
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: CFP: Beyond the Blue Planet – Outer Space\, Inn
+ er Space\, and Extraterrestrial Oceans (online symposium)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bibliothek-andreas-zust-residency-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: Bibliothek Andreas Züst Studio Residency Stipend 2027 (du
+ os & collectives)
+DESCRIPTION:Bibliothek Andreas Züst · Art & open calls · CET (UK = 1 ho
+ ur earlier)\; results by 31 Jan 2027 · http://bibliothekandreaszuest.net
+ /en/residency/
+URL:http://bibliothekandreaszuest.net/en/residency/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Bibliothek Andreas Züst Studio Residency Stipend
+  2027 (duos & collectives)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bienalsur-2027-open-call@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: BIENALSUR 6th Edition Open Call (2027)
+DESCRIPTION:BIENALSUR / Universidad Nacional de Tres de Febrero · Art & o
+ pen calls · https://bienalsur.org/es/page/convocatoria-abierta
+URL:https://bienalsur.org/es/page/convocatoria-abierta
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: BIENALSUR 6th Edition Open Call (2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:binario-gnration-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Closes: binário 2027: art & technology performance open call
+DESCRIPTION:gnration (Braga) × Teatro das Figuras (Faro) · Creative tech
+  & XR · https://www.gnration.pt/event/2026/binario-opencall/
+URL:https://www.gnration.pt/event/2026/binario-opencall/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: binário 2027: art & technology performance open 
+ call
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:biscuit-gallery-grid-next-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Closes: grid next: 2027 Emerging Artists Showcase
+DESCRIPTION:biscuit gallery with THEO (Seoul) · Art & open calls · No ti
+ me or time zone given\; treat it as Japan time (JST\, 9 hours ahead of UK
+  time) and submit by 30 Jan UK time · https://biscuitgallery.com/gridnex
+ t-2027/?lang=en
+URL:https://biscuitgallery.com/gridnext-2027/?lang=en
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: grid next: 2027 Emerging Artists Showcase
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:blast-theory-artists-assistant-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Closes: Artists' Assistant
+DESCRIPTION:Blast Theory · Graduate schemes & jobs · 09:00 UK time (stri
+ ct)\; studio closed 18 Dec-5 Jan · https://opportunities.creativeaccess.
+ org.uk/job/artists-assistant-48909
+URL:https://opportunities.creativeaccess.org.uk/job/artists-assistant-4890
+ 9
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Artists' Assistant
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-cross-social-media-officer-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Closes: Social Media Officer
+DESCRIPTION:Blue Cross · Graduate schemes & jobs · https://jobs.bluecros
+ s.org.uk/postings/0fc005ee-cdb2-4fa9-8d02-774405d2b1de
+URL:https://jobs.bluecross.org.uk/postings/0fc005ee-cdb2-4fa9-8d02-774405d
+ 2b1de
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Social Media Officer
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bristol-cdt-practice-oriented-ai-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Closes: UKRI CDT in Practice-Oriented AI\, Sept 2027 entry (Round 
+ 2)
+DESCRIPTION:University of Bristol · PhDs & research · Final round 14 May
+  2027 · https://www.bristol.ac.uk/cdt/practice-oriented-ai/funding
+URL:https://www.bristol.ac.uk/cdt/practice-oriented-ai/funding
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: UKRI CDT in Practice-Oriented AI\, Sept 2027 entr
+ y (Round 2)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:caine-prize-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Closes: AKO Caine Prize for African Writing 2027
+DESCRIPTION:The Caine Prize for African Writing · Art & open calls · 12:
+ 00 GMT · https://www.caineprize.com/submissions
+URL:https://www.caineprize.com/submissions
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: AKO Caine Prize for African Writing 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cairdeas-kinship-residency-ullapool-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Closes: Càirdeas / The Kinship Residency 2027 (BPOC artists)
+DESCRIPTION:An Talla Solais with Afro Art Lab · Art & open calls · midni
+ ght\; residency Jan\, Feb or Mar 2027 · https://www.antallasolais.org/op
+ encall
+URL:https://www.antallasolais.org/opencall
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Càirdeas / The Kinship Residency 2027 (BPOC arti
+ sts)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cambridge-chia-phd-gates-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Closes: PhD in Human-Inspired AI (CHIA)\, with Gates Cambridge or 
+ other Cambridge funding
+DESCRIPTION:University of Cambridge\, Centre for Human-Inspired AI · PhDs
+  & research · Application and course funding deadline 8 Dec 2026 for an 
+ October 2027 start. · https://www.postgraduate.study.cam.ac.uk/courses/d
+ irectory/iethpdhii
+URL:https://www.postgraduate.study.cam.ac.uk/courses/directory/iethpdhii
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD in Human-Inspired AI (CHIA)\, with Gates Camb
+ ridge or other Cambridge funding
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:channel-4-channel-assistant-youtube-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Channel Assistant (YouTube)
+DESCRIPTION:Channel 4 · Graduate schemes & jobs · https://4people.my.sal
+ esforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN2882&portal=4+Jo
+ bs
+URL:https://4people.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vac
+ ancyNo=VN2882&portal=4+Jobs
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Channel Assistant (YouTube)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:charles-allis-air-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Closes: Charles Allis Art Museum Artist in Residence 2027
+DESCRIPTION:Villa Terrace & Charles Allis Museums · Art & open calls · 4
+  Dec 2026\, no time given (CT\, UK is 6 hours ahead) · https://www.charl
+ esallis.org/learn_about/artist_in_residence_/
+URL:https://www.charlesallis.org/learn_about/artist_in_residence_/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Charles Allis Art Museum Artist in Residence 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cityu-scm-hkpfs-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: School of Creative Media PhD via Hong Kong PhD Fellowship 
+ Scheme 2027/28
+DESCRIPTION:City University of Hong Kong (SCM) · PhDs & research · https
+ ://www.cityu.edu.hk/cc/programmes/research-degree-programmes/hong-kong-ph
+ d-fellowship-scheme
+URL:https://www.cityu.edu.hk/cc/programmes/research-degree-programmes/hong
+ -kong-phd-fellowship-scheme
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: School of Creative Media PhD via Hong Kong PhD Fe
+ llowship Scheme 2027/28
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clab-future-vision-lab-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Closes: FUTURE VISION LAB 2027 Open Call (dome works)
+DESCRIPTION:C-LAB\, Taiwan Contemporary Culture Lab · Creative tech & XR 
+ · https://clab.org.tw/en/news/future-vision-lab-2027-open-call-starts-no
+ w
+URL:https://clab.org.tw/en/news/future-vision-lab-2027-open-call-starts-no
+ w
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: FUTURE VISION LAB 2027 Open Call (dome works)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnn-london-video-internships-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Closes: Digital Video\, Features Video Editor and Style internship
+ s
+DESCRIPTION:CNN London (Warner Bros. Discovery) · Graduate schemes & jobs
+  · https://careers.wbd.com/global/en/job/R000110074/CNN-London-Digital-V
+ ideo-Intern
+URL:https://careers.wbd.com/global/en/job/R000110074/CNN-London-Digital-Vi
+ deo-Intern
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Digital Video\, Features Video Editor and Style i
+ nternships
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:collective-encounters-participation-producer@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Closes: Participation Producer
+DESCRIPTION:Collective Encounters · Graduate schemes & jobs · UK time\; 
+ confirm in job pack · https://collective-encounters.org.uk/recruitment
+URL:https://collective-encounters.org.uk/recruitment
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Participation Producer
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:contrapuntal-disappearances-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Disappearances – Call for Pitches (reportage\, visual es
+ says\, artistic features)
+DESCRIPTION:The Contrapuntal · Art & open calls · time zone not stated\;
+  assume UK end of day · https://thecontrapuntal.com/disappearances-call-
+ for-submissions/
+URL:https://thecontrapuntal.com/disappearances-call-for-submissions/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Disappearances – Call for Pitches (reportage\, 
+ visual essays\, artistic features)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:costar-ai-for-creativity-pilot-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Closes: CoSTAR AI for Creativity Pilot Call
+DESCRIPTION:CoSTAR Network (Royal Holloway / UKRI) · Studio & startup sup
+ port · Opened 2 Nov 2026 and closes 13 Jan 2027\, 13:00 GMT. Outcomes wi
+ thin 10 weeks. · https://www.costarnetwork.co.uk/calls/costar-ai-for-cre
+ ativity-pilot-call
+URL:https://www.costarnetwork.co.uk/calls/costar-ai-for-creativity-pilot-c
+ all
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: CoSTAR AI for Creativity Pilot Call
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:costar-creative-intelligence-award@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Closes: The Creative Intelligence Award
+DESCRIPTION:CoSTAR · Studio & startup support · 14:00 GMT · https://www
+ .costarnetwork.co.uk/calls/the-creative-intelligence-award
+URL:https://www.costarnetwork.co.uk/calls/the-creative-intelligence-award
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: The Creative Intelligence Award
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cove-park-awarded-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: Cove Park Awarded Residencies 2027–28
+DESCRIPTION:Cove Park · Art & open calls · https://on-the-move.org/news/
+ cove-park-residency-2027-2028-artists-scotland-uk-central-and-south-ameri
+ ca-and-diasporas-uk
+URL:https://on-the-move.org/news/cove-park-residency-2027-2028-artists-sco
+ tland-uk-central-and-south-america-and-diasporas-uk
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Cove Park Awarded Residencies 2027–28
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:createch-icure-discover-jan-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Closes: CreaTech ICURe Discover (January 2027 cohort)
+DESCRIPTION:Innovate UK Business Connect (delivered by The Helix Way) · S
+ tudio & startup support · 23:59 UK time\; bootcamp 19-20 Jan 2027 · htt
+ ps://iuk-business-connect.org.uk/?p=139756
+URL:https://iuk-business-connect.org.uk/?p=139756
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: CreaTech ICURe Discover (January 2027 cohort)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cuhk-hkpfs-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Hong Kong PhD Fellowship Scheme 2027-28 at CUHK
+DESCRIPTION:The Chinese University of Hong Kong / RGC · PhDs & research 
+ · 11:59pm HKT = 15:59 GMT on 1 Dec · https://www.gs.cuhk.edu.hk/hkpfs
+URL:https://www.gs.cuhk.edu.hk/hkpfs
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Hong Kong PhD Fellowship Scheme 2027-28 at CUHK
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:daad-berlin-2028-sound-film@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: DAAD Artists-in-Berlin Program 2028 (music & sound\, film)
+DESCRIPTION:DAAD Artists-in-Berlin Program · Art & open calls · 23:59 CE
+ T = 22:59 UK · https://www.berliner-kuenstlerprogramm.de/en/application/
+URL:https://www.berliner-kuenstlerprogramm.de/en/application/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: DAAD Artists-in-Berlin Program 2028 (music & soun
+ d\, film)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:daiwa-small-grants-mar-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Closes: Daiwa Foundation Small Grants (March 2027 round)
+DESCRIPTION:Daiwa Anglo-Japanese Foundation · Funding & grants · https:/
+ /dajf.org.uk/grants-awards-and-prizes/daiwa-foundation-small-grants
+URL:https://dajf.org.uk/grants-awards-and-prizes/daiwa-foundation-small-gr
+ ants
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Daiwa Foundation Small Grants (March 2027 round)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:durham-lcal-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Closes: Leverhulme Centre for Algorithmic Life PhD Studentships (O
+ ctober 2027)
+DESCRIPTION:Durham University – Leverhulme Centre for Algorithmic Life 
+ · PhDs & research · 4pm UK time\; interviews Feb–early Mar 2027 · ht
+ tps://leverhulmecal.webspace.durham.ac.uk/leverhulme-centre-for-algorithm
+ ic-life/funded-phds/
+URL:https://leverhulmecal.webspace.durham.ac.uk/leverhulme-centre-for-algo
+ rithmic-life/funded-phds/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Leverhulme Centre for Algorithmic Life PhD Studen
+ tships (October 2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:durham-transformative-humanities-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: Transformative Humanities PhD Studentships 2027
+DESCRIPTION:Durham University · PhDs & research · noon UK time · https:
+ //www.durham.ac.uk/departments/academic/arts-humanities/study/postgraduat
+ e-funding/phd-studentships-in-transformative-humanities/
+URL:https://www.durham.ac.uk/departments/academic/arts-humanities/study/po
+ stgraduate-funding/phd-studentships-in-transformative-humanities/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Transformative Humanities PhD Studentships 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:earth-photo-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Closes: Earth Photo 2027 open call (photography and moving image)
+DESCRIPTION:Earth Photo with the Royal Geographical Society (with IBG) · 
+ Art & open calls · confirm on entry page · https://www.earthphoto.world
+ /
+URL:https://www.earthphoto.world/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Earth Photo 2027 open call (photography and movin
+ g image)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecf-erasmus-creative-research-fellowship-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Creative Research Fellowship: ERASMUS and European Belongi
+ ng
+DESCRIPTION:European Cultural Foundation · Art & open calls · 17:00 CET 
+ (16:00 GMT) · https://culturalfoundation.eu/open-calls/erasmus-fellowshi
+ p-call/
+URL:https://culturalfoundation.eu/open-calls/erasmus-fellowship-call/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Creative Research Fellowship: ERASMUS and Europea
+ n Belonging
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ehin-art-science-residencies-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: European Hybrid Intelligence Network: 6 art-science reside
+ ncies 2027
+DESCRIPTION:EHIN (ZKM\, LABoral\, Kersnikova\, Kontejner\, Gluon\, CPN) ·
+  Art & open calls · Extended\; 23:59 CET = 22:59 UK\; info session 1 Dec
+  · https://europeanhybridintelligencenetwork.eu/open-call/
+URL:https://europeanhybridintelligencenetwork.eu/open-call/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: European Hybrid Intelligence Network: 6 art-scien
+ ce residencies 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eit-catalyse-neb-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: EIT Community New European Bauhaus: Catalyse NEB 2027 star
+ t-up grants
+DESCRIPTION:EIT Community (Climate-KIC\, EIT Food\, EIT Urban Mobility) ·
+  Studio & startup support · 17:00 CET = 16:00 UK · https://iuk-business
+ -connect.org.uk/opportunities/eit-community-new-european-bauhaus-2027-cat
+ alyse-neb/
+URL:https://iuk-business-connect.org.uk/opportunities/eit-community-new-eu
+ ropean-bauhaus-2027-catalyse-neb/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: EIT Community New European Bauhaus: Catalyse NEB 
+ 2027 start-up grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:emaf-2027-call@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: European Media Art Festival 2027: Call for Entries
+DESCRIPTION:EMAF Osnabrück · Calls for papers & festivals · https://ema
+ f.filmchief.com/entry-forms
+URL:https://emaf.filmchief.com/entry-forms
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: European Media Art Festival 2027: Call for Entrie
+ s
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:emmanuel-college-residency-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Closes: Emmanuel College Artist Residency 2027 (Photography strand
+ )
+DESCRIPTION:Emmanuel College · Art & open calls · https://www.ecartistre
+ sidency.com/apply
+URL:https://www.ecartistresidency.com/apply
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Emmanuel College Artist Residency 2027 (Photograp
+ hy strand)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esa-ba-arctic-security-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Closes: ESA Business Applications: Arctic Region\, Security & Crit
+ ical Protection (UKSA co-funded)
+DESCRIPTION:European Space Agency / UK Space Agency · Studio & startup su
+ pport · 16:00 UK · https://business.esa.int/funding/call-for-proposals-
+ non-competitive/arctic-region-security-and-critical-protection
+URL:https://business.esa.int/funding/call-for-proposals-non-competitive/ar
+ ctic-region-security-and-critical-protection
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: ESA Business Applications: Arctic Region\, Securi
+ ty & Critical Protection (UKSA co-funded)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esa-eo-excellence-award-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Closes: Earth Observation Excellence Award 2027
+DESCRIPTION:European Space Agency (ESA) · Funding & grants · confirm tim
+ e zone on ESA call page (likely CET\, 1 hour ahead of UK) · https://oppo
+ rtunitydesk.org/2026/11/24/earth-observation-excellence-award-2027/
+URL:https://opportunitydesk.org/2026/11/24/earth-observation-excellence-aw
+ ard-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Earth Observation Excellence Award 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:esa-xr-hackathon-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Closes: ESA XR Hackathon 2027
+DESCRIPTION:European Space Agency\, Extended Reality Competence Centre · 
+ Creative tech & XR · https://xr.esa.int/hackathon
+URL:https://xr.esa.int/hackathon
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: ESA XR Hackathon 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-arctic-permafrost-sar-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Closes: PhD: Multi-mission satellite radar for monitoring permafro
+ st degradation and erosion in a changing Arctic
+DESCRIPTION:University of Exeter\, Earth and Environmental Sciences · PhD
+ s & research · https://jobs.ac.uk/job/DTL075/phd-studentship-advancing-m
+ ulti-mission-satellite-radar-for-monitoring-permafrost-degradation-and-er
+ osion-in-a-changing-arctic
+URL:https://jobs.ac.uk/job/DTL075/phd-studentship-advancing-multi-mission-
+ satellite-radar-for-monitoring-permafrost-degradation-and-erosion-in-a-ch
+ anging-arctic
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD: Multi-mission satellite radar for monitoring
+  permafrost degradation and erosion in a changing Arctic
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-gw4-insar-soil-moisture-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Closes: NERC GW4+ DTP PhD: Exploiting InSAR Loop Closure for Monit
+ oring Soil Moisture and Vegetation Dynamics
+DESCRIPTION:University of Exeter / NERC GW4+ DTP (industry partner SatSens
+ e Ltd) · PhDs & research · 23:59 GMT · https://www.exeter.ac.uk/study/
+ funding/award/?id=6058
+URL:https://www.exeter.ac.uk/study/funding/award/?id=6058
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: NERC GW4+ DTP PhD: Exploiting InSAR Loop Closure 
+ for Monitoring Soil Moisture and Vegetation Dynamics
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-hass-intl-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Closes: HASS International Student PhD Studentships 2027 (ref 6031
+ )
+DESCRIPTION:University of Exeter · PhDs & research · https://www.exeter.
+ ac.uk/study/funding/award/?id=6031
+URL:https://www.exeter.ac.uk/study/funding/award/?id=6031
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: HASS International Student PhD Studentships 2027 
+ (ref 6031)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exeter-surfing-ocean-observation-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Closes: PhD Studentship: Sensing the Ocean Through Surfing – A N
+ ew Wave in Ocean Observation
+DESCRIPTION:University of Exeter (Penryn Campus\, Cornwall) · PhDs & rese
+ arch · UK time (GMT) · https://www.jobs.ac.uk/job/DTL081/phd-studentshi
+ p-sensing-the-ocean-through-surfing-a-new-wave-in-ocean-observation
+URL:https://www.jobs.ac.uk/job/DTL081/phd-studentship-sensing-the-ocean-th
+ rough-surfing-a-new-wave-in-ocean-observation
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD Studentship: Sensing the Ocean Through Surfin
+ g – A New Wave in Ocean Observation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fca-ddat-graduate-programme-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: 2027 Data\, Digital & Technology Graduate Programme
+DESCRIPTION:Financial Conduct Authority · Graduate schemes & jobs · http
+ s://goodwork.london/find-jobs/post/2027-data-digital-technology-graduate-
+ programme-london-financial-conduct-authority-82761
+URL:https://goodwork.london/find-jobs/post/2027-data-digital-technology-gr
+ aduate-programme-london-financial-conduct-authority-82761
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 2027 Data\, Digital & Technology Graduate Program
+ me
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:folger-artistic-research-fellowship-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: Artistic Research Fellowships 2027-28
+DESCRIPTION:Folger Institute\, Folger Shakespeare Library · PhDs & resear
+ ch · 11:59pm ET (04:59 GMT on 16 Jan\, UK time) · https://www.folger.ed
+ u/research/the-folger-institute/fellowships/apply-for-a-fellowship/artist
+ ic-research-fellowships/
+URL:https://www.folger.edu/research/the-folger-institute/fellowships/apply
+ -for-a-fellowship/artistic-research-fellowships/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Artistic Research Fellowships 2027-28
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forum-plus-solidarity-imagination-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: FORUM+ call for contributions: 'Solidarity as a form of im
+ agination' (artistic research dossier)
+DESCRIPTION:FORUM+ (journal for research and arts) · Calls for papers & f
+ estivals · https://forum-online.be/en/call-for-contributions
+URL:https://forum-online.be/en/call-for-contributions
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: FORUM+ call for contributions: 'Solidarity as a f
+ orm of imagination' (artistic research dossier)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:frankfurt-moves-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Frankfurt Moves! Residency 2027 for emerging performing ar
+ tists
+DESCRIPTION:Frankfurt LAB · Art & open calls · https://frankfurt-lab.de/
+ en/frankfurt-moves-stipend-for-international-performing-artists/
+URL:https://frankfurt-lab.de/en/frankfurt-moves-stipend-for-international-
+ performing-artists/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Frankfurt Moves! Residency 2027 for emerging perf
+ orming artists
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:frieze-new-writers-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Closes: Frieze New Writers Programme 2027
+DESCRIPTION:Frieze · Art & open calls · 11:59pm GMT · https://www.friez
+ e.com/article/apply-2027-frieze-new-writers-programme-london-uk
+URL:https://www.frieze.com/article/apply-2027-frieze-new-writers-programme
+ -london-uk
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Frieze New Writers Programme 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:frontline-trainee-social-worker-wakefield-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Closes: Trainee Social Worker (Approach Social Work) – Castlefor
+ d\, Wakefield and nearby
+DESCRIPTION:Frontline · Graduate schemes & jobs · https://www.charityjob
+ .co.uk/jobs/frontline/trainee-social-worker/1089650
+URL:https://www.charityjob.co.uk/jobs/frontline/trainee-social-worker/1089
+ 650
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Trainee Social Worker (Approach Social Work) – 
+ Castleford\, Wakefield and nearby
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fstop-magazine-141-abstraction@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: F-Stop Magazine Issue #141: Abstraction
+DESCRIPTION:F-Stop Magazine · Art & open calls · https://fstopmagazine.c
+ om/submissions.html
+URL:https://fstopmagazine.com/submissions.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: F-Stop Magazine Issue #141: Abstraction
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:future-worlds-prize-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Closes: Future Worlds Prize 2027 for Fantasy & Science Fiction Wri
+ ters of Colour
+DESCRIPTION:Future Worlds Prize CIC · Funding & grants · 23:59 GMT\, Sun
+ day 7 February 2027 · https://www.futureworldsprize.co.uk/
+URL:https://www.futureworldsprize.co.uk/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Future Worlds Prize 2027 for Fantasy & Science Fi
+ ction Writers of Colour
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gb-sasakawa-small-grants-dec-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: Great Britain Sasakawa Foundation Small Grants (UK office\
+ , December round)
+DESCRIPTION:Great Britain Sasakawa Foundation · Funding & grants · UK of
+ fice round\; decision in March. Later UK rounds: 31 Mar and 15 Sep · htt
+ ps://www.gbsf.org.uk/grants/small-grants/
+URL:https://www.gbsf.org.uk/grants/small-grants/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Great Britain Sasakawa Foundation Small Grants (U
+ K office\, December round)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:george-town-festival-2027-open-call@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: George Town Festival 2027 International Open Call
+DESCRIPTION:George Town World Heritage Incorporated · Calls for papers & 
+ festivals · 31 Dec 2026 (if Malaysia time\, 16:00 UK) · https://gtwhi.c
+ om.my/george-town-festival/
+URL:https://gtwhi.com.my/george-town-festival/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: George Town Festival 2027 International Open Call
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:glasgow-ahrc-dla-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: AHRC Doctoral Landscape Awards 2027\, College of Arts & Hu
+ manities
+DESCRIPTION:University of Glasgow · PhDs & research · 12:00 GMT · https
+ ://www.gla.ac.uk/colleges/arts/graduateschool/fundingopportunities/doctor
+ alscholarships/
+URL:https://www.gla.ac.uk/colleges/arts/graduateschool/fundingopportunitie
+ s/doctoralscholarships/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: AHRC Doctoral Landscape Awards 2027\, College of 
+ Arts & Humanities
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:glasgow-computing-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Closes: PhD Studentships 2027 – Computing Science
+DESCRIPTION:University of Glasgow · PhDs & research · https://www.gla.ac
+ .uk/schools/computing/postgraduateresearch/prospectivestudents/phd-projec
+ ts/
+URL:https://www.gla.ac.uk/schools/computing/postgraduateresearch/prospecti
+ vestudents/phd-projects/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD Studentships 2027 – Computing Science
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gleam-2027-light-art-rfp@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Closes: GLEAM 2027 Request for Proposals: large-scale light-based 
+ artworks
+DESCRIPTION:Olbrich Botanical Gardens · Creative tech & XR · 11:59pm CST
+  (05:59 GMT on 7 Jan) · https://www.olbrichgleam.org/submit-a-proposal
+URL:https://www.olbrichgleam.org/submit-a-proposal
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: GLEAM 2027 Request for Proposals: large-scale lig
+ ht-based artworks
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:glow-wild-kew-wakehurst-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Glow Wild light trail artist commissions ("Out of this wor
+ ld")
+DESCRIPTION:Royal Botanic Gardens\, Kew (Wakehurst) · Creative tech & XR 
+ · 11.59pm\, 30 Nov 2026 · https://www.artsjobs.org.uk/jobs/search/85331
+URL:https://www.artsjobs.org.uk/jobs/search/85331
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Glow Wild light trail artist commissions ("Out of
+  this world")
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grain-young-photographers-commission-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: National Open Call – Young Photographers (£2\,000 commi
+ ssion)
+DESCRIPTION:GRAIN Projects · Art & open calls · 12 noon UK · https://gr
+ ainphotographyhub.co.uk/portfolio-type/national-open-call-young-photograp
+ hers/
+URL:https://grainphotographyhub.co.uk/portfolio-type/national-open-call-yo
+ ung-photographers/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: National Open Call – Young Photographers (£2\,
+ 000 commission)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:graphcore-grad-ux-engineer-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Closes: Graduate UX Engineer 2027
+DESCRIPTION:Graphcore · Graduate schemes & jobs · https://www.jointheint
+ ake.com/graduate-schemes/software-engineering
+URL:https://www.jointheintake.com/graduate-schemes/software-engineering
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Graduate UX Engineer 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hias-fellowships-2028-29@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Closes: HIAS Fellowships 2028–2029 (artists and cultural profess
+ ionals)
+DESCRIPTION:Hamburg Institute for Advanced Study · PhDs & research · 23:
+ 59 CET = 22:59 UK\; fellowship 3–9 months Oct 2028–Jun 2029 · https:
+ //hias-hamburg.de/en/fellowship/application/
+URL:https://hias-hamburg.de/en/fellowship/application/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: HIAS Fellowships 2028–2029 (artists and cultura
+ l professionals)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hkpfs-hkbu-ava-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Hong Kong PhD Fellowship Scheme 2027/28 – HKBU Academy o
+ f Visual Arts (practice-led PhD)
+DESCRIPTION:Research Grants Council HK / Hong Kong Baptist University · P
+ hDs & research · 12:00 noon HK time (04:00 UK) · https://ava.hkbu.edu.h
+ k/en/events/hkpfs_ava_2027
+URL:https://ava.hkbu.edu.hk/en/events/hkpfs_ava_2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Hong Kong PhD Fellowship Scheme 2027/28 – HKBU 
+ Academy of Visual Arts (practice-led PhD)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:horizons-sancy-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Horizons 2027 "Arts-Nature": ephemeral public artworks in 
+ the Sancy massif
+DESCRIPTION:Office de Tourisme du Sancy · Art & open calls · 08:00 UTC (
+ 08:00 UK) · https://horizons.wiin.io/en/applications/horizons-2027
+URL:https://horizons.wiin.io/en/applications/horizons-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Horizons 2027 "Arts-Nature": ephemeral public art
+ works in the Sancy massif
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hull-east-riding-trust-grants-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Closes: Hull & East Riding Trust grants for local charitable group
+ s
+DESCRIPTION:Hull and East Riding Trust · Studio & startup support · twic
+ e yearly: 20 Apr and 20 Oct · https://hullandeastridingtrust.org.uk/appl
+ y
+URL:https://hullandeastridingtrust.org.uk/apply
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Hull & East Riding Trust grants for local charita
+ ble groups
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hull-grants-to-arts-round2-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Grants to Arts Project Fund\, Round 2
+DESCRIPTION:Hull City Council · Funding & grants · https://www.hull.gov.
+ uk/arts/arts-grants
+URL:https://www.hull.gov.uk/arts/arts-grants
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Grants to Arts Project Fund\, Round 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hull-white-rose-esrc-dtp-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Closes: ESRC White Rose DTP Studentships 2027/28 (Hull & Leeds)
+DESCRIPTION:White Rose DTP / University of Hull · PhDs & research · Hull
+  16 Dec 17:00\; Leeds 20 Jan 2027 · https://www.hull.ac.uk/study/postgra
+ duate-research/fees-and-funding/scholarships-and-awards/white-rose-doctor
+ al-training-partnership
+URL:https://www.hull.ac.uk/study/postgraduate-research/fees-and-funding/sc
+ holarships-and-awards/white-rose-doctoral-training-partnership
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: ESRC White Rose DTP Studentships 2027/28 (Hull & 
+ Leeds)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:humboldt-residency-oceanic-horizons-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Closes: Humboldt Residency Programme 2027: Oceanic Horizons
+DESCRIPTION:Alexander von Humboldt Foundation · Art & open calls · https
+ ://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-re
+ sidency-programme/humboldt-residency-programme-call-for-applications
+URL:https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/hum
+ boldt-residency-programme/humboldt-residency-programme-call-for-applicati
+ ons
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Humboldt Residency Programme 2027: Oceanic Horizo
+ ns
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ias-ceu-artist-residence-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: IAS CEU Artist in Residence Fellowship 2027/28
+DESCRIPTION:Institute for Advanced Study\, Central European University · 
+ Art & open calls · 30 Nov 2026 (past cycles midnight CET\; submit by 22:
+ 59 GMT on 29 Nov to be safe) · https://ias.ceu.edu/artist-residence-fell
+ owship
+URL:https://ias.ceu.edu/artist-residence-fellowship
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: IAS CEU Artist in Residence Fellowship 2027/28
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:idea-vila-damer-prize-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: IDEA – Vila d'Amer International Visual Arts Prize (1st 
+ edition)
+DESCRIPTION:IDEA Associació Cultural · Art & open calls · https://www.i
+ deagc.com/en/idea-mundoarti/
+URL:https://www.ideagc.com/en/idea-mundoarti/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: IDEA – Vila d'Amer International Visual Arts Pr
+ ize (1st edition)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:idensitat-huarte-transversal-aesthetics-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Transversal Aesthetics 2027: research and production resid
+ encies (Arga and Besòs rivers)
+DESCRIPTION:Centro Huarte and IDENSITAT · Art & open calls · https://on-
+ the-move.org/news/idensitatcentro-huarte-transversal-aesthetics-2027-rese
+ arch-and-production-residencies-spain
+URL:https://on-the-move.org/news/idensitatcentro-huarte-transversal-aesthe
+ tics-2027-research-and-production-residencies-spain
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Transversal Aesthetics 2027: research and product
+ ion residencies (Arga and Besòs rivers)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ihram-indigenous-myths-resistance-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: IHRAM Press Q2 2027: Indigenous Voices and Cultural Myths 
+ for Resistance
+DESCRIPTION:Human Rights Art Movement (IHRAM Press) · Art & open calls ·
+  time zone not stated · https://humanrightsartmovement.org/ihram-submiss
+ ions
+URL:https://humanrightsartmovement.org/ihram-submissions
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: IHRAM Press Q2 2027: Indigenous Voices and Cultur
+ al Myths for Resistance
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:imperial-presidents-phd-2027-round2@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Closes: President's PhD Scholarships 2027-28 (Round 2)
+DESCRIPTION:Imperial College London · PhDs & research · Central round 2 
+ closes 11 Jan 2027\, but departmental deadlines can come earlier\, so che
+ ck with the department. A final round closes 1 March 2027. · https://www
+ .imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-schol
+ arships/presidents-phd/
+URL:https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctora
+ l/grants-scholarships/presidents-phd/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: President's PhD Scholarships 2027-28 (Round 2)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:interwoven-textile-residencies-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: Interwoven Residencies in Early European Textiles 2027
+DESCRIPTION:Fabrica\, Le Shed / Association Cybèle\, Cow House Studios ·
+  Art & open calls · 12 noon UK · https://fabrica.org.uk/open-calls/inte
+ rwoven-artist-residencies-open-call-for-artists
+URL:https://fabrica.org.uk/open-calls/interwoven-artist-residencies-open-c
+ all-for-artists
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Interwoven Residencies in Early European Textiles
+  2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jampot-social-media-executive-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Closes: Social Media Executive
+DESCRIPTION:JamPot Productions · Graduate schemes & jobs · https://jobs.
+ recruit.charliehr.com/jampot/social-media-executive-0e0b04ad-6b15-493a-bb
+ a2-c01009f31a7d/view-job?job_board_slug=linkedin-jobs
+URL:https://jobs.recruit.charliehr.com/jampot/social-media-executive-0e0b0
+ 4ad-6b15-493a-bba2-c01009f31a7d/view-job?job_board_slug=linkedin-jobs
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Social Media Executive
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jar-open-call-jan-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Closes: Journal for Artistic Research – Open Call (31 January 20
+ 27 deadline)
+DESCRIPTION:Society for Artistic Research (JAR) · Calls for papers & fest
+ ivals · https://jar-online.net/en/calls
+URL:https://jar-online.net/en/calls
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Journal for Artistic Research – Open Call (31 J
+ anuary 2027 deadline)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jias-writing-fellowship-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: JIAS Writing Fellowships 2027
+DESCRIPTION:Johannesburg Institute for Advanced Study\, University of Joha
+ nnesburg · PhDs & research · 30 Nov 2026 (2026 edition: midnight SAST =
+  22:00 UK) · https://www.opportunitiesforafricans.com/the-johannesburg-i
+ nstitute-for-advanced-study-jias-writing-fellowships-2027/
+URL:https://www.opportunitiesforafricans.com/the-johannesburg-institute-fo
+ r-advanced-study-jias-writing-fellowships-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: JIAS Writing Fellowships 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kaust-phd-fellowship-fall-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Closes: KAUST Fellowship PhD\, Fall 2027 (Round 2)\, e.g. Computer
+  Science / Visual Computing
+DESCRIPTION:King Abdullah University of Science and Technology · PhDs & r
+ esearch · Round 2 closes 3 Jan 2027 (tentative\; Saudi time = 21:00 UK) 
+ · https://admissions.kaust.edu.sa/fees-funding
+URL:https://admissions.kaust.edu.sa/fees-funding
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: KAUST Fellowship PhD\, Fall 2027 (Round 2)\, e.g.
+  Computer Science / Visual Computing
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kcl-ah-studentships-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Closes: King's Arts & Humanities PhD Studentships 2027 (incl. AHRC
+  DLA)
+DESCRIPTION:King's College London · PhDs & research · https://www.kcl.ac
+ .uk/artshums/doctoral-school/arts-humanities-studentships
+URL:https://www.kcl.ac.uk/artshums/doctoral-school/arts-humanities-student
+ ships
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: King's Arts & Humanities PhD Studentships 2027 (i
+ ncl. AHRC DLA)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:keats-shelley-essay-prize-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Closes: Keats-Shelley Essay Prize 2027
+DESCRIPTION:Keats-Shelley Memorial Association · Art & open calls · 10:0
+ 0 GMT · https://www.keats-shelley.org/prizes
+URL:https://www.keats-shelley.org/prizes
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Keats-Shelley Essay Prize 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kinship-nature-culture-fellowship-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Nature Culture Fellowship 2027
+DESCRIPTION:Kinship (kinship.earth) · PhDs & research · 23:59 UTC (same 
+ as UK GMT) · https://opportunitydesk.org/2026/11/10/nature-culture-fello
+ wship-2027/
+URL:https://opportunitydesk.org/2026/11/10/nature-culture-fellowship-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Nature Culture Fellowship 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ktp-2026-27-round4@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Closes: Knowledge Transfer Partnership (KTP) 2026–27 Round 4
+DESCRIPTION:Innovate UK · Studio & startup support · 11:00 UK · https:/
+ /iuk-business-connect.org.uk/opportunities/knowledge-transfer-partnership
+ -ktp-2026-2027-round-4/
+URL:https://iuk-business-connect.org.uk/opportunities/knowledge-transfer-p
+ artnership-ktp-2026-2027-round-4/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Knowledge Transfer Partnership (KTP) 2026–27 Ro
+ und 4
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ku-copenhagen-hci-phd-fellowships-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: PhD fellowship(s) in Human-Computer Interaction (TRACTION 
+ project)
+DESCRIPTION:University of Copenhagen\, Department of Computer Science · P
+ hDs & research · 23:59 GMT+2 (21:59 GMT) · https://www.jobindex.dk/joba
+ nnonce/r14055531/phd-fellowships-in-human-computer-interaction
+URL:https://www.jobindex.dk/jobannonce/r14055531/phd-fellowships-in-human-
+ computer-interaction
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD fellowship(s) in Human-Computer Interaction (
+ TRACTION project)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-air-himeji-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: L-AIR Himeji Artist-in-Residence 2027
+DESCRIPTION:L-AIR (Takagi\, Himeji) · Art & open calls · Season 2 closes
+  30 Nov 2026 23:59 JST (14:59 UK)\; later rounds close 1 Mar 2027 and 31 
+ May 2027 · https://l-air.or.jp/journal/2026/08/916/
+URL:https://l-air.or.jp/journal/2026/08/916/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: L-AIR Himeji Artist-in-Residence 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-review-loss-grief-essays@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: Writing Loss & Grief – Call for Essays
+DESCRIPTION:The Lagos Review · Art & open calls · rolling through Dec 20
+ 26 (Lagos WAT = GMT+1) · https://thelagosreview.ng/call-for-essay-submis
+ sions-writing-loss-grief/
+URL:https://thelagosreview.ng/call-for-essay-submissions-writing-loss-grie
+ f/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Writing Loss & Grief – Call for Essays
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:launchpad-connect-yorkshire-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Launchpad Connect: Yorkshire music/producer mentoring prog
+ ramme
+DESCRIPTION:Launchpad · Studio & startup support · 11pm UK · https://ww
+ w.launchpad-music.com/connect
+URL:https://www.launchpad-music.com/connect
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Launchpad Connect: Yorkshire music/producer mento
+ ring programme
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lce-poty-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Closes: LCE Photographer of the Year 2027
+DESCRIPTION:London Camera Exchange · Art & open calls · https://poty.lce
+ group.co.uk/
+URL:https://poty.lcegroup.co.uk/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: LCE Photographer of the Year 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-pci-phd-scholarship-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Closes: School of Performance & Cultural Industries Doctoral Schol
+ arships 2027
+DESCRIPTION:University of Leeds · PhDs & research · 17:00 UK time\; PhD 
+ application recommended by 24 Feb 2027 · https://phd.leeds.ac.uk/funding
+ /391-school-of-performance-and-cultural-industries-pci-scholarships-2027
+URL:https://phd.leeds.ac.uk/funding/391-school-of-performance-and-cultural
+ -industries-pci-scholarships-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: School of Performance & Cultural Industries Docto
+ ral Scholarships 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-united-digital-media-marketing-exec-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Closes: Digital Media and Marketing Executive
+DESCRIPTION:Leeds United · Graduate schemes & jobs · https://www.leedsun
+ ited.com/en/club/careers
+URL:https://www.leedsunited.com/en/club/careers
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Digital Media and Marketing Executive
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leiden-bioacoustic-permacomputing-phd@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Closes: PhD in Audio Machine Learning for Low-Tech Hardware (Bioac
+ oustic Permacomputing)
+DESCRIPTION:Leiden University (LIACS)\, with Rotterdam University of Appli
+ ed Sciences · PhDs & research · CET (UK 1 hour behind)\; one listing sa
+ ys 18 Dec\, so apply by 17 Dec · https://freehire.me/jobs/phd-in-audio-m
+ achine-learning-for-low-tech-hardware-bioacoustic-permacomputing-leiden-u
+ niversity-n5f3gup5
+URL:https://freehire.me/jobs/phd-in-audio-machine-learning-for-low-tech-ha
+ rdware-bioacoustic-permacomputing-leiden-university-n5f3gup5
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD in Audio Machine Learning for Low-Tech Hardwa
+ re (Bioacoustic Permacomputing)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leonardo-earth-climate-planetary-imagination@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: Leonardo Focus Section: Earth\, Climate\, and Planetary Im
+ agination
+DESCRIPTION:Leonardo/ISAST (MIT Press) · Calls for papers & festivals · 
+ time zone not stated · https://leonardo.info/opportunity/call-for-papers
+ -earth-climate-and-planetary-imagination
+URL:https://leonardo.info/opportunity/call-for-papers-earth-climate-and-pl
+ anetary-imagination
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Leonardo Focus Section: Earth\, Climate\, and Pla
+ netary Imagination
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lga-impact-graduate-programme-cohort-29@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Closes: Impact: The Local Government Graduate Programme (Cohort 29
+ )
+DESCRIPTION:Local Government Association · Graduate schemes & jobs · htt
+ ps://www.prosyllabus.com/hub/impact-graduate-scheme-application-process
+URL:https://www.prosyllabus.com/hub/impact-graduate-scheme-application-pro
+ cess
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Impact: The Local Government Graduate Programme (
+ Cohort 29)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ligeti-center-residency-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: Artists & Scientists in Residence 2027: Where Sound Shapes
+  Space
+DESCRIPTION:ligeti center (HfMT Hamburg / TUHH) · Art & open calls · htt
+ ps://ligeti-zentrum.de/residency-2027/
+URL:https://ligeti-zentrum.de/residency-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Artists & Scientists in Residence 2027: Where Sou
+ nd Shapes Space
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liquid-blackness-black-essaysm-2028@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Closes: CFP: Black Essaysm – Formal Experimentations in Black Cr
+ eative/Critical Practices
+DESCRIPTION:liquid blackness (Duke University Press) · Calls for papers &
+  festivals · US time zone not stated\; assume US Eastern (UK +5h) · htt
+ ps://call-for-papers.sas.upenn.edu/cfp/2026/07/07/cfp-black-essaysm-forma
+ l-experimentations-in-black-creativecritical-practices
+URL:https://call-for-papers.sas.upenn.edu/cfp/2026/07/07/cfp-black-essaysm
+ -formal-experimentations-in-black-creativecritical-practices
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: CFP: Black Essaysm – Formal Experimentations in
+  Black Creative/Critical Practices
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ljmu-videography-services-framework-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Framework Agreement for Videography Services
+DESCRIPTION:Liverpool John Moores University · Studio & startup support 
+ · https://www.stotles.com/tenders/2026/W46/framework-agreement-for-video
+ graphy-services
+URL:https://www.stotles.com/tenders/2026/W46/framework-agreement-for-video
+ graphy-services
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Framework Agreement for Videography Services
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lloyd-motor-group-videographer-editor-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Closes: Videographer and Editor
+DESCRIPTION:Lloyd Motor Group · Graduate schemes & jobs · https://www.ll
+ oydmotorgroup.com/Careers/Current-Vacancies/Videographer-and-Editor/1047
+URL:https://www.lloydmotorgroup.com/Careers/Current-Vacancies/Videographer
+ -and-Editor/1047
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Videographer and Editor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lloyds-software-engineer-grad-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Closes: Software Engineer Graduate Scheme 2027
+DESCRIPTION:Lloyds Banking Group · Graduate schemes & jobs · https://www
+ .brightnetwork.co.uk/graduate-jobs/lloyds-banking-group/software-engineer
+ -graduate-scheme-2027
+URL:https://www.brightnetwork.co.uk/graduate-jobs/lloyds-banking-group/sof
+ tware-engineer-graduate-scheme-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Software Engineer Graduate Scheme 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:luton-sixth-form-marketing-services-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: Provision of Marketing Services (incl. photography\, video
+ graphy and content)
+DESCRIPTION:Luton Sixth Form College · Studio & startup support · https:
+ //www.stotles.com/tenders/2026/W45/provision-of-marketing-services
+URL:https://www.stotles.com/tenders/2026/W45/provision-of-marketing-servic
+ es
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Provision of Marketing Services (incl. photograph
+ y\, videography and content)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:luxor-african-film-festival-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: 16th Luxor African Film Festival 2027: Short Film & Diaspo
+ ra competitions
+DESCRIPTION:Luxor African Film Festival · Calls for papers & festivals ·
+  Cairo time (UTC+2) ≈ 22:00 UK\; festival 28 Mar–3 Apr 2027 · https:
+ //www.luxorafricanfilmfestival.com/en/PressZone/News/Luxor African Film F
+ estival Opens Film Submissions for its 16th Edition
+URL:https://www.luxorafricanfilmfestival.com/en/PressZone/News/Luxor Afric
+ an Film Festival Opens Film Submissions for its 16th Edition
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 16th Luxor African Film Festival 2027: Short Film
+  & Diaspora competitions
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:magic-lantern-mervyn-heard-award-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Closes: Mervyn Heard Award (magic lantern / optical projection wor
+ k in progress)
+DESCRIPTION:The Magic Lantern Society · Art & open calls · 6 Dec 2026 ·
+  https://www.magiclantern.org.uk/awards/
+URL:https://www.magiclantern.org.uk/awards/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Mervyn Heard Award (magic lantern / optical proje
+ ction work in progress)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:make-a-thek-mobility-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: make-a-thek Mobility Scheme & Knowledge Exchange (Horizon 
+ Europe)
+DESCRIPTION:make-a-thek consortium · Funding & grants · Late round\; reo
+ pens 1 Feb–31 Mar 2027 · https://www.makeathek.eu/opencall
+URL:https://www.makeathek.eu/opencall
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: make-a-thek Mobility Scheme & Knowledge Exchange 
+ (Horizon Europe)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mamidakis-art-prize-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Closes: G. & A. Mamidakis Foundation Art Prize 2027
+DESCRIPTION:G. & A. Mamidakis Foundation · Art & open calls · 23:59 Gree
+ k time (21:59 UK) · https://gnamamidakisfoundation.org/en/vraveio-techni
+ s/
+URL:https://gnamamidakisfoundation.org/en/vraveio-technis/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: G. & A. Mamidakis Foundation Art Prize 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:manchester-pds-humanities-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Closes: President's Doctoral Scholar Award 2027 (Humanities)
+DESCRIPTION:University of Manchester · PhDs & research · https://humanit
+ ies.manchester.ac.uk/study/postgraduate-research/funding/list-of-awards/p
+ residents-doctoral-scholar-award
+URL:https://humanities.manchester.ac.uk/study/postgraduate-research/fundin
+ g/list-of-awards/presidents-doctoral-scholar-award
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: President's Doctoral Scholar Award 2027 (Humaniti
+ es)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mbzuai-global-art-commission-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Closes: MBZUAI Global Art Commission: site-specific installation f
+ or new cultural centre
+DESCRIPTION:Mohamed bin Zayed University of Artificial Intelligence · Art
+  & open calls · 17:00 GST (UTC+4) = 13:00 UK · https://gulfnews.com/uae
+ /abu-dhabi/abu-dhabis-mbzuai-launches-250000-global-art-call-ahead-of-fri
+ eze-abu-dhabi-1.500752450
+URL:https://gulfnews.com/uae/abu-dhabi/abu-dhabis-mbzuai-launches-250000-g
+ lobal-art-call-ahead-of-frieze-abu-dhabi-1.500752450
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: MBZUAI Global Art Commission: site-specific insta
+ llation for new cultural centre
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mcml-munich-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: MCML Call for Fully Funded PhD Positions 2027
+DESCRIPTION:Munich Center for Machine Learning (LMU & TUM) · PhDs & resea
+ rch · CET (UK 1 hour behind)\; confirm the exact time on the call page 
+ · https://mcml.ai/opportunities/for-phd-applicants/phd2027/
+URL:https://mcml.ai/opportunities/for-phd-applicants/phd2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: MCML Call for Fully Funded PhD Positions 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:media-n-diy-new-media-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Closes: Media-N Special Issue: DIY New Media
+DESCRIPTION:New Media Caucus (Media-N journal) · Calls for papers & festi
+ vals · abstract deadline\; US time zone not stated · https://iopn.libra
+ ry.illinois.edu/journals/median/announcement/view/14
+URL:https://iopn.library.illinois.edu/journals/median/announcement/view/14
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Media-N Special Issue: DIY New Media
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mensch-maschine-energy-ghosts-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Mensch Maschine VISIT Fellowship 2027: Energy Ghosts
+DESCRIPTION:Akademie der Künste / JUNGE AKADEMIE with VISIT & E-WERK Luck
+ enwalde · Art & open calls · https://adk.de/news/2026/10/open-call-mens
+ ch-maschine-stipendium
+URL:https://adk.de/news/2026/10/open-call-mensch-maschine-stipendium
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Mensch Maschine VISIT Fellowship 2027: Energy Gho
+ sts
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:middle-child-ings-mural-commission-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: Mural Artist Commission: Ings theatre heritage
+DESCRIPTION:Middle Child Theatre · Art & open calls · Workshops from Feb
+  2027\, unveiling 29 May 2027 · https://www.middlechildtheatre.co.uk/new
+ s/commission-mural-artist
+URL:https://www.middlechildtheatre.co.uk/news/commission-mural-artist
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Mural Artist Commission: Ings theatre heritage
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mientras-tanto-cine-9-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Closes: Mientras tanto CINE\, 9th edition: international experimen
+ tal film call
+DESCRIPTION:Mientras tanto CINE (with Centro Cultural de España en Montev
+ ideo) · Calls for papers & festivals · Montevideo time (UTC-3)\, so che
+ ck the cut-off hour\; 25 Jan 2027 · https://mientrastantocine.wixsite.co
+ m/cine/mientras-tanto-cine-27
+URL:https://mientrastantocine.wixsite.com/cine/mientras-tanto-cine-27
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Mientras tanto CINE\, 9th edition: international 
+ experimental film call
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:monash-mgs-intl-round1-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Closes: Monash Graduate Scholarship (international Round 1) – Ph
+ D at MADA
+DESCRIPTION:Monash University · PhDs & research · Round 1 31 Mar (AEDT)\
+ ; confirm the year/date with MADA\; Round 3 31 Jul · https://monash.edu/
+ study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-s
+ cholarship-mgs
+URL:https://monash.edu/study/fees-scholarships/scholarships/find-a-scholar
+ ship/monash-graduate-scholarship-mgs
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Monash Graduate Scholarship (international Round 
+ 1) – PhD at MADA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:moorfields-hospital-murals-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Call for Artists: murals and window manifestations for the
+  new Moorfields hospital
+DESCRIPTION:Moorfields Eye Hospital NHS FT / UCL · Art & open calls · 5p
+ m\, 30 Nov 2026\, by email · https://www.moorfields.nhs.uk/about-us/moor
+ fields-and-ucl-centre-for-eye-health/centre-for-eye-health-news/artist-br
+ ief
+URL:https://www.moorfields.nhs.uk/about-us/moorfields-and-ucl-centre-for-e
+ ye-health/centre-for-eye-health-news/artist-brief
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Call for Artists: murals and window manifestation
+ s for the new Moorfields hospital
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mozilla-fellowship-2027-28@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Closes: Mozilla Foundation Fellowship 2027/2028
+DESCRIPTION:Mozilla Foundation · Funding & grants · Letter of intent 11:
+ 59 pm Pacific (07:59 UK on 18 Dec)\; full application by invitation\, 12 
+ Mar 2027 · https://www.opportunitiesforafricans.com/the-mozilla-foundati
+ ons-fellowship-2027-2028-for-innovators-worldwide/
+URL:https://www.opportunitiesforafricans.com/the-mozilla-foundations-fello
+ wship-2027-2028-for-innovators-worldwide/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Mozilla Foundation Fellowship 2027/2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mute-photo-festival-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Closes: International Mute Photo Festival 2027 call: "Nature ate t
+ he pixels"
+DESCRIPTION:International Mute Photo Festival · Calls for papers & festiv
+ als · https://on-the-move.org/news/international-mute-photo-festival-202
+ 7-call-photography-greece
+URL:https://on-the-move.org/news/international-mute-photo-festival-2027-ca
+ ll-photography-greece
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: International Mute Photo Festival 2027 call: "Nat
+ ure ate the pixels"
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nae-reside-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Closes: RESIDE 2027/28 Residency
+DESCRIPTION:New Art Exchange · Art & open calls · https://www.xhbt.org/o
+ pen-calls/in/united-kingdom
+URL:https://www.xhbt.org/open-calls/in/united-kingdom
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: RESIDE 2027/28 Residency
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nao-graduate-audit-associate-newcastle-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Closes: Graduate Audit Associate (ACA Training Scheme) September 2
+ 027 – Newcastle
+DESCRIPTION:National Audit Office · Graduate schemes & jobs · https://ta
+ rgetjobs.co.uk/jobs/graduate-audit-associate-aca-training-scheme-septembe
+ r-2027-newcastle-251235
+URL:https://targetjobs.co.uk/jobs/graduate-audit-associate-aca-training-sc
+ heme-september-2027-newcastle-251235
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Graduate Audit Associate (ACA Training Scheme) Se
+ ptember 2027 – Newcastle
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:natgeo-human-thread-rfp-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: The Human Thread storytelling grant (RFP)
+DESCRIPTION:National Geographic Society · Funding & grants · https://www
+ .nationalgeographic.org/society/grants-and-investments/
+URL:https://www.nationalgeographic.org/society/grants-and-investments/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: The Human Thread storytelling grant (RFP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-computing-ra@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Closes: Research Assistant/Associate
+DESCRIPTION:Newcastle University – School of Computing · PhDs & researc
+ h · https://www.jobs.ac.uk/categories/research-assistant-jobs/1
+URL:https://www.jobs.ac.uk/categories/research-assistant-jobs/1
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Research Assistant/Associate
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newimages-virtual-worlds-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Closes: NewImages Festival 2027: Virtual Worlds Competition
+DESCRIPTION:NewImages Festival · Calls for papers & festivals · https://
+ www.newimages.art/calls-for-projects
+URL:https://www.newimages.art/calls-for-projects
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: NewImages Festival 2027: Virtual Worlds Competiti
+ on
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nias-kb-fellowship-2027-28@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Closes: KB Fellowship at NIAS 2027–28 (artists and researchers)
+DESCRIPTION:NIAS-KNAW with KB National Library of the Netherlands · PhDs 
+ & research · 12:00 CET 15 Mar 2027 (11:00 UK) · https://nias.knaw.nl/fe
+ llowships/kb-fellowship
+URL:https://nias.knaw.nl/fellowships/kb-fellowship
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: KB Fellowship at NIAS 2027–28 (artists and rese
+ archers)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nlnet-open-call-jan-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Closes: NLnet open call (NGI open-source tech grants)
+DESCRIPTION:Stichting NLnet · Studio & startup support · 12:00 CET (11:0
+ 0 UK) · https://nlnet.nl/propose/
+URL:https://nlnet.nl/propose/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: NLnet open call (NGI open-source tech grants)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nmd-ulster-scots-film-project-rfq-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Closes: Capturing Culture – an Ulster-Scots Film Project (RFQ 20
+ 26/50)
+DESCRIPTION:Newry\, Mourne and Down District Council · Studio & startup s
+ upport · https://www.stotles.com/tenders/2026/W47/ca18709-rfq-2026-50-nm
+ andd-peaceplus-thriving-together-minority-community-integration-programme
+ -capturing-culture-an-ulster-scots-film-project
+URL:https://www.stotles.com/tenders/2026/W47/ca18709-rfq-2026-50-nmandd-pe
+ aceplus-thriving-together-minority-community-integration-programme-captur
+ ing-culture-an-ulster-scots-film-project
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Capturing Culture – an Ulster-Scots Film Projec
+ t (RFQ 2026/50)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nord-university-audiovisual-publics-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Closes: PhD Research Fellow: New audiovisual publics
+DESCRIPTION:Nord University · PhDs & research · 4 Jan 2027 (Norway GMT+1
+ ) · https://www.jobbnorge.no/ledige-stillinger/stilling/306662/stipendia
+ t-i-samfunnsvitenskap-nye-audiovisuelle-offentligheter
+URL:https://www.jobbnorge.no/ledige-stillinger/stilling/306662/stipendiat-
+ i-samfunnsvitenskap-nye-audiovisuelle-offentligheter
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD Research Fellow: New audiovisual publics
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:northern-writers-awards-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Closes: Northern Writers' Awards 2027 (Fiction/Narrative Non-Ficti
+ on\, Poetry\, Northern Debut Awards)
+DESCRIPTION:New Writing North · Funding & grants · 12pm (midday) GMT\, 1
+  February 2027\; Great Northern Read Award closes earlier\, 11 January 20
+ 27 12pm · https://newwritingnorth.com/northern-writers-awards/awards/
+URL:https://newwritingnorth.com/northern-writers-awards/awards/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Northern Writers' Awards 2027 (Fiction/Narrative 
+ Non-Fiction\, Poetry\, Northern Debut Awards)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nottingham-ahrc-dla-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Closes: AHRC Doctoral Landscape Award PhD studentships\, 2027 entr
+ y
+DESCRIPTION:University of Nottingham · PhDs & research · midday UK\; adm
+ issions application recommended by 1 Dec · https://www.nottingham.ac.uk/
+ arts/documents/ahrc-studentships/2027-ahrc-dla-applicant-guidance-notes.p
+ df
+URL:https://www.nottingham.ac.uk/arts/documents/ahrc-studentships/2027-ahr
+ c-dla-applicant-guidance-notes.pdf
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: AHRC Doctoral Landscape Award PhD studentships\, 
+ 2027 entry
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nottingham-cs-epsrc-dla-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Closes: EPSRC Doctoral Landscape Award PhD Studentships\, School o
+ f Computer Science (Oct 2027 start)
+DESCRIPTION:University of Nottingham\, School of Computer Science · PhDs 
+ & research · Closing date 6 January 2027 (advert SCI3076). · https://jo
+ bslive.nottingham.ac.uk/vacancies.aspx?cat=213
+URL:https://jobslive.nottingham.ac.uk/vacancies.aspx?cat=213
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: EPSRC Doctoral Landscape Award PhD Studentships\,
+  School of Computer Science (Oct 2027 start)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:novo-nordisk-ovlisen-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Closes: Mads Øvlisen PhD Scholarships in Art History and Practice
+ -Based Artistic Research 2027
+DESCRIPTION:Novo Nordisk Foundation · PhDs & research · 14:00 Copenhagen
+  time (13:00 UK) · https://novonordiskfonden.dk/en/grant/mads-oevlisen-p
+ hd-scholarships-within-art-history-and-practice-based-artistic-research-2
+ 026/
+URL:https://novonordiskfonden.dk/en/grant/mads-oevlisen-phd-scholarships-w
+ ithin-art-history-and-practice-based-artistic-research-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Mads Øvlisen PhD Scholarships in Art History and
+  Practice-Based Artistic Research 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nrdc-climate-storytelling-fellowship-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Closes: NRDC Climate Storytelling Fellowship 2027
+DESCRIPTION:NRDC Rewrite the Future with The Black List · Funding & grant
+ s · 11:59 pm PST (07:59 UK on 5 Dec) · https://applynow.co.zw/2026/10/2
+ 0/nrdc/
+URL:https://applynow.co.zw/2026/10/20/nrdc/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: NRDC Climate Storytelling Fellowship 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ntnu-kit-phd-digital-environments-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: PhD Candidate in Artistic Research\, Digital Environments 
+ (AI and emerging technologies)
+DESCRIPTION:NTNU – Trondheim Academy of Fine Art (KIT)\, Faculty of Arch
+ itecture and Design · PhDs & research · 31 Dec 2026\, Norwegian time (C
+ ET = GMT+1)\; submit by 22:59 GMT to be safe. Confirm the department on J
+ obbnorge (the ad footer is inconsistent). · https://karrierestart.no/led
+ ig-stilling/3034639
+URL:https://karrierestart.no/ledig-stilling/3034639
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD Candidate in Artistic Research\, Digital Envi
+ ronments (AI and emerging technologies)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nyc-graduate-trainee-ux-service-design-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Closes: Graduate Trainee – Service Design and Digital Adoption (
+ UX)
+DESCRIPTION:North Yorkshire Council · Graduate schemes & jobs · https://
+ www.northyorks.gov.uk/jobs-and-careers/our-apprenticeships-graduate-schem
+ e-and-work-experience/our-graduate-scheme
+URL:https://www.northyorks.gov.uk/jobs-and-careers/our-apprenticeships-gra
+ duate-scheme-and-work-experience/our-graduate-scheme
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Graduate Trainee – Service Design and Digital A
+ doption (UX)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nyo-junior-video-producer@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Junior Video Producer
+DESCRIPTION:National Youth Orchestra of Great Britain (via Creative Access
+ ) · Graduate schemes & jobs · UK time · https://opportunities.creative
+ access.org.uk/job/junior-video-producer-47849
+URL:https://opportunities.creativeaccess.org.uk/job/junior-video-producer-
+ 47849
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Junior Video Producer
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oberhausen-2027-international-competition@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Closes: 73rd Oberhausen Short Film Festival: International Competi
+ tion 2027
+DESCRIPTION:Internationale Kurzfilmtage Oberhausen · Calls for papers & f
+ estivals · Received by 18 Jan 2027 (CET\, UK 1 hour behind) · https://w
+ ww.kurzfilmtage.de/en/festival/submission/
+URL:https://www.kurzfilmtage.de/en/festival/submission/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 73rd Oberhausen Short Film Festival: Internationa
+ l Competition 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ocean-culture-storytelling-grants-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Ocean Culture Storytelling Grants 2027
+DESCRIPTION:Ocean Culture · Funding & grants · Midnight GMT\, 1 Dec 2026
+  (per aggregators) · https://tally.so/r/VLRX7y
+URL:https://tally.so/r/VLRX7y
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Ocean Culture Storytelling Grants 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:opengame-jam-1-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Closes: OpenGame Game Jam #1 ($100\,000 cash prizes\, web games)
+DESCRIPTION:OpenGame (sponsors ElevenLabs\, fal\, Meshy) · Creative tech 
+ & XR · 11:59pm PT\, 18 Dec 2026 = 07:59 GMT\, 19 Dec 2026 · https://ope
+ ngame.io/jam
+URL:https://opengame.io/jam
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: OpenGame Game Jam #1 ($100\,000 cash prizes\, web
+  games)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:opera-north-artistic-admin-assistant-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Closes: Artistic Administration Assistant
+DESCRIPTION:Opera North · Graduate schemes & jobs · 4pm GMT\, Sunday 13 
+ December 2026 · https://www.operanorth.co.uk/about-us/jobs/
+URL:https://www.operanorth.co.uk/about-us/jobs/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Artistic Administration Assistant
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:organised-sound-32-3-art-craft-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: Organised Sound 32/3 call for submissions: 'Art and Craft 
+ in Electroacoustic Music'
+DESCRIPTION:Organised Sound (Cambridge University Press) · Calls for pape
+ rs & festivals · Date from the mailing-list repost\; confirm on Cambridg
+ e Core · https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs
+URL:https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Organised Sound 32/3 call for submissions: 'Art a
+ nd Craft in Electroacoustic Music'
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:organised-sound-33-1-phenomenologies-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Closes: Organised Sound 33/1 call for submissions: 'Phenomenologie
+ s of Electroacoustic Music and the Sonic Arts'
+DESCRIPTION:Organised Sound (Cambridge University Press) · Calls for pape
+ rs & festivals · Date from the DEGEM repost\; confirm on Cambridge Core 
+ · https://www.degem.de/?p=23841
+URL:https://www.degem.de/?p=23841
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Organised Sound 33/1 call for submissions: 'Pheno
+ menologies of Electroacoustic Music and the Sonic Arts'
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ortung-15-schwabach-art-prize-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Closes: Ortung 15: competition for the Schwabach Art Prize 2027 ("
+ Inspired by gold")
+DESCRIPTION:City of Schwabach\, Kulturamt · Art & open calls · midnight 
+ German time (23:00 GMT)\; two-stage · https://www.schwabach.de/images/re
+ ferate/Kulturamt/ortung/ortung_15/ortung_15_Call_online_final.pdf
+URL:https://www.schwabach.de/images/referate/Kulturamt/ortung/ortung_15/or
+ tung_15_Call_online_final.pdf
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Ortung 15: competition for the Schwabach Art Priz
+ e 2027 ("Inspired by gold")
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:our-stories-redefined-2027-flash@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: 2027 Our Stories Redefined: An Anthology of African Writin
+ g (Flash Fiction Edition)
+DESCRIPTION:Mystery Publishers Limited · Calls for papers & festivals · 
+ Kenya time (EAT\, UTC+3) assumed\; that is 21:00 UK on 31 Dec\, so submit
+  earlier that day. · https://mysterypublisherslimited.com/call-for-submi
+ ssions-2027our-stories-redefined-an-anthology-of-african-writing-flash-fi
+ ction-edition/
+URL:https://mysterypublisherslimited.com/call-for-submissions-2027our-stor
+ ies-redefined-an-anthology-of-african-writing-flash-fiction-edition/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 2027 Our Stories Redefined: An Anthology of Afric
+ an Writing (Flash Fiction Edition)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pathways-to-planning-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Closes: Pathways to Planning Graduate Programme (autumn 2027 start
+ )
+DESCRIPTION:Pathways to Planning (LGA) with councils across England and Wa
+ les · Graduate schemes & jobs · https://www.local.gov.uk/node/8271680
+URL:https://www.local.gov.uk/node/8271680
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Pathways to Planning Graduate Programme (autumn 2
+ 027 start)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:penguin-cover-design-award-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Closes: Penguin Cover Design Award 2027 (adult fiction\, non-ficti
+ on and children's briefs)
+DESCRIPTION:Penguin Random House UK · Art & open calls · 2pm UK time · 
+ https://www.penguin.co.uk/about/work-with-us/cover-design-award
+URL:https://www.penguin.co.uk/about/work-with-us/cover-design-award
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Penguin Cover Design Award 2027 (adult fiction\, 
+ non-fiction and children's briefs)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:photoville-2027-open-call@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Closes: Photoville Festival 2027 Open Call (exhibitions and progra
+ mming)
+DESCRIPTION:Photoville · Calls for papers & festivals · no time stated (
+ assume US Eastern) · https://phmuseum.com/awards/photoville-festival-ope
+ n-call-2027
+URL:https://phmuseum.com/awards/photoville-festival-open-call-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Photoville Festival 2027 Open Call (exhibitions a
+ nd programming)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:photoworks-new-year-commission-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Closes: Photoworks New Year Commission 2027
+DESCRIPTION:Photoworks · Art & open calls · https://photoworks.org.uk/
+URL:https://photoworks.org.uk/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Photoworks New Year Commission 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:photoworks-p5-photo-poetry-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Closes: Open Call: P5 Photo Poetry Pamphlet Series
+DESCRIPTION:Photoworks · Art & open calls · midnight GMT · https://phot
+ oworks.org.uk/opportunities/open-call-p5-photo-poetry-pamphlet-series/
+URL:https://photoworks.org.uk/opportunities/open-call-p5-photo-poetry-pamp
+ hlet-series/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Open Call: P5 Photo Poetry Pamphlet Series
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:planches-contact-jeune-creation-photo-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: Prix de la Jeune Création Photographique 2027 (residency 
+ + exhibition)
+DESCRIPTION:Planches Contact Festival / Les Franciscaines · Art & open ca
+ lls · https://www.opencallartist.com/o/75cfd9cf-7485-4ab1-a7b6-4d01f6263
+ e99/prix-de-la-jeune-creation-photographique-2027-residence-et-e
+URL:https://www.opencallartist.com/o/75cfd9cf-7485-4ab1-a7b6-4d01f6263e99/
+ prix-de-la-jeune-creation-photographique-2027-residence-et-e
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Prix de la Jeune Création Photographique 2027 (r
+ esidency + exhibition)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:planetary-transitions-potsdam-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Closes: Planetary Transitions 2027: Potsdam Artist Residency
+DESCRIPTION:RIFS at GFZ\, City of Potsdam & DAAD Artists-in-Berlin · Art 
+ & open calls · https://www.rifs-potsdam.de/en/node/12558
+URL:https://www.rifs-potsdam.de/en/node/12558
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Planetary Transitions 2027: Potsdam Artist Reside
+ ncy
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:porthmeor-residencies@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Porthmeor Studios Residencies
+DESCRIPTION:Porthmeor Studios · Art & open calls · https://filmlondon.or
+ g.uk/resource/artist-opportunities
+URL:https://filmlondon.org.uk/resource/artist-opportunities
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Porthmeor Studios Residencies
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-immersive-interiors-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: PhD: Immersive Interiors – digital imaginings (AAD100701
+ 27)
+DESCRIPTION:University of Portsmouth\, School of Architecture\, Art and De
+ sign · PhDs & research · start October 2027 · https://www.port.ac.uk/s
+ tudy/postgraduate-research/research-degrees/phd/explore-our-projects/imme
+ rsive-interiors-digital-imaginings
+URL:https://www.port.ac.uk/study/postgraduate-research/research-degrees/ph
+ d/explore-our-projects/immersive-interiors-digital-imaginings
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD: Immersive Interiors – digital imaginings (
+ AAD10070127)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-migration-narratives-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: PhD: Visualising Portsmouth's narratives of migration – 
+ creative approaches to 'potential histories' (FMC10090127)
+DESCRIPTION:University of Portsmouth\, School of Film\, Media and Creative
+  Technologies · PhDs & research · start October 2027 · https://www.por
+ t.ac.uk/study/postgraduate-research/research-degrees/phd/explore-our-proj
+ ects/visualising-portsmouths-narratives-of-migration-creative-approaches-
+ to-potential-histories
+URL:https://www.port.ac.uk/study/postgraduate-research/research-degrees/ph
+ d/explore-our-projects/visualising-portsmouths-narratives-of-migration-cr
+ eative-approaches-to-potential-histories
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD: Visualising Portsmouth's narratives of migra
+ tion – creative approaches to 'potential histories' (FMC10090127)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prh-writenow-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: WriteNow 2027 (writer development programme for under-repr
+ esented writers)
+DESCRIPTION:Penguin Random House UK · Art & open calls · UK time · http
+ s://www.penguin.co.uk/company/social-impact/writenow/this-years-programme
+ /tcs
+URL:https://www.penguin.co.uk/company/social-impact/writenow/this-years-pr
+ ogramme/tcs
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: WriteNow 2027 (writer development programme for u
+ nder-represented writers)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prs-early-career-promoter-fund@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Closes: Early Career Promoter Fund
+DESCRIPTION:PRS Foundation · Funding & grants · next round 4 Feb 2027 ·
+  https://prsfoundation.com/funding-support/funding-for-industry-professio
+ nals/early-career-promoter-fund/
+URL:https://prsfoundation.com/funding-support/funding-for-industry-profess
+ ionals/early-career-promoter-fund/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Early Career Promoter Fund
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:qmul-hss-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Funded PhD Studentships 2027 (School of the Arts eligible)
+DESCRIPTION:Queen Mary University of London · PhDs & research · https://
+ www.qmul.ac.uk/postgraduate/research/funding_phd/studentships/
+URL:https://www.qmul.ac.uk/postgraduate/research/funding_phd/studentships/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Funded PhD Studentships 2027 (School of the Arts 
+ eligible)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:qmul-leverhulme-living-with-waste-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: Leverhulme Living With Waste Doctoral Programme (4-year ro
+ ute\, Oct 2027)
+DESCRIPTION:Queen Mary University of London · PhDs & research · Closes 1
+ 5 January 2027\, 17:00. A separate 1+4 route opens in spring 2027. · htt
+ ps://www.qmul.ac.uk/about/hss/research/postgraduate-research-student-fund
+ ing-opportunities/leverhulme-living-with-waste-doctoral-programme/
+URL:https://www.qmul.ac.uk/about/hss/research/postgraduate-research-studen
+ t-funding-opportunities/leverhulme-living-with-waste-doctoral-programme/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Leverhulme Living With Waste Doctoral Programme (
+ 4-year route\, Oct 2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rac-junior-digital-content-editor-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Junior Digital Content Editor
+DESCRIPTION:RAC · Graduate schemes & jobs · https://www.rac-careers.com/
+ vacancies/10096/junior-digital-content-editor.html
+URL:https://www.rac-careers.com/vacancies/10096/junior-digital-content-edi
+ tor.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Junior Digital Content Editor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rca-ccc-doctoral-landscape-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: Fully Funded Doctoral Landscape Studentship: Creative & Ca
+ ring Communities (CCC)
+DESCRIPTION:Royal College of Art · PhDs & research · 12 noon UK time · 
+ https://www.rca.ac.uk/study/apply-to-study/funding-your-studies/funding-f
+ or-mphil-and-phd-students/creative-caring-doctoral-landscape-award/
+URL:https://www.rca.ac.uk/study/apply-to-study/funding-your-studies/fundin
+ g-for-mphil-and-phd-students/creative-caring-doctoral-landscape-award/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Fully Funded Doctoral Landscape Studentship: Crea
+ tive & Caring Communities (CCC)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rcc-sound-studio-residencies-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: RCC Sound Studio Residencies 2027
+DESCRIPTION:Regional Cultural Centre\, Letterkenny · Art & open calls · 
+ 10pm\, 10 Jan 2027\, by email · https://regionalculturalcentre.com/open-
+ call-rcc-sound-studio-residencies-2027/
+URL:https://regionalculturalcentre.com/open-call-rcc-sound-studio-residenc
+ ies-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: RCC Sound Studio Residencies 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reading-international-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Closes: International PhD Studentships 2027
+DESCRIPTION:University of Reading · PhDs & research · https://www.readin
+ g.ac.uk/doctoral-researcher-college/funding/phd-studentships/internationa
+ l-phd-studentships
+URL:https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-stud
+ entships/international-phd-studentships
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: International PhD Studentships 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ren-air-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Closes: ren Artist-in-Residence Program (remote)
+DESCRIPTION:ren · Art & open calls · https://www.ren.global/air
+URL:https://www.ren.global/air
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: ren Artist-in-Residence Program (remote)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rmit-acmi-young-creators-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: PhD Scholarship in creative education: RMIT+ACMI Young Cre
+ ators' Lab
+DESCRIPTION:RMIT University with ACMI · PhDs & research · https://www.rm
+ it.edu.au/scholarships/research/phd-scholarship-in-creative-education-for
+ -the-rmit-acmi-young-creators-lab
+URL:https://www.rmit.edu.au/scholarships/research/phd-scholarship-in-creat
+ ive-education-for-the-rmit-acmi-young-creators-lab
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD Scholarship in creative education: RMIT+ACMI 
+ Young Creators' Lab
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rps-wolverhampton-photo-history-symposium-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: 3rd RPS Historical Group × University of Wolverhampton Re
+ search Symposium (call for papers)
+DESCRIPTION:Royal Photographic Society Historical Group / University of Wo
+ lverhampton · Calls for papers & festivals · https://www.artrabbit.com/
+ events/3rd-rps-historical-group-and-university-of-wolverhampton-research-
+ symposium
+URL:https://www.artrabbit.com/events/3rd-rps-historical-group-and-universi
+ ty-of-wolverhampton-research-symposium
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 3rd RPS Historical Group × University of Wolverh
+ ampton Research Symposium (call for papers)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saari-residence-2028-watch@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Closes: Saari Residence 2028 (Kone Foundation)
+DESCRIPTION:Kone Foundation · Art & open calls · opens 1 Mar 2027 · htt
+ ps://koneensaatio.fi/en/saari-residence/residency-applicants/
+URL:https://koneensaatio.fi/en/saari-residence/residency-applicants/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Saari Residence 2028 (Kone Foundation)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sabi-arts-playwright-prize-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Closes: Sabi Arts Playwright Prize (inaugural edition)
+DESCRIPTION:Sabi Arts (with Ouida Lagos) · Art & open calls · 11:59pm WA
+ T (10:59pm UK time). Longlist 31 Jan 2027\, winners 31 Mar 2027. · https
+ ://sabiarts.moksha.io/publication/1/guidelines
+URL:https://sabiarts.moksha.io/publication/1/guidelines
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Sabi Arts Playwright Prize (inaugural edition)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sado-island-galaxy-art-festival-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Closes: Sado Island Galaxy Art Festival 2027: open call for site-s
+ pecific works
+DESCRIPTION:Sado Island Galaxy Art Festival · Art & open calls · Japan t
+ ime (JST\, 9 hrs ahead of UK)\; check exact time on site · https://sado-
+ art.com/en/news/4499/
+URL:https://sado-art.com/en/news/4499/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Sado Island Galaxy Art Festival 2027: open call f
+ or site-specific works
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:schloss-wiepersdorf-2028-watch@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Closes: Schloss Wiepersdorf Fellowships 2028 (fine arts\, media ar
+ ts\, photography\, sound)
+DESCRIPTION:Schloss Wiepersdorf\, State of Brandenburg · Art & open calls
+  · opens 15 Feb 2027 · https://www.schloss-wiepersdorf.de/en/individual
+ -and-collaborative-fellowships.html
+URL:https://www.schloss-wiepersdorf.de/en/individual-and-collaborative-fel
+ lowships.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Schloss Wiepersdorf Fellowships 2028 (fine arts\,
+  media arts\, photography\, sound)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seismograf-ambient-music-audio-papers@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Seismograf Peer: 'Ambient Music' Audio Papers
+DESCRIPTION:Seismograf / SEISMOGRAF Peer · Calls for papers & festivals 
+ · abstract deadline (150-200 words)\; CET (UK -1h) · https://seismograf
+ .org/peer
+URL:https://seismograf.org/peer
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Seismograf Peer: 'Ambient Music' Audio Papers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sejff-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Closes: Social and Economic Justice Film Festival 2027: call for e
+ ntries
+DESCRIPTION:Center for Social and Economic Justice · Calls for papers & f
+ estivals · 1 Mar 2027 (PT\, UK 8 hours ahead) · https://www.csej.org/ca
+ ll-for-entries/
+URL:https://www.csej.org/call-for-entries/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Social and Economic Justice Film Festival 2027: c
+ all for entries
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:serious-equaliser-mentorship-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Closes: Equaliser Mentorship Programme (live sound\, Black & Globa
+ l Majority)
+DESCRIPTION:Serious with Black Lives in Music · Funding & grants · no cl
+ osing time stated · https://serious.org.uk/equaliser-mentorship-programm
+ e
+URL:https://serious.org.uk/equaliser-mentorship-programme
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Equaliser Mentorship Programme (live sound\, Blac
+ k & Global Majority)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:severn-trent-data-digital-graduate-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Closes: Graduate Data and Digital Programme
+DESCRIPTION:Severn Trent · Graduate schemes & jobs · https://www.the-inr
+ oad.com/companies/severn-trent
+URL:https://www.the-inroad.com/companies/severn-trent
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Graduate Data and Digital Programme
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sheffield-ahrc-dla-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Closes: AHRC Doctoral Landscape Award PhD studentships 2027/28
+DESCRIPTION:University of Sheffield · PhDs & research · study applicatio
+ n by 14 Dec 2026 · https://sheffield.ac.uk/postgraduate/phd/scholarships
+ /ahrc-dla
+URL:https://sheffield.ac.uk/postgraduate/phd/scholarships/ahrc-dla
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: AHRC Doctoral Landscape Award PhD studentships 20
+ 27/28
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shu-ahrc-dla-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Closes: AHRC Doctoral Landscape Award studentships 2027
+DESCRIPTION:Sheffield Hallam University · PhDs & research · 17:00 UK tim
+ e · https://www.shu.ac.uk/research/degrees/phd-scholarships/ahrc-doctora
+ l-landscape-awards
+URL:https://www.shu.ac.uk/research/degrees/phd-scholarships/ahrc-doctoral-
+ landscape-awards
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: AHRC Doctoral Landscape Award studentships 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sillerman-african-poets-prize-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Sillerman First Book Prize for African Poets 2027
+DESCRIPTION:African Poetry Book Fund · Calls for papers & festivals · US
+  Eastern\; submit by 30 Nov UK to be safe · https://africanpoetrybf.brow
+ n.edu/?p=2779
+URL:https://africanpoetrybf.brown.edu/?p=2779
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Sillerman First Book Prize for African Poets 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:smartwear-revolution-air-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: Smartwear Revolution Artist-in-Residence 2027 (+ SUPPORT 2
+ 028 festival call)
+DESCRIPTION:University of Alberta · Creative tech & XR · https://smartwe
+ arrevolution.com/air/
+URL:https://smartwearrevolution.com/air/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Smartwear Revolution Artist-in-Residence 2027 (+ 
+ SUPPORT 2028 festival call)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sony-future-filmmaker-awards-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: Sony Future Filmmaker Awards 2027 (incl. Immersive 180°/3
+ 60°/3D)
+DESCRIPTION:Sony · Creative tech & XR · 07:00 CST = 13:00 UK · https://
+ www.sonyfuturefilmmakerawards.com/competition/enter
+URL:https://www.sonyfuturefilmmakerawards.com/competition/enter
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Sony Future Filmmaker Awards 2027 (incl. Immersiv
+ e 180°/360°/3D)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sony-world-photography-awards-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Closes: Sony World Photography Awards 2027
+DESCRIPTION:World Photography Organisation · Art & open calls · Single I
+ mage 5 Jan\; Student 27 Nov · https://www.worldphoto.org/blogs/01-06-26/
+ sony-world-photography-awards-2027-have-just-launched
+URL:https://www.worldphoto.org/blogs/01-06-26/sony-world-photography-award
+ s-2027-have-just-launched
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Sony World Photography Awards 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:spaces-echo-residency-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Closes: Echo Artist Residency 2027
+DESCRIPTION:SPACES · Art & open calls · 10 Feb 2027\, no time given (ass
+ ume end of day ET\, about 05:00 GMT on 11 Feb) · https://www.spacescle.o
+ rg/for-artists/echo-artist-residency-program
+URL:https://www.spacescle.org/for-artists/echo-artist-residency-program
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Echo Artist Residency 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:stereolux-arts-technologies-ecologies-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: Résidence Arts · Technologies · Écologies 2027
+DESCRIPTION:Stereolux with the Institute for Future Technologies · Creati
+ ve tech & XR · 23:59 CET (22:59 UK time)\; results early Feb 2027 · htt
+ ps://stereolux.org/sites/stereolux/files/2026-11/AAP-ATE-26.pdf
+URL:https://stereolux.org/sites/stereolux/files/2026-11/AAP-ATE-26.pdf
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Résidence Arts · Technologies · Écologies 202
+ 7
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-fringe-outdoor-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Stockholm Fringe 2027: outdoor performances (with Parkteat
+ ern)
+DESCRIPTION:Stockholm Fringe Festival · Calls for papers & festivals · C
+ ET\; performances 28 Aug–5 Sep 2027 · https://stockholmfringe.com/frin
+ ge-x-outdoor
+URL:https://stockholmfringe.com/fringe-x-outdoor
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Stockholm Fringe 2027: outdoor performances (with
+  Parkteatern)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:studio17-stavanger-duo-residency-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: Studio17 Residency 2027 (duos/collaborations only)
+DESCRIPTION:Studio17 · Art & open calls · Norway time (CET\, 1 hr ahead 
+ of UK) · https://s17.no/open-call-residency-2027/?lang=en
+URL:https://s17.no/open-call-residency-2027/?lang=en
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Studio17 Residency 2027 (duos/collaborations only
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:support-2028-festival-alberta@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: SUPPORT 2028 festival open call for artworks
+DESCRIPTION:University of Alberta Art & Design Working Group (Smartwear Re
+ volution) · Calls for papers & festivals · https://smartwearrevolution.
+ com/open-call
+URL:https://smartwearrevolution.com/open-call
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: SUPPORT 2028 festival open call for artworks
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:surrey-smart-optical-design-phd-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Closes: PhD: Smart optical design – AI tools for next-generation
+  cinematic camera lenses
+DESCRIPTION:University of Surrey (CVSSP) · PhDs & research · start 1 Apr
+ il 2027\, 42 months · https://www.surrey.ac.uk/fees-and-funding/students
+ hips/smart-optical-design-ai-tools-next-generation-cinematic-camera-lense
+ s
+URL:https://www.surrey.ac.uk/fees-and-funding/studentships/smart-optical-d
+ esign-ai-tools-next-generation-cinematic-camera-lenses
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD: Smart optical design – AI tools for next-g
+ eneration cinematic camera lenses
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sussex-epsrc-informatics-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Closes: EPSRC Science & Engineering Research Scholarships 2027 (in
+ cl. Informatics)
+DESCRIPTION:University of Sussex · PhDs & research · 16:00 GMT · https:
+ //www.sussex.ac.uk/study/fees-funding/phd-funding/view/1997-EPSRC-Science
+ -and-Engineering-studentships
+URL:https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1997-EPSR
+ C-Science-and-Engineering-studentships
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: EPSRC Science & Engineering Research Scholarships
+  2027 (incl. Informatics)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:telegraph-argus-live-reporter-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Closes: Live Reporter
+DESCRIPTION:Newsquest (Telegraph & Argus) · Graduate schemes & jobs · ht
+ tps://careers.newsquest.co.uk/postings/f13ac9b6-9464-4017-a559-ad22606a0d
+ 78
+URL:https://careers.newsquest.co.uk/postings/f13ac9b6-9464-4017-a559-ad226
+ 06a0d78
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Live Reporter
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:thames-seed-funder@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Closes: Seed Funder Programme
+DESCRIPTION:Thames Festival Trust · Art & open calls · https://thamesfes
+ tivaltrust.org/artistic-programme/seed-funders/apply-seed-funder-programm
+ e/
+URL:https://thamesfestivaltrust.org/artistic-programme/seed-funders/apply-
+ seed-funder-programme/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Seed Funder Programme
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:the-leap-freelance-artist-development-producer-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Freelance Artist Development Producer – STAGE READY: Sou
+ th Asia
+DESCRIPTION:The Leap (Bradford) · Graduate schemes & jobs · https://www.
+ the-leap.org.uk/opportunities-1/freelance-artist-development-producer
+URL:https://www.the-leap.org.uk/opportunities-1/freelance-artist-developme
+ nt-producer
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Freelance Artist Development Producer – STAGE R
+ EADY: South Asia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tmu-creative-ai-symposium-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Closes: Creative AI Symposium 2027: call for talks\, posters\, cre
+ ative works and workshops
+DESCRIPTION:Toronto Metropolitan University\, The Creative School (Creativ
+ e AI Hub) · Calls for papers & festivals · 21 Jan 2027\, 11:59pm ET (04
+ :59 GMT on 22 Jan in the UK) · https://www.torontomu.ca/the-creative-sch
+ ool/creative-ai-hub/symposium-/2027/
+URL:https://www.torontomu.ca/the-creative-school/creative-ai-hub/symposium
+ -/2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Creative AI Symposium 2027: call for talks\, post
+ ers\, creative works and workshops
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:top-of-the-world-2027-svalbard@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Closes: The Top of the World 2027: international experimental vide
+ o art festival (theme: EXTRACTION)
+DESCRIPTION:Arctic Pavilion · Calls for papers & festivals · https://www
+ .arcticpavilion.org/projects
+URL:https://www.arcticpavilion.org/projects
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: The Top of the World 2027: international experime
+ ntal video art festival (theme: EXTRACTION)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tuwaiq-sculpture-2027-riyadh@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Closes: Tuwaiq Sculpture 2027 open call (8th edition)
+DESCRIPTION:Riyadh Art (Royal Commission for Riyadh City) · Art & open ca
+ lls · 23:59 GMT+3 (20:59 UK time) · https://riyadhart.rcrc.gov.sa/en/op
+ encall/tuwaiq-sculpture-2027-open-call/
+URL:https://riyadhart.rcrc.gov.sa/en/opencall/tuwaiq-sculpture-2027-open-c
+ all/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Tuwaiq Sculpture 2027 open call (8th edition)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ua92-social-media-executive-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: Social Media Executive
+DESCRIPTION:UA92 · Graduate schemes & jobs · https://careers.ua92.ac.uk/
+ jobs/8697476-social-media-executive?ittk=IZJNVIVI0M
+URL:https://careers.ua92.ac.uk/jobs/8697476-social-media-executive?ittk=IZ
+ JNVIVI0M
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Social Media Executive
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ucc-futures-scholars-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: UCC Futures Scholars PhD (Empower)
+DESCRIPTION:University College Cork · PhDs & research · https://www.ucc.
+ ie/en/media/studyatucc/doctoralstudies/Call-Document-UCC-Futures-Scholars
+ -GoI.pdf
+URL:https://www.ucc.ie/en/media/studyatucc/doctoralstudies/Call-Document-U
+ CC-Futures-Scholars-GoI.pdf
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: UCC Futures Scholars PhD (Empower)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-epsrc-uela-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: UCL EPSRC Doctoral Landscape Award (UELA) Studentships 202
+ 7/28
+DESCRIPTION:University College London · PhDs & research · 12:00 UK\; rec
+ ommended by 16 Dec 2026 · https://www.ucl.ac.uk/epsrc-doctoral-training/
+ prospective-students/ucl-epsrc-doctoral-landscape-award-uela-studentships
+URL:https://www.ucl.ac.uk/epsrc-doctoral-training/prospective-students/ucl
+ -epsrc-doctoral-landscape-award-uela-studentships
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: UCL EPSRC Doctoral Landscape Award (UELA) Student
+ ships 2027/28
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uea-ahrc-dla-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Closes: AHRC Doctoral Landscape Awards (October 2027 start)
+DESCRIPTION:University of East Anglia\, Faculty of Arts and Humanities · 
+ PhDs & research · Midnight UK time · https://www.uea.ac.uk/course/phd-d
+ octorate/phd-ahrc-doctoral-landscape-awards
+URL:https://www.uea.ac.uk/course/phd-doctorate/phd-ahrc-doctoral-landscape
+ -awards
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: AHRC Doctoral Landscape Awards (October 2027 star
+ t)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uksa-space-florida-innovation-partnership-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Closes: Space Innovation Partnership (UK Space Agency × Space Flo
+ rida)
+DESCRIPTION:UK Space Agency / Space Florida · Studio & startup support ·
+  15:00 UK time · https://www.find-government-grants.service.gov.uk/grant
+ s/uk-space-agency--space-florida-space-innovation-partnership-1
+URL:https://www.find-government-grants.service.gov.uk/grants/uk-space-agen
+ cy--space-florida-space-innovation-partnership-1
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Space Innovation Partnership (UK Space Agency × 
+ Space Florida)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uksa-usb-environmental-intelligence-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: Unlocking Space for Business: Environmental Intelligence a
+ nd Emissions grant call
+DESCRIPTION:UK Space Agency · Studio & startup support · 16:00 GMT · ht
+ tps://www.gov.uk/government/publications/usb-environmental-intelligence-a
+ nd-emissions-grant-call/unlocking-space-for-business-environmental-intell
+ igence-and-emissions-grant-call
+URL:https://www.gov.uk/government/publications/usb-environmental-intellige
+ nce-and-emissions-grant-call/unlocking-space-for-business-environmental-i
+ ntelligence-and-emissions-grant-call
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Unlocking Space for Business: Environmental Intel
+ ligence and Emissions grant call
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ulster-dfe-phd-2027-watch@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: Ulster University DfE PhD studentships 2027
+DESCRIPTION:Ulster University · PhDs & research · 16:00 UK · https://ww
+ w.ulster.ac.uk/doctoralcollege/postgraduate-research/competition
+URL:https://www.ulster.ac.uk/doctoralcollege/postgraduate-research/competi
+ tion
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Ulster University DfE PhD studentships 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:unltd-starting-up-awards-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Closes: UnLtd Awards for social entrepreneurs (Starting Up / Scali
+ ng Up)
+DESCRIPTION:UnLtd (Millennium Awards Trust / Funding Futures) · Studio & 
+ startup support · 10:00 UK time\; opens 6 Jan 2027 10:00 · https://www.
+ unltd.org.uk/awards
+URL:https://www.unltd.org.uk/awards
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: UnLtd Awards for social entrepreneurs (Starting U
+ p / Scaling Up)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:unravel-btb-gawthorpe-residencies-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Unravel: Artist/Researcher Residencies (West African\, Sou
+ th Asian & Lancashire export textiles)
+DESCRIPTION:Gawthorpe Textiles Collection x British Textile Biennial · Ar
+ t & open calls · 12:00 noon UK\; interviews w/c 4 Jan 2027 · https://ga
+ wthorpetextiles.org.uk/open-call-unravel
+URL:https://gawthorpetextiles.org.uk/open-call-unravel
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Unravel: Artist/Researcher Residencies (West Afri
+ can\, South Asian & Lancashire export textiles)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:unsw-art-design-phd-intl-2028@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Closes: UNSW Art & Design PhD with international scholarship (main
+  round for 2028 start)
+DESCRIPTION:UNSW Sydney\, School of Art & Design (Arts\, Design & Architec
+ ture) · PhDs & research · School EOI 12 Mar 2027 (AEDT)\; full GRS appl
+ ication 16 Apr 2027\; offers from 23 Jul 2027 for a 2028 start · https:/
+ /www.unsw.edu.au/arts-design-architecture/our-schools/art-design/research
+ /postgraduate-research/how-to-apply
+URL:https://www.unsw.edu.au/arts-design-architecture/our-schools/art-desig
+ n/research/postgraduate-research/how-to-apply
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: UNSW Art & Design PhD with international scholars
+ hip (main round for 2028 start)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uow-upa-2028-main-round-intl@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Closes: University Postgraduate Award (UPA) – 2028 Main Round\, 
+ international applicants
+DESCRIPTION:University of Wollongong (UOW) Graduate Research School · PhD
+ s & research · Sydney time (AEST\, GMT+10): 23 May 23:59 AEST = 14:59 BS
+ T on 23 May. Outcomes in mid-August 2027\; start 2028. · https://www.uow
+ .edu.au/research/graduate-research/scholarships/items/university-postgrad
+ uate-award-upa.php
+URL:https://www.uow.edu.au/research/graduate-research/scholarships/items/u
+ niversity-postgraduate-award-upa.php
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: University Postgraduate Award (UPA) – 2028 Main
+  Round\, international applicants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upc-ku-leuven-residency-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Closes: UPC KU Leuven Research Residency 2027
+DESCRIPTION:KAOS vzw with UPC KU Leuven · Art & open calls · 23:59 CET =
+  22:59 UK · https://www.vzwkaos.be/nl/in-de-kijker/open-call-residentie-
+ upc-ku-leuven-2027
+URL:https://www.vzwkaos.be/nl/in-de-kijker/open-call-residentie-upc-ku-leu
+ ven-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: UPC KU Leuven Research Residency 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:usyd-rtp-international-2027-rp3@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Closes: University of Sydney International RTP / Stipend + Tuition
+  Scholarship (Research Periods 3–4\, 2027)
+DESCRIPTION:The University of Sydney · PhDs & research · 18 Dec AEDT (UT
+ C+11) ≈ 12:59 GMT UK if 23:59\; mid-2027 start\; next round 10 Sep 2027
+  · https://sydney.edu.au/scholarships/australian-government-research-tra
+ ining-program/rtp-international.html
+URL:https://sydney.edu.au/scholarships/australian-government-research-trai
+ ning-program/rtp-international.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: University of Sydney International RTP / Stipend 
+ + Tuition Scholarship (Research Periods 3–4\, 2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:utopos-viewpoint-video-call-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Closes: VIEW:POINT international video art open call (U:TOPOS Bien
+ nale)
+DESCRIPTION:U:TOPOS Biennale · Calls for papers & festivals · Results en
+ d of March 2027 · https://utopos-biennale.net/viewpoint.html
+URL:https://utopos-biennale.net/viewpoint.html
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: VIEW:POINT international video art open call (U:T
+ OPOS Biennale)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uts-irtp-phd-2028@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Closes: UTS PhD with International Research Training Program Schol
+ arship (2028 Session 1)
+DESCRIPTION:University of Technology Sydney · PhDs & research · Internat
+ ional closing date 2 Jun 2027 (past rounds 9am AEST = 00:00 BST)\; next r
+ ound 6 Oct 2027 · https://www.uts.edu.au/scholarship/international-resea
+ rch-training-program-scholarship-irtp
+URL:https://www.uts.edu.au/scholarship/international-research-training-pro
+ gram-scholarship-irtp
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: UTS PhD with International Research Training Prog
+ ram Scholarship (2028 Session 1)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vital-impacts-env-photo-fellowships-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Vital Impacts Environmental Photography Fellowships
+DESCRIPTION:Vital Impacts · Funding & grants · https://vitalimpacts.org/
+ pages/the-vital-impacts-environmental-photography-grant
+URL:https://vitalimpacts.org/pages/the-vital-impacts-environmental-photogr
+ aphy-grant
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Vital Impacts Environmental Photography Fellowshi
+ ps
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vmf27-video-mapping-awards@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Closes: Video Mapping Awards 2027
+DESCRIPTION:Video Mapping Festival · Calls for papers & festivals · http
+ s://videomappingfestival.com/video-mapping-festival-2027-appel-a-particip
+ ation/
+URL:https://videomappingfestival.com/video-mapping-festival-2027-appel-a-p
+ articipation/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Video Mapping Awards 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vmf27-video-mapping-residency@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Closes: Video Mapping Festival 2027: Creation Residency
+DESCRIPTION:Rencontres Audiovisuelles / Video Mapping Festival · Art & op
+ en calls · no time given\; assume Paris time (1 hr ahead of UK) · https
+ ://videomappingfestival.com/video-mapping-festival-2027-appel-a-participa
+ tion/
+URL:https://videomappingfestival.com/video-mapping-festival-2027-appel-a-p
+ articipation/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Video Mapping Festival 2027: Creation Residency
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vuw-wellington-doctoral-scholarship-mar-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Closes: Wellington Doctoral Scholarship (1 March 2027 round)
+DESCRIPTION:Te Herenga Waka – Victoria University of Wellington · PhDs 
+ & research · 1 Mar NZDT\; submit by 28 Feb UK to be safe\; also 1 Jul an
+ d 1 Nov rounds · https://www.wgtn.ac.nz/scholarships/current/victoria-do
+ ctoral-scholarships
+URL:https://www.wgtn.ac.nz/scholarships/current/victoria-doctoral-scholars
+ hips
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Wellington Doctoral Scholarship (1 March 2027 rou
+ nd)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:waikato-doctoral-scholarship-jan-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Closes: University of Waikato Doctoral Scholarship (31 January 202
+ 7 round)
+DESCRIPTION:University of Waikato · PhDs & research · NZ time (NZDT\, GM
+ T+13): 31 Jan 23:59 NZDT = 10:59 GMT on 31 Jan. Offer of Place must be he
+ ld by then. · https://www.waikato.ac.nz/assets/Uploads/Study-with-us/Sch
+ olarships/Find-a-Scholarship/University-of-Waikato-Doctoral-Scholarship-2
+ 027.pdf
+URL:https://www.waikato.ac.nz/assets/Uploads/Study-with-us/Scholarships/Fi
+ nd-a-Scholarship/University-of-Waikato-Doctoral-Scholarship-2027.pdf
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: University of Waikato Doctoral Scholarship (31 Ja
+ nuary 2027 round)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:warwick-chancellors-scholarships-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Closes: Warwick PGR Scholarships 2027 (Chancellor's International 
+ / Faculty streams\, Doctoral Access Pathway)
+DESCRIPTION:University of Warwick Doctoral College · PhDs & research · C
+ ourse app 7 Dec\, scholarship 10 Dec\, references 21 Dec (16:59 GMT) · h
+ ttps://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/cha
+ ncellors-international/
+URL:https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding
+ /chancellors-international/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Warwick PGR Scholarships 2027 (Chancellor's Inter
+ national / Faculty streams\, Doctoral Access Pathway)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wex-human-impact-awards-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Closes: Human Impact Awards
+DESCRIPTION:Wex Photo Video with Sony · Art & open calls · https://www.w
+ exphotovideo.com/blog/competitions/human-impact-awards/
+URL:https://www.wexphotovideo.com/blog/competitions/human-impact-awards/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Human Impact Awards
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:whisper-shooting-digital-ap-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Closes: Shooting Digital Assistant Producer
+DESCRIPTION:Whisper · Graduate schemes & jobs · https://whisper.bamboohr
+ .com/careers/318
+URL:https://whisper.bamboohr.com/careers/318
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Shooting Digital Assistant Producer
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:whitbread-data-digital-tech-graduate-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Data\, Digital & Technology Graduate Programme 2027
+DESCRIPTION:Whitbread (Premier Inn) · Graduate schemes & jobs · https://
+ www.brightnetwork.co.uk/graduate-jobs/whitbread/data-digital-tech-graduat
+ e-programme-2027-as75
+URL:https://www.brightnetwork.co.uk/graduate-jobs/whitbread/data-digital-t
+ ech-graduate-programme-2027-as75
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Data\, Digital & Technology Graduate Programme 20
+ 27
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:womena-2027-essay-pitch@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Closes: Womena 2027 Pitch Cycle for Writers (West Africa & diaspor
+ a essays)
+DESCRIPTION:Womena · Art & open calls · https://www.parallax-sn.com/en/o
+ pen-calls/womena-2027-pitch-cycle-for-writers
+URL:https://www.parallax-sn.com/en/open-calls/womena-2027-pitch-cycle-for-
+ writers
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Womena 2027 Pitch Cycle for Writers (West Africa 
+ & diaspora essays)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:woodhaven-ubco-air-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Closes: Woodhaven Artist in Residence Program\, Summer 2027
+DESCRIPTION:UBC Okanagan\, Faculty of Creative and Critical Studies · Art
+  & open calls · 11:59pm Pacific (07:59 GMT on 19 Feb\, UK time) · https
+ ://fccs.ok.ubc.ca/about/events-workshops/artist-in-residence/
+URL:https://fccs.ok.ubc.ca/about/events-workshops/artist-in-residence/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Woodhaven Artist in Residence Program\, Summer 20
+ 27
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:workspacebrussels-studio-residency-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: workspacebrussels Studio Residencies (Aug–Dec 2027 round
+ )
+DESCRIPTION:workspacebrussels · Art & open calls · End of day CET\; next
+  round 1 Apr 2027 · https://www.workspacebrussels.be/en/studio-residency
+URL:https://www.workspacebrussels.be/en/studio-residency
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: workspacebrussels Studio Residencies (Aug–Dec 2
+ 027 round)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-press-photo-contest-2027@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Closes: World Press Photo Contest 2027
+DESCRIPTION:World Press Photo Foundation · Art & open calls · 13:00 CET 
+ (12:00 UK)\; entries open 1 Dec 2026 · https://www.worldpressphoto.org/c
+ ontest/how-to-enter
+URL:https://www.worldpressphoto.org/contest/how-to-enter
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: World Press Photo Contest 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wx-the-yard-mural-wakefield-2026@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Closes: The Yard Mural Commission (Seasons of Culture: Nature)
+DESCRIPTION:Wakefield Exchange (WX)\, supported by West Yorkshire Combined
+  Authority Seasons of Culture · Art & open calls · Midnight Fri 4 Dec 2
+ 026 (UK time)\; email hello@wxwakefield.co.uk · https://creativewakefiel
+ d.net/news/wx-the-yard-mural-commission/
+URL:https://creativewakefield.net/news/wx-the-yard-mural-commission/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: The Yard Mural Commission (Seasons of Culture: Na
+ ture)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yas-admin-ops-coordinator@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Closes: Administration & Operations Coordinator
+DESCRIPTION:Yorkshire Artspace (YAS) · Graduate schemes & jobs · 10:00am
+  GMT · https://www.yas.art/whats-on/admin-ops-coordinator
+URL:https://www.yas.art/whats-on/admin-ops-coordinator
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Administration & Operations Coordinator
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yorkshire-contemporary-assistant-curator@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: Assistant Curator
+DESCRIPTION:Yorkshire Contemporary · Graduate schemes & jobs · https://y
+ orkshirecontemporary.org/jobs-opportunities/assistant-curator/
+URL:https://yorkshirecontemporary.org/jobs-opportunities/assistant-curator
+ /
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Assistant Curator
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zelzal-open-call-004@opportunity-radar
+DTSTAMP:20261129T122502Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Closes: ZELZAL Open Call 004: The Beauty of the Margins
+DESCRIPTION:ZELZAL · Art & open calls · https://zelzalworld.com/004
+URL:https://zelzalworld.com/004
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: ZELZAL Open Call 004: The Beauty of the Margins
+END:VALARM
+END:VEVENT
+END:VCALENDAR

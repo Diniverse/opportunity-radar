@@ -1,0 +1,11 @@
+[
+  {"name": "Colossal", "url": "https://www.thisiscolossal.com/feed/", "format": "RSS", "category_hint": "Art & open calls"},
+  {"name": "ArtsHub Australia", "url": "https://www.artshub.com.au/feed/", "format": "RSS", "category_hint": "Art & open calls"},
+  {"name": "ArtsHub UK", "url": "https://www.artshub.co.uk/feed/", "format": "RSS", "category_hint": "Art & open calls"},
+  {"name": "UKRI Funding Opportunities", "url": "https://www.ukri.org/opportunity/feed/", "format": "RSS", "category_hint": "Funding & grants"},
+  {"name": "Commonwealth Foundation", "url": "https://commonwealthfoundation.com/feed/", "format": "RSS", "category_hint": "Funding & grants"},
+  {"name": "Arts at CERN", "url": "https://arts.cern/feed/", "format": "RSS", "category_hint": "Creative tech & XR"},
+  {"name": "ESA Top News", "url": "https://www.esa.int/rssfeed/TopNews", "format": "RSS", "category_hint": "PhDs & research"},
+  {"name": "GOV.UK news search: grant", "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=grant", "format": "Atom", "category_hint": "Funding & grants"},
+  {"name": "GOV.UK DCMS", "url": "https://www.gov.uk/government/organisations/department-for-culture-media-and-sport.atom", "format": "Atom", "category_hint": "Funding & grants"}
+]
