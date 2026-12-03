@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:500-capp-street-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: 500 Capp Street Artist Open Call 2027 (exhibition + archiv
@@ -25,7 +25,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a4-chengdu-residency-2028@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: A4 Residency Art Center International Residency Fellowship
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aberdeen-ahrc-dla-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: AHRC Doctoral Landscape Award Studentships 2027
@@ -57,8 +57,25 @@ DESCRIPTION:7 days left: AHRC Doctoral Landscape Award Studentships 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:abertay-costar-virtual-production-research-engineer@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Closes: CoSTAR Virtual Production Research Engineer
+DESCRIPTION:Abertay University · Creative tech & XR · UK time · https:/
+ /freehire.me/jobs/costar-virtual-production-research-engineer-abertay-uni
+ versity-m7gbvcgy
+URL:https://freehire.me/jobs/costar-virtual-production-research-engineer-a
+ bertay-university-m7gbvcgy
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: CoSTAR Virtual Production Research Engineer
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ace-music-creators-growth-fund-r2-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Closes: Music Creators Growth Fund\, Round 2 (£10k–£20k for ar
@@ -75,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:adkx-air-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Adirondack Experience Artist-in-Residence 2027
@@ -92,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:africa-rising-music-conference-2027-artists@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Africa Rising Music Conference 2027: call for artists and 
@@ -112,7 +129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:akbank-short-film-festival-2027-international@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: 23rd Akbank Short Film Festival: International Competition
@@ -131,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:alternativa-film-festival-2027-africa-shorts@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Closes: Alternativa Film Festival 2027 open call (African shorts c
@@ -149,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:am-journal-42-machine-intelligence-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Closes: AM Journal of Art and Media Studies No. 42 (April 2027): c
@@ -167,7 +184,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amsterdam-light-festival-16@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Amsterdam Light Festival Edition 16 Open Call
@@ -182,7 +199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:anf-kekere-storytellers-fund@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Kekere Storytellers Fund
@@ -199,7 +216,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:anzja-open-issue-july-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: Australian and New Zealand Journal of Art: Open Issue (Jul
@@ -218,7 +235,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aoyf-human-rights-photo-prize-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Closes: 7th AOYF Human Rights Photography Prize 2027
@@ -234,7 +251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apexart-international-open-call-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Closes: apexart International Open Call (2027–28 season)
@@ -250,18 +267,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:archaive-ai-cultural-memory-residency-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: ARCHAIVE Residencies on Generative AI and Cultural Memory 
  2027
 DESCRIPTION:archaive consortium (incl. Netherlands Institute for Sound & V
- ision)\, Creative Europe · Creative tech & XR · extended to 14 Dec 2026
- \, 23:55 CET (22:55 UK)\, per archaive_eu's Instagram post of 1 Dec 2026 
- · https://on-the-move.org/news/archaive-residency-ai-and-cultural-memory
- -2027-germany-italy-netherlands-portugal-spain-remote
-URL:https://on-the-move.org/news/archaive-residency-ai-and-cultural-memory
- -2027-germany-italy-netherlands-portugal-spain-remote
+ ision)\, Creative Europe · Creative tech & XR · 7 Dec 2026\, 23:55 CET 
+ (22:55 UK) per archaive.eu call page (checked 2 Dec 2026)\; no extension 
+ shown there · https://archaive.eu/news/international-open-call-for-artis
+ ts/
+URL:https://archaive.eu/news/international-open-call-for-artists/
 BEGIN:VALARM
 TRIGGER:-P7D
 ACTION:DISPLAY
@@ -271,7 +287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:are-2027-artistic-research-exhibition@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Closes: ARE 2027: Artistic Research Exhibition open call
@@ -287,7 +303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aries-dtp-coastal-marine-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Closes: ARIES NERC DTP PhD Studentships (October 2027): coastal\, 
@@ -307,7 +323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:articule-proposals-2027-28@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: articule Call for Proposals 2027–2028 programming
@@ -324,7 +340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asri-biocreative-overflow-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Closes: ASRI Special Issue #35: 'Biocreative Overflow: Matter\, Co
@@ -343,7 +359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:auckland-doctoral-scholarship-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Closes: University of Auckland Doctoral Scholarship (2027 rounds)
@@ -364,7 +380,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:autograph-our-bodies-unruly@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Call for Photographs: Our Bodies that are Unruly
@@ -380,7 +396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aworth-junior-surveyor-laser-scanning@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Junior Land & Building Surveyor
@@ -394,8 +410,23 @@ DESCRIPTION:7 days left: Junior Land & Building Surveyor
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:aziz-rmc-journalist-internship-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Closes: Journalist Internship (Religion Media Centre)
+DESCRIPTION:The Aziz Foundation with Religion Media Centre · Graduate sch
+ emes & jobs · https://www.azizfoundation.org.uk/internships/
+URL:https://www.azizfoundation.org.uk/internships/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Journalist Internship (Religion Media Centre)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:barnsley-fc-media-executive-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Closes: Media Executive (Media & Social)
@@ -411,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bayimba-festival-2027-call-for-artists@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Closes: Bayimba Festival 2027 – Call for Artists
@@ -426,7 +457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bcu-ahrc-dla-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Closes: AHRC Doctoral Landscape Awards (Sept 2027 entry)
@@ -441,7 +472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bdmg-project-assistant-collections-reimagined@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Closes: Project Assistant – Collections Reimagined (museum store
@@ -461,7 +492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bettys-taylors-group-communications-assistant@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Closes: Group Communications Assistant (12-month FTC)
@@ -475,8 +506,23 @@ DESCRIPTION:7 days left: Group Communications Assistant (12-month FTC)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:beverley-grammar-lsa-level1@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Learning Support Assistant Level 1
+DESCRIPTION:Beverley Grammar School · Graduate schemes & jobs · https://
+ www.eastridingcouncil.jobs/job-search/?entry=eryc010016
+URL:https://www.eastridingcouncil.jobs/job-search/?entry=eryc010016
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Learning Support Assistant Level 1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:beyond-the-blue-planet-symposium-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Closes: CFP: Beyond the Blue Planet – Outer Space\, Inner Space\
@@ -493,7 +539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bfi-player-motion-design-system-tender@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: BFI Player Motion Design System and Audiovisual Brand Tool
@@ -512,7 +558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bibliothek-andreas-zust-residency-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Bibliothek Andreas Züst Studio Residency Stipend 2027 (du
@@ -530,7 +576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:binario-gnration-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: binário 2027: art & technology performance open call
@@ -546,7 +592,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:biscuit-gallery-grid-next-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: grid next: 2027 Emerging Artists Showcase
@@ -563,7 +609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:blast-theory-artists-assistant-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Closes: Artists' Assistant
@@ -579,25 +625,8 @@ DESCRIPTION:7 days left: Artists' Assistant
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bloomsbury-editorial-assistant-business-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: Editorial Assistant\, Bloomsbury Academic (Business)
-DESCRIPTION:Bloomsbury Publishing · Graduate schemes & jobs · 23:59 UK t
- ime · https://bloomsbury.current-vacancies.com/Jobs/Advert/4383699?cid=2
- 029
-URL:https://bloomsbury.current-vacancies.com/Jobs/Advert/4383699?cid=2029
-BEGIN:VALARM
-TRIGGER:-P7D
-ACTION:DISPLAY
-DESCRIPTION:7 days left: Editorial Assistant\, Bloomsbury Academic (Busine
- ss)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:blue-cross-social-media-officer-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Closes: Social Media Officer
@@ -613,7 +642,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bm-acm-care-access-reading@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Closes: Assistant Collection Manager: Care & Access (BM_ARC)
@@ -629,7 +658,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:boels-technician-survey-laser-leeds@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Technician – Survey & Laser
@@ -644,7 +673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bridlington-school-l3-ta-inclusion@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: Level 3 Teaching Assistant (Inclusion)
@@ -661,7 +690,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:brighton-project-assistant-digitisation-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Project Assistant (Digitisation)
@@ -677,8 +706,26 @@ DESCRIPTION:7 days left: Project Assistant (Digitisation)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:brighton-technical-instructor-photography@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Closes: Technical Instructor (Photography)\, 30 hours per week
+DESCRIPTION:University of Brighton · Graduate schemes & jobs · UK time 
+ · https://freehire.me/jobs/technical-instructor-photography-30-hours-per
+ -week-university-of-brighton-5led6scc
+URL:https://freehire.me/jobs/technical-instructor-photography-30-hours-per
+ -week-university-of-brighton-5led6scc
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Technical Instructor (Photography)\, 30 hours per
+  week
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:bristol-cdt-practice-oriented-ai-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Closes: UKRI CDT in Practice-Oriented AI\, Sept 2027 entry (Round 
@@ -695,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:british-council-nxtnow-uk-germany-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Closes: NXT:now UK–Germany grant for artistic collaborations
@@ -711,8 +758,43 @@ DESCRIPTION:7 days left: NXT:now UK–Germany grant for artistic collabora
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:british-science-festival-2027-open-call@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Closes: British Science Festival 2027 (Manchester): Open Call for 
+ events\, performances and installations
+DESCRIPTION:British Science Association with the University of Manchester\
+ , Manchester Metropolitan University and the University of Salford · Cal
+ ls for papers & festivals · 23:59 UK time. Optional Open Call webinar 9 
+ Dec 2026\, 12:00 (recorded). · https://britishsciencefestival.org/open-c
+ all/
+URL:https://britishsciencefestival.org/open-call/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: British Science Festival 2027 (Manchester): Open 
+ Call for events\, performances and installations
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brough-primary-midday-supervisor@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Closes: Midday Supervisor
+DESCRIPTION:Brough Primary School · Graduate schemes & jobs · https://ww
+ w.eastridingcouncil.jobs/job-search/?entry=eryc010078
+URL:https://www.eastridingcouncil.jobs/job-search/?entry=eryc010078
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Midday Supervisor
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:brown-mcm-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: PhD in Modern Culture and Media (Fall 2027)
@@ -728,7 +810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-media-study-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Closes: PhD in Media Study (2027-28 entry)
@@ -743,8 +825,24 @@ DESCRIPTION:7 days left: PhD in Media Study (2027-28 entry)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bwp-junior-videographer-manchester@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Closes: Junior Videographer
+DESCRIPTION:BWP · Graduate schemes & jobs · https://jobs.recruit.charlie
+ hr.com/bwp/junior-videographer/view-job?q=desc&isFrame=false
+URL:https://jobs.recruit.charliehr.com/bwp/junior-videographer/view-job?q=
+ desc&isFrame=false
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Junior Videographer
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:c-magazine-c166-unthemed-pitches@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: C Magazine C166 call for pitches (unthemed)
@@ -760,7 +858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:caine-prize-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Closes: AKO Caine Prize for African Writing 2027
@@ -775,7 +873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cairdeas-kinship-residency-ullapool-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Càirdeas / The Kinship Residency 2027 (BPOC artists)
@@ -792,7 +890,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cambridge-chia-phd-gates-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Closes: PhD in Human-Inspired AI (CHIA)\, with Gates Cambridge or 
@@ -811,7 +909,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cambridge-digital-minds-fellowship-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: Cambridge Digital Minds Fellowship 2027
@@ -828,7 +926,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:castlewellan-living-history-archiving-tender@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Closes: Living History Archiving Project – Castlewellan Historic
@@ -848,7 +946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cat-trainee-archaeologists-harlow-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Trainee Archaeologists and Archaeologists
@@ -864,7 +962,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cau-field-archaeologist-x15-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Closes: Field Archaeologist (15 posts\, 12-month fixed term)
@@ -882,7 +980,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cern-summer-student-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Closes: CERN Summer Student Programme 2027
@@ -900,7 +998,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cewe-photo-award-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Closes: CEWE Photo Award 2027
@@ -914,8 +1012,26 @@ DESCRIPTION:7 days left: CEWE Photo Award 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:changemakerxchange-responsible-tech-ai-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Closes: Changemakers for Responsible Tech & AI 2026–2027 (Europe
+  cohort)
+DESCRIPTION:ChangemakerXchange (supported by SAP) · Studio & startup supp
+ ort · Time zone not stated (organiser is in Berlin\, CET = UK +1h) · ht
+ tps://changemakerxchange.org/ai/
+URL:https://changemakerxchange.org/ai/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Changemakers for Responsible Tech & AI 2026–202
+ 7 (Europe cohort)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:charles-allis-air-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Charles Allis Art Museum Artist in Residence 2027
@@ -930,8 +1046,26 @@ DESCRIPTION:7 days left: Charles Allis Art Museum Artist in Residence 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:chi-2027-posters-src@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Closes: CHI 2027: Posters and Student Research Competition
+DESCRIPTION:ACM SIGCHI (CHI 2027) · Calls for papers & festivals · 23:59
+  AoE = 11:59 GMT on 22 Jan (posters\, demos and SRC). Gary Marsden award 
+ cycles: 9 Jan\, 9 Feb or 9 Mar. · https://chi2027.acm.org/authors/poster
+ s/
+URL:https://chi2027.acm.org/authors/posters/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: CHI 2027: Posters and Student Research Competitio
+ n
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:clab-future-vision-lab-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Closes: FUTURE VISION LAB 2027 Open Call (dome works)
@@ -948,7 +1082,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cmu-hcii-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Closes: PhD in Human-Computer Interaction (Fall 2027)
@@ -963,7 +1097,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnn-london-video-internships-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Closes: Digital Video\, Features Video Editor and Style internship
@@ -981,8 +1115,23 @@ DESCRIPTION:7 days left: Digital Video\, Features Video Editor and Style i
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cogora-reporter-the-pharmacist@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Closes: Reporter\, The Pharmacist
+DESCRIPTION:Cogora · Graduate schemes & jobs · https://www.journoresourc
+ es.org.uk/job/reporter-the-pharmacist/
+URL:https://www.journoresources.org.uk/job/reporter-the-pharmacist/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Reporter\, The Pharmacist
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:collective-encounters-participation-producer@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Participation Producer
@@ -997,7 +1146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cornell-performing-media-arts-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: PhD in Performing and Media Arts (Fall 2027)
@@ -1013,7 +1162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:costar-ai-for-creativity-pilot-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Closes: CoSTAR AI for Creativity Pilot Call
@@ -1031,7 +1180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:costar-creative-intelligence-award@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Closes: The Creative Intelligence Award
@@ -1046,7 +1195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cove-park-awarded-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Cove Park Awarded Residencies 2027–28
@@ -1063,7 +1212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:craftspace-shadow-artist-40-objects@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Closes: Shadow Artist – 40 Objects for 40 Years on Tour (communi
@@ -1080,7 +1229,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:createch-icure-discover-jan-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Closes: CreaTech ICURe Discover (January 2027 cohort)
@@ -1096,7 +1245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cura-terrae-project-archaeologist-barnard-castle@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Closes: Project Archaeologist
@@ -1111,7 +1260,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daad-berlin-2028-sound-film@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: DAAD Artists-in-Berlin Program 2028 (music & sound\, film)
@@ -1127,7 +1276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daiwa-small-grants-mar-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Closes: Daiwa Foundation Small Grants (March 2027 round)
@@ -1143,7 +1292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dariah-transformations-archiving-otherwise-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Closes: Transformations (DARIAH journal) special issue: Archiving 
@@ -1166,7 +1315,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dariah-transformations-engagement-issue-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Closes: Transformations (DARIAH journal) third call: Digital Arts 
@@ -1189,8 +1338,45 @@ DESCRIPTION:7 days left: Transformations (DARIAH journal) third call: Digi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:digra-2027-wellington@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Closes: DiGRA 2027: papers\, posters\, exhibitions and Early Caree
+ r Researchers Showcase
+DESCRIPTION:Digital Games Research Association (Massey University) · Call
+ s for papers & festivals · Papers/extended abstracts 29 Jan 2027 AoE (11
+ :59 GMT 30 Jan)\; posters\, exhibitions\, showcase\, workshops 16 Mar 202
+ 7. · https://easychair.org/cfp/DiGRA2027
+URL:https://easychair.org/cfp/DiGRA2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: DiGRA 2027: papers\, posters\, exhibitions and Ea
+ rly Career Researchers Showcase
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dis-2027-pictorials-interactivity-arts@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Closes: DIS 2027: Pictorials and Interactivity & Arts calls
+DESCRIPTION:ACM DIS 2027 (KTH Royal Institute of Technology) · Calls for 
+ papers & festivals · Pictorials: title/abstract 11 Jan\, full pictorial 
+ 18 Jan (23:59 AoE = 11:59 GMT next day). Interactivity & Arts: 19 Feb 202
+ 7 AoE (11:59 GMT 20 Feb). · https://dis.acm.org/2027/interactivity-arts/
+URL:https://dis.acm.org/2027/interactivity-arts/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: DIS 2027: Pictorials and Interactivity & Arts cal
+ ls
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dominion-ii-black-spec-fic-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Closes: Dominion II: Speculative Stories of Black Resistance from 
@@ -1211,7 +1397,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doncaster-rovers-academy-reporter@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Academy Reporter (casual)
@@ -1226,7 +1412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:doncaster-rovers-content-executive@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Content Executive
@@ -1241,7 +1427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-lcal-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Closes: Leverhulme Centre for Algorithmic Life PhD Studentships (O
@@ -1261,7 +1447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-transformative-humanities-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: Transformative Humanities PhD Studentships 2027
@@ -1278,7 +1464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:earth-photo-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Closes: Earth Photo 2027 open call (photography and moving image)
@@ -1295,7 +1481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecl-virtual-intern-program-jan-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Empathic Computing Lab Virtual Intern Program\, January 20
@@ -1315,7 +1501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecozona-autumn-2027-conflict-body-class@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: Ecozon@ Autumn 2027 special focus: Conflict\, Body\, Class
@@ -1335,7 +1521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ehin-art-science-residencies-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: European Hybrid Intelligence Network: 6 art-science reside
@@ -1353,7 +1539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eit-catalyse-neb-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: EIT Community New European Bauhaus: Catalyse NEB 2027 star
@@ -1373,7 +1559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emaf-2027-call@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: European Media Art Festival 2027: Call for Entries
@@ -1389,7 +1575,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:emmanuel-college-residency-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: Emmanuel College Artist Residency 2027 (Photography strand
@@ -1406,7 +1592,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:english-academy-review-african-knowledge-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: English Academy Review special issue: Beyond the Colonial 
@@ -1426,8 +1612,23 @@ DESCRIPTION:7 days left: English Academy Review special issue: Beyond the
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:eryc-customer-information-assistant-bridlington@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Closes: Customer Information Assistant
+DESCRIPTION:East Riding of Yorkshire Council · Graduate schemes & jobs ·
+  https://www.eastridingcouncil.jobs/job-search/?entry=eryc010015
+URL:https://www.eastridingcouncil.jobs/job-search/?entry=eryc010015
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Customer Information Assistant
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:eryc-senior-digital-comms-officer@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: Senior Digital Communications Officer (maternity cover)
@@ -1443,7 +1644,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:esa-ba-arctic-security-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Closes: ESA Business Applications: Arctic Region\, Security & Crit
@@ -1462,7 +1663,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:esa-eo-excellence-award-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Closes: Earth Observation Excellence Award 2027
@@ -1479,7 +1680,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:esa-xr-hackathon-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Closes: ESA XR Hackathon 2027
@@ -1494,7 +1695,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:esmp-podcasting-sound-communication-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Closes: Estudios sobre el Mensaje Periodístico special issue: Tra
@@ -1513,8 +1714,28 @@ DESCRIPTION:7 days left: Estudios sobre el Mensaje Periodístico special i
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:eva-london-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Closes: EVA London 2027: call for papers\, demos and the postgradu
+ ate Research Workshop
+DESCRIPTION:EVA London (BCS\, The Chartered Institute for IT) · Calls for
+  papers & festivals · Main proposals 11 Jan 2027 via EasyChair (time zon
+ e not stated\, treat as UK time)\; Research Workshop applications by 22 F
+ eb 2027 if places remain. · https://eva-london.org/eva-london-2027/propo
+ se/
+URL:https://eva-london.org/eva-london-2027/propose/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: EVA London 2027: call for papers\, demos and the 
+ postgraduate Research Workshop
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:exeter-arctic-permafrost-sar-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Closes: PhD: Multi-mission satellite radar for monitoring permafro
@@ -1535,7 +1756,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:exeter-gw4-insar-soil-moisture-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Closes: NERC GW4+ DTP PhD: Exploiting InSAR Loop Closure for Monit
@@ -1553,7 +1774,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:exeter-hass-intl-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Closes: HASS International Student PhD Studentships 2027 (ref 6031
@@ -1570,7 +1791,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:exeter-surfing-ocean-observation-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Closes: PhD Studentship: Sensing the Ocean Through Surfing – A N
@@ -1589,7 +1810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fini-2027-international-image-contest@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Closes: Concurso Internacional de la Imagen FINI 2027 (photography
@@ -1608,7 +1829,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:folger-artistic-research-fellowship-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: Artistic Research Fellowships 2027-28
@@ -1625,8 +1846,26 @@ DESCRIPTION:7 days left: Artistic Research Fellowships 2027-28
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:fondazione-meno-in-situ-residencies-tunisia@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Closes: IN-SITU artistic residencies\, Medina of Tunis & Zaghouan
+DESCRIPTION:Fondazione MeNO (Interreg NEXT Italie-Tunisie) · Art & open c
+ alls · No time stated\; call says 'entro il 20 dicembre 2026' · https:/
+ /www.fondazionemeno.org/avviso-selezione-residenze-artistiche-in-situ/
+URL:https://www.fondazionemeno.org/avviso-selezione-residenze-artistiche-i
+ n-situ/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: IN-SITU artistic residencies\, Medina of Tunis & 
+ Zaghouan
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:forum-plus-solidarity-imagination-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: FORUM+ call for contributions: 'Solidarity as a form of im
@@ -1643,7 +1882,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:frankfurt-moves-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Frankfurt Moves! Residency 2027 for emerging performing ar
@@ -1661,7 +1900,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:frieze-new-writers-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Closes: Frieze New Writers Programme 2027
@@ -1677,7 +1916,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:frontline-trainee-social-worker-wakefield-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Closes: Trainee Social Worker (Approach Social Work) – Castlefor
@@ -1695,7 +1934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fstop-magazine-141-abstraction@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Closes: F-Stop Magazine Issue #141: Abstraction
@@ -1710,7 +1949,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:future-worlds-prize-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Closes: Future Worlds Prize 2027 for Fantasy & Science Fiction Wri
@@ -1727,7 +1966,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fyvie-old-home-farm-interpretation-tender@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Interpretive and Wayfinding Design – Old Home Farm\, Fyv
@@ -1746,7 +1985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-latam-big-festival-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: gamescom latam BIG Festival 2027: free indie game submissi
@@ -1764,7 +2003,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gatech-digital-media-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Closes: PhD in Digital Media (Fall 2027)
@@ -1781,7 +2020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gatech-hcc-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: PhD in Human-Centered Computing (Fall 2027)
@@ -1798,7 +2037,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-sasakawa-small-grants-dec-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Great Britain Sasakawa Foundation Small Grants (UK office\
@@ -1816,7 +2055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:george-town-festival-2027-open-call@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: George Town Festival 2027 International Open Call
@@ -1832,7 +2071,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:glasgow-ahrc-dla-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: AHRC Doctoral Landscape Awards 2027\, College of Arts & Hu
@@ -1851,7 +2090,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:glasgow-computing-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: PhD Studentships 2027 – Computing Science
@@ -1868,7 +2107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gleam-2027-light-art-rfp@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Closes: GLEAM 2027 Request for Proposals: large-scale light-based 
@@ -1885,7 +2124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:global-black-thought-transnational-black-feminist@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Closes: Global Black Thought special issue: Transnational Black Fe
@@ -1904,7 +2143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:global-game-jam-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Closes: Global Game Jam 2027 (online or local jam sites)
@@ -1918,8 +2157,25 @@ DESCRIPTION:7 days left: Global Game Jam 2027 (online or local jam sites)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:goldsmiths-uk-student-recruitment-officer-matcover@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Closes: UK Student Recruitment Officer (Maternity Cover)
+DESCRIPTION:Goldsmiths\, University of London · Graduate schemes & jobs 
+ · UK time · https://freehire.me/jobs/uk-student-recruitment-officer-mat
+ ernity-cover-goldsmiths-university-of-london-ldseifuc
+URL:https://freehire.me/jobs/uk-student-recruitment-officer-maternity-cove
+ r-goldsmiths-university-of-london-ldseifuc
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: UK Student Recruitment Officer (Maternity Cover)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:gorilla-gorilla-production-assistant-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Closes: Production Assistant (video and animation agency)
@@ -1936,7 +2192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:grain-young-photographers-commission-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: National Open Call – Young Photographers (£2\,000 commi
@@ -1955,7 +2211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:great-escape-2027-artist-applications@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Closes: The Great Escape 2027 – Artist Applications
@@ -1970,7 +2226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:guildhe-communications-officer-remote@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Closes: Communications Officer (remote)
@@ -1985,41 +2241,8 @@ DESCRIPTION:7 days left: Communications Officer (remote)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:hachette-editorial-assistant-little-brown-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: Editorial Assistant (Little\, Brown / Sphere)
-DESCRIPTION:Hachette UK · Graduate schemes & jobs · https://opportunitie
- s.creativeaccess.org.uk/job/editorial-assistant-48983
-URL:https://opportunities.creativeaccess.org.uk/job/editorial-assistant-48
- 983
-BEGIN:VALARM
-TRIGGER:-P7D
-ACTION:DISPLAY
-DESCRIPTION:7 days left: Editorial Assistant (Little\, Brown / Sphere)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:headland-trainee-account-executive-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: Trainee Account Executive (February 2027 intake)
-DESCRIPTION:Headland · Graduate schemes & jobs · listing also shows 14 D
- ec · https://opportunities.creativeaccess.org.uk/job/trainee-account-exe
- cutive-48576
-URL:https://opportunities.creativeaccess.org.uk/job/trainee-account-execut
- ive-48576
-BEGIN:VALARM
-TRIGGER:-P7D
-ACTION:DISPLAY
-DESCRIPTION:7 days left: Trainee Account Executive (February 2027 intake)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:hes-creative-learning-codesign-framework@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Closes: Creative Learning Co-design Projects for HES Heritage Site
@@ -2037,8 +2260,25 @@ DESCRIPTION:7 days left: Creative Learning Co-design Projects for HES Heri
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:heyca-business-support-data-coordinator@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Closes: Business Support & Data Coordinator (Connect to Work)
+DESCRIPTION:Hull and East Yorkshire Combined Authority · Graduate schemes
+  & jobs · https://www.eastridingcouncil.jobs/job-search/?entry=eryc01005
+ 8
+URL:https://www.eastridingcouncil.jobs/job-search/?entry=eryc010058
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Business Support & Data Coordinator (Connect to W
+ ork)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:hias-fellowships-2028-29@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Closes: HIAS Fellowships 2028–2029 (artists and cultural profess
@@ -2055,8 +2295,31 @@ DESCRIPTION:7 days left: HIAS Fellowships 2028–2029 (artists and cultura
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:hku-future-media-ra-video-social@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Closes: Research Assistant I\, School of Future Media (video produ
+ ction and post-production\, events and social media)\, several posts
+DESCRIPTION:The University of Hong Kong · Graduate schemes & jobs · Hong
+  Kong time (HKT\, 8 hours ahead of UK)\; may close earlier if filled · h
+ ttps://freehire.me/jobs/research-assistant-i-in-the-school-of-future-medi
+ a-video-production-post-production-events-and-social-media-several-posts-
+ the-university-of-hong-kong-q5zul447
+URL:https://freehire.me/jobs/research-assistant-i-in-the-school-of-future-
+ media-video-production-post-production-events-and-social-media-several-po
+ sts-the-university-of-hong-kong-q5zul447
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Research Assistant I\, School of Future Media (vi
+ deo production and post-production\, events and social media)\, several p
+ osts
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:hkust-gz-cma-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Closes: PhD in Computational Media and Arts\, HKUST (Guangzhou)\, 
@@ -2076,7 +2339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hub-school-learning-support-officer@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Learning Support Officer (2 posts)
@@ -2090,8 +2353,44 @@ DESCRIPTION:7 days left: Learning Support Officer (2 posts)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:huddersfield-internal-comms-coordinator@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Closes: Internal Communications Coordinator (Media Relations Team)
+DESCRIPTION:University of Huddersfield · Graduate schemes & jobs · UK ti
+ me · https://freehire.me/jobs/internal-communications-coordinator-univer
+ sity-of-huddersfield-vozjwcus
+URL:https://freehire.me/jobs/internal-communications-coordinator-universit
+ y-of-huddersfield-vozjwcus
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Internal Communications Coordinator (Media Relati
+ ons Team)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hull-ccer-coasts-estuaries-cpd-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: Coasts and Estuaries CPD (Coastal Change and Management) 
+ – free places
+DESCRIPTION:University of Hull with Changing Coasts East Riding (CCER) · 
+ Funding & grants · Free-place applications close Friday 11 Dec 2026 (UK 
+ time). · https://orlo.uk/i0x1n
+URL:https://orlo.uk/i0x1n
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Coasts and Estuaries CPD (Coastal Change and Mana
+ gement) – free places
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:hull-east-riding-trust-grants-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Closes: Hull & East Riding Trust grants for local charitable group
@@ -2109,7 +2408,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hull-trinity-house-ta-level2-7503@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Closes: Teaching Assistant Level 2 (7503)
@@ -2126,7 +2425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hull-white-rose-esrc-dtp-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Closes: ESRC White Rose DTP Studentships 2027/28 (Hull & Leeds)
@@ -2145,7 +2444,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:humane-slaughter-assoc-sci-comms-content-assistant@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Scientific Communications and Content Assistant (remote)
@@ -2163,7 +2462,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:humboldt-residency-oceanic-horizons-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Humboldt Residency Programme 2027: Oceanic Horizons
@@ -2182,7 +2481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:idea-vila-damer-prize-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Closes: IDEA – Vila d'Amer International Visual Arts Prize (1st 
@@ -2198,8 +2497,27 @@ DESCRIPTION:7 days left: IDEA – Vila d'Amer International Visual Arts Pr
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:imagining-impossible-vol6-immersion@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Closes: Imagining the Impossible Vol. 6: Immersion and Emergence i
+ n the Fantastic (call for papers)
+DESCRIPTION:Imagining the Impossible: International Journal for the Fantas
+ tic in Contemporary Media (Royal Danish Library) · Calls for papers & fe
+ stivals · Article submission deadline 11 Dec 2026 (per CFP listing) · h
+ ttps://call-for-papers.sas.upenn.edu/node/108864
+URL:https://call-for-papers.sas.upenn.edu/node/108864
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Imagining the Impossible Vol. 6: Immersion and Em
+ ergence in the Fantastic (call for papers)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:imperial-presidents-phd-2027-round2@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Closes: President's PhD Scholarships 2027-28 (Round 2)
@@ -2218,7 +2536,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:innotech-web-designer-brampton-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Web Designer
@@ -2234,7 +2552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:interwoven-textile-residencies-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Interwoven Residencies in Early European Textiles 2027
@@ -2252,7 +2570,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itv-sport-technical-trainee-creative-access@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: Technical Trainee\, ITV Sport (12-month traineeship)
@@ -2269,7 +2587,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jags-theatre-technician-southwark@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Theatre Technician
@@ -2284,7 +2602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jampot-social-media-executive-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Closes: Social Media Executive
@@ -2301,7 +2619,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jar-open-call-jan-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: Journal for Artistic Research – Open Call (31 January 20
@@ -2317,8 +2635,28 @@ DESCRIPTION:7 days left: Journal for Artistic Research – Open Call (31 J
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:journalism-practice-immersive-journalism-si@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: Journalism Practice special issue: Immersive Journalism - 
+ Practices\, Challenges and Futures Across Diverse Contexts
+DESCRIPTION:Journalism Practice (Taylor & Francis) · Calls for papers & f
+ estivals · Abstracts reportedly due 10 Jan 2027\, full papers 15 Jul 202
+ 7 - confirm · https://think.taylorandfrancis.com/special_issues/immersiv
+ e-journalism-practices-challenges-and-futures-across-diverse-contexts/
+URL:https://think.taylorandfrancis.com/special_issues/immersive-journalism
+ -practices-challenges-and-futures-across-diverse-contexts/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Journalism Practice special issue: Immersive Jour
+ nalism - Practices\, Challenges and Futures Across Diverse Contexts
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:kala-media-arts-fellowship-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Closes: Kala Media Arts Fellowship 2027-28
@@ -2335,7 +2673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kaust-phd-fellowship-fall-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Closes: KAUST Fellowship PhD\, Fall 2027 (Round 2)\, e.g. Computer
@@ -2353,7 +2691,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kcl-ah-studentships-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Closes: King's Arts & Humanities PhD Studentships 2027 (incl. AHRC
@@ -2371,7 +2709,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:keats-shelley-essay-prize-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Closes: Keats-Shelley Essay Prize 2027
@@ -2385,8 +2723,28 @@ DESCRIPTION:7 days left: Keats-Shelley Essay Prize 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:kent-ahrc-dla-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Closes: Fully funded AHRC Doctoral Landscape Awards at Kent (Arts 
+ & Humanities)\, October 2027 entry
+DESCRIPTION:University of Kent\, Graduate and Researcher College · PhDs &
+  research · Kent deadline Monday 15 February 2027\, 23:59 GMT (all steps
+  must be completed) · https://www.kent.ac.uk/graduate-researcher-college
+ /ukri-collaborative-studentships/ahrc-landscape-awards
+URL:https://www.kent.ac.uk/graduate-researcher-college/ukri-collaborative-
+ studentships/ahrc-landscape-awards
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Fully funded AHRC Doctoral Landscape Awards at Ke
+ nt (Arts & Humanities)\, October 2027 entry
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ktp-2026-27-round4@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Closes: Knowledge Transfer Partnership (KTP) 2026–27 Round 4
@@ -2404,7 +2762,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lagos-review-loss-grief-essays@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Writing Loss & Grief – Call for Essays
@@ -2420,8 +2778,26 @@ DESCRIPTION:7 days left: Writing Loss & Grief – Call for Essays
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:latente-25-speculative-visual-languages-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Closes: Latente No. 25 (2027): Fictions for a Possible Hope - Spec
+ ulative Visual Languages of Power\, Pain and History
+DESCRIPTION:Latente\, Universidad de La Laguna · Calls for papers & festi
+ vals · Articles (monograph\, miscellany\, reviews) due 10 Jan 2027 · ht
+ tps://www.ull.es/revistas/index.php/latente/en/announcement/view/168
+URL:https://www.ull.es/revistas/index.php/latente/en/announcement/view/168
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Latente No. 25 (2027): Fictions for a Possible Ho
+ pe - Speculative Visual Languages of Power\, Pain and History
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:latin-programme-poetry-prize-vii@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Closes: The Latin Programme Poetry Prize VII: 'dum spiro\, spero'
@@ -2437,7 +2813,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:launchpad-connect-yorkshire-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Launchpad Connect: Yorkshire music/producer mentoring prog
@@ -2454,7 +2830,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:laval-virtual-awards-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Closes: Laval Virtual Awards 2027
@@ -2470,7 +2846,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lce-poty-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Closes: LCE Photographer of the Year 2027
@@ -2485,7 +2861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leeds-educational-engagement-officer@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Closes: Educational Engagement Officer\, Health Sciences (Grade 5)
@@ -2502,7 +2878,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leeds-media-comms-phd-scholarships-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Closes: School of Media and Communication PhD Scholarships 2027
@@ -2520,7 +2896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leeds-pci-phd-scholarship-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Closes: School of Performance & Cultural Industries Doctoral Schol
@@ -2539,7 +2915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leeds-playhouse-sirens-assistant-director-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Assistant Director\, Sirens (Courtyard theatre\, Mar–Apr
@@ -2557,8 +2933,25 @@ DESCRIPTION:7 days left: Assistant Director\, Sirens (Courtyard theatre\,
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:leeds-ra-digital-humanities-ahcpr1090@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Closes: Research Assistant in Philosophy\, Religion and History of
+  Science (digital humanities\, archival images)\, ref AHCPR1090
+DESCRIPTION:University of Leeds · PhDs & research · UK time · https://j
+ obs.leeds.ac.uk/vacancy.aspx?ref=AHCPR1090
+URL:https://jobs.leeds.ac.uk/vacancy.aspx?ref=AHCPR1090
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Research Assistant in Philosophy\, Religion and H
+ istory of Science (digital humanities\, archival images)\, ref AHCPR1090
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:leeds-teaching-space-technical-assistant@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Closes: Teaching Space Technical Assistant (Grade 4)\, ref FDAVS10
@@ -2574,23 +2967,8 @@ DESCRIPTION:7 days left: Teaching Space Technical Assistant (Grade 4)\, re
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:leeds-united-digital-media-marketing-exec-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: Digital Media and Marketing Executive
-DESCRIPTION:Leeds United · Graduate schemes & jobs · https://www.leedsun
- ited.com/en/club/careers
-URL:https://www.leedsunited.com/en/club/careers
-BEGIN:VALARM
-TRIGGER:-P7D
-ACTION:DISPLAY
-DESCRIPTION:7 days left: Digital Media and Marketing Executive
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:leiden-bioacoustic-permacomputing-phd@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Closes: PhD in Audio Machine Learning for Low-Tech Hardware (Bioac
@@ -2611,7 +2989,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leonardo-earth-climate-planetary-imagination@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Leonardo Focus Section: Earth\, Climate\, and Planetary Im
@@ -2630,7 +3008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lga-impact-graduate-programme-cohort-29@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Closes: Impact: The Local Government Graduate Programme (Cohort 29
@@ -2648,7 +3026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lift-schools-digital-content-producer@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: Digital Content Producer
@@ -2664,7 +3042,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ligeti-center-residency-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Closes: Artists & Scientists in Residence 2027: Where Sound Shapes
@@ -2681,7 +3059,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lincoln-technical-tutor-ai-chs370a@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: Technical Tutor - AI (ref CHS370A)
@@ -2696,7 +3074,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:liquid-blackness-black-essaysm-2028@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Closes: CFP: Black Essaysm – Formal Experimentations in Black Cr
@@ -2716,7 +3094,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lloyd-motor-group-videographer-editor-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Videographer and Editor
@@ -2732,7 +3110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:luton-sixth-form-marketing-services-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Provision of Marketing Services (incl. photography\, video
@@ -2750,7 +3128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:luxor-african-film-festival-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: 16th Luxor African Film Festival 2027: Short Film & Diaspo
@@ -2770,7 +3148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:magic-lantern-mervyn-heard-award-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Closes: Mervyn Heard Award (magic lantern / optical projection wor
@@ -2787,7 +3165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mamidakis-art-prize-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Closes: G. & A. Mamidakis Foundation Art Prize 2027
@@ -2803,7 +3181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manchester-pds-humanities-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: President's Doctoral Scholar Award 2027 (Humanities)
@@ -2820,8 +3198,27 @@ DESCRIPTION:7 days left: President's Doctoral Scholar Award 2027 (Humaniti
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:masters-review-winter-short-story-award-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Closes: The Masters Review Winter Short Story Award for New Writer
+ s 2026–27
+DESCRIPTION:The Masters Review · Art & open calls · 11:59pm PST on 31 Ja
+ n 2027 (07:59 GMT on 1 Feb 2027 UK time). Free entries are capped at 50\,
+  so they may run out sooner. · https://mastersreview.com/winter-short-st
+ ory-award-for-new-writers/
+URL:https://mastersreview.com/winter-short-story-award-for-new-writers/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: The Masters Review Winter Short Story Award for N
+ ew Writers 2026–27
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mbzuai-global-art-commission-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: MBZUAI Global Art Commission: site-specific installation f
@@ -2841,7 +3238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mbzuai-phd-cv-hci-fall-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: MBZUAI fully funded PhD\, Fall 2027 (Computer Vision or Hu
@@ -2859,7 +3256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mcml-munich-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: MCML Call for Fully Funded PhD Positions 2027
@@ -2875,7 +3272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:media-n-diy-new-media-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: Media-N Special Issue: DIY New Media
@@ -2891,7 +3288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mersey-primary-sen-support-officer-7969@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Closes: SEN Support Officer (7969)
@@ -2908,7 +3305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:microsoft-datacenter-academy-bootcamp-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: Microsoft Datacenter Academy Skilling Bootcamp (Jan 2027 c
@@ -2928,7 +3325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:middle-child-ings-mural-commission-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Closes: Mural Artist Commission: Ings theatre heritage
@@ -2943,8 +3340,24 @@ DESCRIPTION:7 days left: Mural Artist Commission: Ings theatre heritage
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:middleton-wolds-ta-level2@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Closes: Level 2 Teaching Assistant
+DESCRIPTION:Middleton on the Wolds C of E Primary (East Riding of Yorkshir
+ e Council) · Graduate schemes & jobs · https://www.eastridingcouncil.jo
+ bs/job-search/?entry=eryc010033
+URL:https://www.eastridingcouncil.jobs/job-search/?entry=eryc010033
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Level 2 Teaching Assistant
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mientras-tanto-cine-9-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Closes: Mientras tanto CINE\, 9th edition: international experimen
@@ -2963,7 +3376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:miner2major-sessional-heritage-engagement-dps@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20311024
 DTEND;VALUE=DATE:20311025
 SUMMARY:Closes: Miner2Major DPS – Sessional Workers Delivering Heritage 
@@ -2985,7 +3398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-fellowship-spring-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Closes: MLH Fellowship\, Spring 2027 batch (Software Engineering)
@@ -3002,7 +3415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:monash-mgs-intl-round1-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Closes: Monash Graduate Scholarship (international Round 1) – Ph
@@ -3022,7 +3435,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mozilla-fellowship-2027-28@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Closes: Mozilla Foundation Fellowship 2027/2028
@@ -3040,7 +3453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mute-photo-festival-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Closes: International Mute Photo Festival 2027 call: "Nature ate t
@@ -3059,7 +3472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nae-reside-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Closes: RESIDE 2027/28 Residency
@@ -3074,7 +3487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nao-graduate-audit-associate-newcastle-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: Graduate Audit Associate (ACA Training Scheme) September 2
@@ -3093,7 +3506,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:narrative-landscape-stories-they-forgot-to-tell@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Stories They Forgot to Tell: anthology of Nigerian short s
@@ -3114,7 +3527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ndcs-media-communications-officer-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Media & Communications Officer
@@ -3131,7 +3544,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:neasden-after-school-club-assistant-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: After School Club Assistant
@@ -3148,7 +3561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newberry-artists-in-residence-2027-28@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: Newberry Library Artists-in-Residence Fellowships 2027-28
@@ -3165,7 +3578,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newcastle-computing-ra@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Research Assistant/Associate
@@ -3180,7 +3593,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newimages-virtual-worlds-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Closes: NewImages Festival 2027: Virtual Worlds Competition
@@ -3196,7 +3609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:newland-st-johns-midday-supervisory-assistant@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Midday Supervisory Assistant (5 hours a week)
@@ -3213,7 +3626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nias-kb-fellowship-2027-28@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Closes: KB Fellowship at NIAS 2027–28 (artists and researchers)
@@ -3230,7 +3643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ninth-letter-print-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Closes: Ninth Letter (print): poetry\, fiction and essay submissio
@@ -3247,7 +3660,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nlnet-open-call-jan-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Closes: NLnet open call (NGI open-source tech grants)
@@ -3262,7 +3675,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nmd-ulster-scots-film-project-rfq-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Closes: Capturing Culture – an Ulster-Scots Film Project (RFQ 20
@@ -3283,7 +3696,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nmh-artistic-research-fellowships-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: PhD Programme in Artistic Research: Research Fellowships (
@@ -3302,7 +3715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nord-university-audiovisual-publics-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Closes: PhD Research Fellow: New audiovisual publics
@@ -3319,7 +3732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:northern-writers-awards-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Closes: Northern Writers' Awards 2027 (Fiction/Narrative Non-Ficti
@@ -3337,7 +3750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nottingham-ahrc-dla-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Closes: AHRC Doctoral Landscape Award PhD studentships\, 2027 entr
@@ -3357,7 +3770,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nottingham-cs-epsrc-dla-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Closes: EPSRC Doctoral Landscape Award PhD Studentships\, School o
@@ -3375,7 +3788,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:novo-nordisk-ovlisen-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Closes: Mads Øvlisen PhD Scholarships in Art History and Practice
@@ -3395,7 +3808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nrdc-climate-storytelling-fellowship-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: NRDC Climate Storytelling Fellowship 2027
@@ -3411,7 +3824,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nrm-great-hall-reinterpretation-tender@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: Lead Exhibition & Graphic Designer – National Railway Mu
@@ -3430,7 +3843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ntnu-kit-phd-digital-environments-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: PhD Candidate in Artistic Research\, Digital Environments 
@@ -3450,7 +3863,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nyuad-global-phd-fellowship-cs-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Closes: NYU Abu Dhabi Global PhD Student Fellowship in Computer Sc
@@ -3471,7 +3884,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oberhausen-2027-international-competition@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Closes: 73rd Oberhausen Short Film Festival: International Competi
@@ -3489,7 +3902,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:obp-heritage-manager-grimsby@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Closes: Heritage Manager (fixed term to March 2028)
@@ -3503,8 +3916,26 @@ DESCRIPTION:7 days left: Heritage Manager (fixed term to March 2028)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:one-earth-young-filmmakers-contest-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Closes: One Earth Young Filmmakers Contest 2027 (free entry\, envi
+ ronmental short films)
+DESCRIPTION:One Earth Film Festival · Art & open calls · 11:59 pm CDT (U
+ S Central) = 05:59 BST on 26 June · https://www.oneearthfilmfest.org/con
+ test-details
+URL:https://www.oneearthfilmfest.org/contest-details
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: One Earth Young Filmmakers Contest 2027 (free ent
+ ry\, environmental short films)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:opengame-jam-1-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: OpenGame Game Jam #1 ($100\,000 cash prizes\, web games)
@@ -3521,7 +3952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:opera-north-artistic-admin-assistant-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Closes: Artistic Administration Assistant
@@ -3536,7 +3967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:organised-sound-32-3-art-craft-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: Organised Sound 32/3 call for submissions: 'Art and Craft 
@@ -3554,7 +3985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:organised-sound-33-1-phenomenologies-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Closes: Organised Sound 33/1 call for submissions: 'Phenomenologie
@@ -3572,7 +4003,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ortung-15-schwabach-art-prize-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Closes: Ortung 15: competition for the Schwabach Art Prize 2027 ("
@@ -3591,7 +4022,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:otago-doctoral-scholarship-mar-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Closes: University of Otago Doctoral Scholarship (March 2027 round
@@ -3613,7 +4044,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:our-stories-redefined-2027-flash@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: 2027 Our Stories Redefined: An Anthology of African Writin
@@ -3634,7 +4065,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oxford-archaeology-fieldwork-graduate-trainee-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Closes: Fieldwork Graduate Trainee Programme (6 months)
@@ -3651,7 +4082,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oxford-intelligent-earth-cdt-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Closes: Intelligent Earth: UKRI AI CDT in AI for the Environment (
@@ -3667,8 +4098,44 @@ DESCRIPTION:7 days left: Intelligent Earth: UKRI AI CDT in AI for the Envi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:oxford-uehiro-practical-ethics-prize-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Closes: 2027 National Oxford Uehiro Prize in Practical Ethics (gra
+ duate category)
+DESCRIPTION:Oxford Uehiro Centre for Practical Ethics\, University of Oxfo
+ rd · Calls for papers & festivals · 23:00 UK time\, entries by email to
+  admin@uehiro.ox.ac.uk · https://uehiro.ox.ac.uk/node/5011101
+URL:https://uehiro.ox.ac.uk/node/5011101
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: 2027 National Oxford Uehiro Prize in Practical Et
+ hics (graduate category)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pairs-2027-participatory-ai-geneva@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: PAIRS 2027: Participatory AI Research & Practice Symposium
+  – call for abstracts
+DESCRIPTION:PAIRS (Participatory AI Research & Practice Symposium) · Call
+ s for papers & festivals · Time zone not stated\; submit by 14 Dec UK ti
+ me to be safe. · https://pairs.site/2027/
+URL:https://pairs.site/2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PAIRS 2027: Participatory AI Research & Practice 
+ Symposium – call for abstracts
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:pan-macmillan-communications-assistant-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Communications Assistant (Picador / Bluebird)
@@ -3684,7 +4151,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:parks-primary-ta-level2-hull-7972@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Teaching Assistant Level 2 (part time)
@@ -3700,7 +4167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pathways-to-planning-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Closes: Pathways to Planning Graduate Programme (autumn 2027 start
@@ -3717,7 +4184,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pca-newark-trainee-archaeologists-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Closes: Trainee Archaeologists and Archaeologists (Newark)
@@ -3733,7 +4200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:penguin-cover-design-award-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Closes: Penguin Cover Design Award 2027 (adult fiction\, non-ficti
@@ -3750,7 +4217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:philly-chapbook-review-15@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Philly Chapbook Review Issue 15: chapbook reviews and crit
@@ -3768,7 +4235,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:photoville-2027-open-call@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Closes: Photoville Festival 2027 Open Call (exhibitions and progra
@@ -3786,7 +4253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:photoworks-new-year-commission-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Closes: Photoworks New Year Commission 2027
@@ -3800,7 +4267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:photoworks-p5-photo-poetry-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Closes: Open Call: P5 Photo Poetry Pamphlet Series
@@ -3816,7 +4283,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:planches-contact-jeune-creation-photo-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Prix de la Jeune Création Photographique 2027 (residency 
@@ -3835,7 +4302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:planetary-transitions-potsdam-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Closes: Planetary Transitions 2027: Potsdam Artist Residency
@@ -3851,7 +4318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:polyu-design-phd-sept-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Closes: PolyU School of Design PhD\, September 2027 entry (non-HKP
@@ -3870,7 +4337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:portsmouth-immersive-interiors-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: PhD: Immersive Interiors – digital imaginings (AAD100701
@@ -3890,7 +4357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:portsmouth-migration-narratives-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: PhD: Visualising Portsmouth's narratives of migration – 
@@ -3911,8 +4378,34 @@ DESCRIPTION:7 days left: PhD: Visualising Portsmouth's narratives of migra
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:portsmouth-sail-to-steam-asia-pacific-phd-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Closes: Funded PhD: From Sail to Steam\, Carbon to Green – Port 
+ Communities in South Asia\, Southeast Asia and the Pacific (Oct 2027)
+DESCRIPTION:University of Portsmouth\, Centre for Port Cities and Maritime
+  Cultures (Lloyd's Register Foundation) · PhDs & research · Application
+  deadline 14 February 2027\; start October 2027\; project code ASH5103022
+ 7 · https://www.port.ac.uk/study/postgraduate-research/research-degrees/
+ phd/explore-our-projects/from-sail-to-steam-carbon-to-green-empowering-po
+ rt-communities-in-the-global-south-south-asia-southeast-asia-and-the-paci
+ fic
+URL:https://www.port.ac.uk/study/postgraduate-research/research-degrees/ph
+ d/explore-our-projects/from-sail-to-steam-carbon-to-green-empowering-port
+ -communities-in-the-global-south-south-asia-southeast-asia-and-the-pacifi
+ c
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Funded PhD: From Sail to Steam\, Carbon to Green 
+ – Port Communities in South Asia\, Southeast Asia and the Pacific (Oct 
+ 2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:prh-writenow-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Closes: WriteNow 2027 (writer development programme for under-repr
@@ -3931,7 +4424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:propagule-issue-10@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Propagule Issue 10: surreal/speculative fiction
@@ -3946,7 +4439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prs-early-career-promoter-fund@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: Early Career Promoter Fund
@@ -3963,7 +4456,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prs-open-fund-music-creators-feb-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Closes: The Open Fund for Music Creators (grants up to £5\,000)
@@ -3979,7 +4472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:qmul-leverhulme-living-with-waste-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: Leverhulme Living With Waste Doctoral Programme (4-year ro
@@ -3999,7 +4492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:qvc-social-commerce-graduate-scheme-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Closes: Social Commerce Graduate Scheme 2027
@@ -4015,7 +4508,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:radon-journal-feb-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Radon Journal: February issue submissions (speculative / s
@@ -4031,8 +4524,25 @@ DESCRIPTION:7 days left: Radon Journal: February issue submissions (specul
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ras-education-outreach-small-grants@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Closes: RAS Education & Outreach Small Grants Scheme
+DESCRIPTION:Royal Astronomical Society · Funding & grants · Rolling\; cu
+ t-offs 31 March and 30 September · https://www.ras.ac.uk/awards-and-gran
+ ts/outreach/education-outreach-small-grants-scheme
+URL:https://www.ras.ac.uk/awards-and-grants/outreach/education-outreach-sm
+ all-grants-scheme
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: RAS Education & Outreach Small Grants Scheme
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rattle-96-summer-travel-tribute@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: Rattle #96 Summer 'Travel' Tribute: poetry call
@@ -4047,7 +4557,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rca-ccc-doctoral-landscape-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Closes: Fully Funded Doctoral Landscape Studentship: Creative & Ca
@@ -4066,7 +4576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rcc-sound-studio-residencies-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Closes: RCC Sound Studio Residencies 2027
@@ -4083,7 +4593,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:reading-international-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: International PhD Studentships 2027
@@ -4099,8 +4609,23 @@ DESCRIPTION:7 days left: International PhD Studentships 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:reality-design-lab-research-fellowship-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Closes: Reality Design Research Fellowship 2027
+DESCRIPTION:Reality Design Lab · PhDs & research · No time zone stated\;
+  apply by 29 Jan to be safe · https://reality.design/fellowships
+URL:https://reality.design/fellowships
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Reality Design Research Fellowship 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ren-air-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: ren Artist-in-Residence Program (remote)
@@ -4113,8 +4638,24 @@ DESCRIPTION:7 days left: ren Artist-in-Residence Program (remote)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rijksakademie-residency-2028-watch@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Closes: Rijksakademie Residency 2028 (open call)
+DESCRIPTION:Rijksakademie van beeldende kunsten · Art & open calls · app
+ lication window 1 Jan to 1 Feb 2027 (CET\, one hour ahead of UK) · https
+ ://www.e-flux.com/announcements/6787913/open-call-residency-2028
+URL:https://www.e-flux.com/announcements/6787913/open-call-residency-2028
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Rijksakademie Residency 2028 (open call)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rmg-creative-workshop-facilitator-object-to-art@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Freelance Creative Workshop Facilitator – From Object to
@@ -4132,7 +4673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rmg-send-facilitator-sensory-social-club@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Freelance SEND Facilitator – SENsory Social Club
@@ -4148,8 +4689,40 @@ DESCRIPTION:7 days left: Freelance SEND Facilitator – SENsory Social Clu
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:roos-primary-ta1-nurture@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Closes: Teaching Assistant I (nurture provision)
+DESCRIPTION:Roos C of E (VC) Primary School · Graduate schemes & jobs · 
+ https://www.eastridingcouncil.jobs/job-search/?entry=eryc010050
+URL:https://www.eastridingcouncil.jobs/job-search/?entry=eryc010050
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Teaching Assistant I (nurture provision)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rpi-electronic-arts-phd-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: PhD in Electronic Arts (Fall 2027)
+DESCRIPTION:Rensselaer Polytechnic Institute (RPI)\, School of Humanities\
+ , Arts and Social Sciences · PhDs & research · 15 Dec for fall entry (n
+ o time stated\; assume 11:59pm ET = 04:59 UK on 16 Dec) · https://hass.r
+ pi.edu/arts/electronic-arts-phd
+URL:https://hass.rpi.edu/arts/electronic-arts-phd
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD in Electronic Arts (Fall 2027)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rps-wolverhampton-photo-history-symposium-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: 3rd RPS Historical Group × University of Wolverhampton Re
@@ -4169,7 +4742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rubicon-project-assistant-brentwood@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Project Assistant (field archaeology)
@@ -4184,7 +4757,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rutland-science-lab-gallery-tender@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Closes: Palaeontology 'Science Lab' Gallery – design\, build and
@@ -4203,7 +4776,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saari-residence-2028-watch@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Closes: Saari Residence 2028 (Kone Foundation)
@@ -4218,7 +4791,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sabi-arts-playwright-prize-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Closes: Sabi Arts Playwright Prize (inaugural edition)
@@ -4234,7 +4807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sado-island-galaxy-art-festival-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Closes: Sado Island Galaxy Art Festival 2027: open call for site-s
@@ -4252,7 +4825,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:salford-cdt-sustainable-sound-futures-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Closes: EPSRC CDT in Sustainable Sound Futures: 16 funded PhDs (Se
@@ -4270,7 +4843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:schloss-wiepersdorf-2028-watch@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Closes: Schloss Wiepersdorf Fellowships 2028 (fine arts\, media ar
@@ -4288,8 +4861,23 @@ DESCRIPTION:7 days left: Schloss Wiepersdorf Fellowships 2028 (fine arts\,
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sefe-graduate-software-engineering-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Closes: Graduate – Software Engineering
+DESCRIPTION:SEFE · Graduate schemes & jobs · https://www.the-inroad.com/
+ companies/sefe
+URL:https://www.the-inroad.com/companies/sefe
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Graduate – Software Engineering
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:seismograf-ambient-music-audio-papers@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Seismograf Peer: 'Ambient Music' Audio Papers
@@ -4305,7 +4893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sejff-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Closes: Social and Economic Justice Film Festival 2027: call for e
@@ -4323,7 +4911,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serious-equaliser-mentorship-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Closes: Equaliser Mentorship Programme (live sound\, Black & Globa
@@ -4341,7 +4929,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:severn-trent-data-digital-graduate-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Closes: Graduate Data and Digital Programme
@@ -4356,7 +4944,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sheffield-ahrc-dla-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Closes: AHRC Doctoral Landscape Award PhD studentships 2027/28
@@ -4372,8 +4960,25 @@ DESCRIPTION:7 days left: AHRC Doctoral Landscape Award PhD studentships 20
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:shell-idt-graduate-programme-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Closes: Information & Digital Technology (IDT) Graduate Programme 
+ 2027
+DESCRIPTION:Shell · Graduate schemes & jobs · https://www.the-inroad.com
+ /companies/shell
+URL:https://www.the-inroad.com/companies/shell
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Information & Digital Technology (IDT) Graduate P
+ rogramme 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:shu-ahrc-dla-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Closes: AHRC Doctoral Landscape Award studentships 2027
@@ -4390,7 +4995,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sieff-2027-seoul-eco-film@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Closes: Seoul International Eco Film Festival 2027 – free film s
@@ -4408,8 +5013,25 @@ DESCRIPTION:7 days left: Seoul International Eco Film Festival 2027 – fr
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sigchi-gary-marsden-travel-awards-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Closes: SIGCHI Gary Marsden Travel Awards (free registration + tra
+ vel for SIGCHI conferences)
+DESCRIPTION:ACM SIGCHI · Funding & grants · 23:59 AoE = 11:59 GMT on 10 
+ Jan. · https://sigchi.org/resources/gary-marsden-travel-awards
+URL:https://sigchi.org/resources/gary-marsden-travel-awards
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: SIGCHI Gary Marsden Travel Awards (free registrat
+ ion + travel for SIGCHI conferences)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:smartwear-revolution-air-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Smartwear Revolution Artist-in-Residence 2027 (+ SUPPORT 2
@@ -4426,7 +5048,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:smg-technicians-gallery-digital-interactives@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Closes: Digital Interactives for Science & Industry Museum Technic
@@ -4446,7 +5068,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sony-future-filmmaker-awards-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Sony Future Filmmaker Awards 2027 (incl. Immersive 180°/3
@@ -4463,7 +5085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sony-world-photography-awards-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Closes: Sony World Photography Awards 2027
@@ -4479,8 +5101,23 @@ DESCRIPTION:7 days left: Sony World Photography Awards 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:sound-city-2027-apply-to-play@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Closes: Sound City 2027: Apply to Play
+DESCRIPTION:Sound City · Art & open calls · https://www.soundcity.uk.com
+ /apply-to-play
+URL:https://www.soundcity.uk.com/apply-to-play
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Sound City 2027: Apply to Play
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:spaces-echo-residency-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Closes: Echo Artist Residency 2027
@@ -4496,7 +5133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:stereolux-arts-technologies-ecologies-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Closes: Résidence Arts · Technologies · Écologies 2027
@@ -4512,8 +5149,25 @@ DESCRIPTION:7 days left: Résidence Arts · Technologies · Écologies 202
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:stfc-spark-awards-2026b@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Closes: STFC Public Engagement Spark Awards 2026B
+DESCRIPTION:Science and Technology Facilities Council (UKRI) · Funding & 
+ grants · Closing 10 Dec 2026\, 4pm UK (from Atom Grants\; confirm on UKR
+ I page) · https://www.ukri.org/opportunity/public-engagement-spark-award
+ s-2026b/
+URL:https://www.ukri.org/opportunity/public-engagement-spark-awards-2026b/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: STFC Public Engagement Spark Awards 2026B
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sunhill-trainee-topographical-surveyor@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Closes: Trainee Topographical Surveyor
@@ -4530,7 +5184,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:support-2028-festival-alberta@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: SUPPORT 2028 festival open call for artworks
@@ -4546,7 +5200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:surrey-cdt-ai-digital-media-inclusion-2027-watch@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: UKRI CDT in AI for Digital Media Inclusion\, 2027 intake
@@ -4563,7 +5217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:surrey-smart-optical-design-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Closes: PhD: Smart optical design – AI tools for next-generation
@@ -4583,7 +5237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sussex-epsrc-informatics-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Closes: EPSRC Science & Engineering Research Scholarships 2027 (in
@@ -4602,7 +5256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sutd-phd-sept-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Closes: SUTD PhD\, September 2027 intake (Design and AI pillar)\, 
@@ -4621,7 +5275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tate-visitor-engagement-operations-assistant-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Closes: Visitor Engagement and Operations Assistant
@@ -4637,7 +5291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:telegraph-argus-live-reporter-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Live Reporter
@@ -4654,7 +5308,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:thackray-collections-comms-assistant-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Collections and Communications Assistant
@@ -4669,7 +5323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:thames-seed-funder@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Closes: Seed Funder Programme
@@ -4686,7 +5340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:the-deep-finance-assistant-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Finance Assistant (part time)
@@ -4701,7 +5355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:the-first-line-spring-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Closes: The First Line: Spring 2027 issue
@@ -4716,7 +5370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:the-leap-freelance-artist-development-producer-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Freelance Artist Development Producer – STAGE READY: Sou
@@ -4734,7 +5388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:theatre503-playwriting-award-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: Theatre503 International Playwriting Award 2027 (£6\,000 
@@ -4752,7 +5406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tidf29-immersive-xr-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Closes: 29th Thessaloniki Documentary Festival: Immersive/XR submi
@@ -4771,7 +5425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tigp-snhcc-phd-fall-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Closes: Taiwan International Graduate Program PhD\, Fall 2027 (Soc
@@ -4790,7 +5444,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tmu-creative-ai-symposium-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Closes: Creative AI Symposium 2027: call for talks\, posters\, cre
@@ -4810,7 +5464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:top-of-the-world-2027-svalbard@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: The Top of the World 2027: international experimental vide
@@ -4826,8 +5480,25 @@ DESCRIPTION:7 days left: The Top of the World 2027: international experime
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:trimontium-project-archaeologist-ar@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Closes: Revealing Trimontium: Project Archaeologist (AR content)
+DESCRIPTION:The Trimontium Museum · Creative tech & XR · https://culture
+ jobs.org/job/revealing-trimontium-project-archaeologist-16991/
+URL:https://culturejobs.org/job/revealing-trimontium-project-archaeologist
+ -16991/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Revealing Trimontium: Project Archaeologist (AR c
+ ontent)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tsinghua-global-communication-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Closes: Doctoral Programme in Communication and Global Development
@@ -4847,7 +5518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tum-gaussian-splatting-teleoperation-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: PhD position: Immersive Teleoperation with Gaussian Splatt
@@ -4867,7 +5538,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tuwaiq-sculpture-2027-riyadh@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Closes: Tuwaiq Sculpture 2027 open call (8th edition)
@@ -4884,7 +5555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ua92-social-media-executive-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Social Media Executive
@@ -4899,46 +5570,25 @@ DESCRIPTION:7 days left: Social Media Executive
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ual-communications-executive-ccis@opportunity-radar
-DTSTAMP:20261202T064544Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: Communications Executive\, UAL Research\, KE & Creative Co
- mputing Institute (3 days/week)
-DESCRIPTION:University of the Arts London · Graduate schemes & jobs · 23
- :55 UK time · https://jobs.arts.ac.uk/job/12835-communications-executive
- -ual-research-knowledge-exchange-and-creative-computing-institute/
-URL:https://jobs.arts.ac.uk/job/12835-communications-executive-ual-researc
- h-knowledge-exchange-and-creative-computing-institute/
+UID:ual-lcf-rke-coordinator-12846@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Closes: Research and Knowledge Exchange Coordinator
+DESCRIPTION:University of the Arts London\, London College of Fashion · G
+ raduate schemes & jobs · 23:55 UK time · https://jobs.arts.ac.uk/job/12
+ 846-research-and-knowledge-exchange-coordinator/
+URL:https://jobs.arts.ac.uk/job/12846-research-and-knowledge-exchange-coor
+ dinator/
 BEGIN:VALARM
 TRIGGER:-P7D
 ACTION:DISPLAY
-DESCRIPTION:7 days left: Communications Executive\, UAL Research\, KE & Cr
- eative Computing Institute (3 days/week)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ual-hpal-ma-narrative-environments@opportunity-radar
-DTSTAMP:20261202T064544Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Closes: Hourly Paid Associate Lecturer\, MA Narrative Environments
-  (XR\, AI\, immersive)
-DESCRIPTION:University of the Arts London\, Central Saint Martins · Gradu
- ate schemes & jobs · 23:55 UK time · https://jobs.arts.ac.uk/job/12834-
- hourly-paid-associate-lecturer-ma-narrative-environments/
-URL:https://jobs.arts.ac.uk/job/12834-hourly-paid-associate-lecturer-ma-na
- rrative-environments/
-BEGIN:VALARM
-TRIGGER:-P7D
-ACTION:DISPLAY
-DESCRIPTION:7 days left: Hourly Paid Associate Lecturer\, MA Narrative Env
- ironments (XR\, AI\, immersive)
+DESCRIPTION:7 days left: Research and Knowledge Exchange Coordinator
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ubc-cs-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: PhD in Computer Science (September 2027 intake)
@@ -4955,7 +5605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ucc-futures-scholars-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: UCC Futures Scholars PhD (Empower)
@@ -4972,7 +5622,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ucl-epsrc-uela-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Closes: UCL EPSRC Doctoral Landscape Award (UELA) Studentships 202
@@ -4991,7 +5641,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uea-ahrc-dla-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Closes: AHRC Doctoral Landscape Awards (October 2027 start)
@@ -5009,7 +5659,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uksa-space-florida-innovation-partnership-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Closes: Space Innovation Partnership (UK Space Agency × Space Flo
@@ -5028,7 +5678,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uksa-usb-environmental-intelligence-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Closes: Unlocking Space for Business: Environmental Intelligence a
@@ -5049,7 +5699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ulethbridge-new-media-mfa-ulgra-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: University of Lethbridge New Media MFA\, Fall 2027\, with 
@@ -5069,7 +5719,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ulster-dfe-phd-2027-watch@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Closes: Ulster University DfE PhD studentships 2027
@@ -5085,7 +5735,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:unltd-starting-up-awards-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Closes: UnLtd Awards for social entrepreneurs (Starting Up / Scali
@@ -5103,7 +5753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:unravel-btb-gawthorpe-residencies-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Unravel: Artist/Researcher Residencies (West African\, Sou
@@ -5121,7 +5771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:unsw-art-design-phd-intl-2028@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Closes: UNSW Art & Design PhD with international scholarship (main
@@ -5142,7 +5792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uow-upa-2028-main-round-intl@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Closes: University Postgraduate Award (UPA) – 2028 Main Round\, 
@@ -5163,7 +5813,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:upc-ku-leuven-residency-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: UPC KU Leuven Research Residency 2027
@@ -5180,7 +5830,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:usyd-rtp-international-2027-rp3@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Closes: University of Sydney International RTP / Stipend + Tuition
@@ -5200,7 +5850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:utopos-viewpoint-video-call-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Closes: VIEW:POINT international video art open call (U:TOPOS Bien
@@ -5217,7 +5867,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:uts-irtp-phd-2028@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Closes: UTS PhD with International Research Training Program Schol
@@ -5236,8 +5886,26 @@ DESCRIPTION:7 days left: UTS PhD with International Research Training Prog
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:uw-dxarts-phd-2027@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Closes: PhD in Digital Arts and Experimental Media (DXARTS)\, Autu
+ mn 2027
+DESCRIPTION:University of Washington\, DXARTS · PhDs & research · all ma
+ terials received by 8 Feb (no time stated\; Seattle is UK minus 8 hours) 
+ · https://dxarts.washington.edu/scholarships-and-financial-support
+URL:https://dxarts.washington.edu/scholarships-and-financial-support
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: PhD in Digital Arts and Experimental Media (DXART
+ S)\, Autumn 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:vmf27-video-mapping-awards@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Closes: Video Mapping Awards 2027
@@ -5254,7 +5922,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vuw-wellington-doctoral-scholarship-mar-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Closes: Wellington Doctoral Scholarship (1 March 2027 round)
@@ -5273,7 +5941,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-short-story-competition-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Closes: Writers' & Artists' Short Story Competition 2027 (theme: C
@@ -5292,7 +5960,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:waikato-doctoral-scholarship-jan-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: University of Waikato Doctoral Scholarship (31 January 202
@@ -5313,7 +5981,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:walker-books-publishing-assistant-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Publishing Assistant (picture books)
@@ -5329,7 +5997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:warwick-chancellors-scholarships-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: Warwick PGR Scholarships 2027 (Chancellor's International 
@@ -5348,8 +6016,25 @@ DESCRIPTION:7 days left: Warwick PGR Scholarships 2027 (Chancellor's Inter
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:warwick-wmg-social-media-officer-655@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Closes: Social Media Officer\, WMG (ref 655)
+DESCRIPTION:University of Warwick · Graduate schemes & jobs · 23:59 UK t
+ ime · https://freehire.me/jobs/social-media-officer-university-of-warwic
+ k-ig5pa4fg
+URL:https://freehire.me/jobs/social-media-officer-university-of-warwick-ig
+ 5pa4fg
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Social Media Officer\, WMG (ref 655)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:welkin-writing-prize-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Closes: Welkin Writing Prize (100-word prose)
@@ -5365,7 +6050,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:westcott-breakfast-club-supervisor-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Breakfast Club Supervisor
@@ -5382,7 +6067,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:western-fims-media-studies-phd-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Closes: PhD in Media Studies (Sept 2027 entry)
@@ -5398,8 +6083,23 @@ DESCRIPTION:7 days left: PhD in Media Studies (Sept 2027 entry)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:westfield-primary-ta-l2-semh-cottingham@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Closes: Teaching Assistant Level 2 (1:1 SEMH support)
+DESCRIPTION:Westfield Primary School · Graduate schemes & jobs · https:/
+ /www.eastridingcouncil.jobs/job-search/?entry=eryc010051
+URL:https://www.eastridingcouncil.jobs/job-search/?entry=eryc010051
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Teaching Assistant Level 2 (1:1 SEMH support)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wex-human-impact-awards-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: Human Impact Awards
@@ -5414,7 +6114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:whisper-shooting-digital-ap-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: Shooting Digital Assistant Producer
@@ -5429,7 +6129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:whitbread-data-digital-tech-graduate-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Closes: Data\, Digital & Technology Graduate Programme 2027
@@ -5446,8 +6146,25 @@ DESCRIPTION:7 days left: Data\, Digital & Technology Graduate Programme 20
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:whitney-isp-2027-28@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Closes: Whitney Independent Study Program 2027–28 (Studio\, Cura
+ torial\, Critical Studies)
+DESCRIPTION:Whitney Museum of American Art · Art & open calls · 11:59pm 
+ US Eastern (04:59 GMT on 23 Jan) · https://whitney.org/isp
+URL:https://whitney.org/isp
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: Whitney Independent Study Program 2027–28 (Stud
+ io\, Curatorial\, Critical Studies)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wold-newton-ta-level2-6h@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Closes: Teaching Assistant Level 2 (6.25 hrs/week)
@@ -5462,7 +6179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wolfreton-ta-level2-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Teaching Assistant – Level 2
@@ -5479,7 +6196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:womena-2027-essay-pitch@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Closes: Womena 2027 Pitch Cycle for Writers (West Africa & diaspor
@@ -5497,7 +6214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:woodhaven-ubco-air-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Closes: Woodhaven Artist in Residence Program\, Summer 2027
@@ -5514,7 +6231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:world-press-photo-contest-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Closes: World Press Photo Contest 2027
@@ -5530,7 +6247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wx-the-yard-mural-wakefield-2026@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Closes: The Yard Mural Commission (Seasons of Culture: Nature)
@@ -5548,7 +6265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wyke-learning-resources-mentor@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Learning Resources Mentor (part time)
@@ -5563,8 +6280,25 @@ DESCRIPTION:7 days left: Learning Resources Mentor (part time)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:xcoax-2027-evora@opportunity-radar
+DTSTAMP:20261203T064759Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Closes: xCoAx 2027: call for papers\, artworks and performances
+DESCRIPTION:xCoAx (University of Évora) · Calls for papers & festivals 
+ · 31 Jan 2027 (time zone not stated) via Microsoft CMT\; notification 29
+  Mar. · https://xcoax.org
+URL:https://xcoax.org
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:7 days left: xCoAx 2027: call for papers\, artworks and perfor
+ mances
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:yas-admin-ops-coordinator@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Closes: Administration & Operations Coordinator
@@ -5579,7 +6313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:york-ahrc-dla-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Closes: AHRC Doctoral Landscape Awards in the Arts and Humanities 
@@ -5598,7 +6332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:yorkshire-contemporary-assistant-curator@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Closes: Assistant Curator
@@ -5614,7 +6348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zocalo-poetry-prize-2027@opportunity-radar
-DTSTAMP:20261202T064544Z
+DTSTAMP:20261203T064759Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Closes: Zócalo Poetry Prize 2027 (poems of place)
