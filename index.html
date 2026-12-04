@@ -328,6 +328,28 @@ header.top .mark i{background:var(--sunlit);box-shadow:0 0 0 2px var(--dye)}
 .pill[aria-pressed=true]:not(.multi){background:var(--pc,var(--accent));border-color:var(--pc,var(--accent));color:var(--surface)}
 .sticker{background:var(--sun);color:var(--sun-ink)}
 .mapbox{background:radial-gradient(ellipse at 50% 55%,color-mix(in srgb,var(--accent-soft) 80%,var(--surface)),var(--surface-2) 75%)}
+/* Free / Paid entry lanes: two lists that never mix. Paid uses the warm (kola) tone so it always reads as "costs money". */
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:5px;box-shadow:var(--shadow)}
+.lane{border:0;background:transparent;border-radius:12px;padding:10px 14px;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;color:var(--muted);min-width:0}
+.lane b{font-family:var(--display);font-weight:700;font-size:15px;color:var(--ink);display:flex;gap:8px;align-items:baseline}
+.lane b small{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.lane span{font-size:12.5px;font-weight:500}
+.lane[aria-pressed=true]{background:var(--accent-soft);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.lane.paid[aria-pressed=true]{background:var(--warm-soft);box-shadow:inset 0 0 0 1.5px var(--warm)}
+.lane.paid[aria-pressed=true] b small{color:var(--warm)}
+.lane:hover b{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+.paidnote{background:linear-gradient(160deg,color-mix(in srgb,var(--warm-soft) 75%,var(--surface)),var(--surface) 65%);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow);display:grid;grid-template-columns:minmax(0,1.7fr) repeat(3,minmax(0,1fr));gap:12px 18px;align-items:center}
+.paidnote p{margin:0;font-size:14px;color:var(--muted)}
+.paidnote p b{color:var(--ink)}
+.paidnote .stat{display:flex;flex-direction:column;gap:3px;min-width:0}
+.paidnote .stat b{font-family:var(--display);font-weight:700;font-size:21px;line-height:1;font-variant-numeric:tabular-nums;color:var(--warm)}
+.paidnote .stat.ok b{color:var(--ok)}
+.paidnote .stat span{font-size:12px;font-weight:600;color:var(--muted)}
+.fee{font-family:var(--mono);font-weight:700;font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--warm-soft);color:var(--warm);font-variant-numeric:tabular-nums;white-space:nowrap}
+.card.is-paid{border-top-color:var(--warm)}
+.why{font-size:14px;margin:0;padding:8px 11px;border-radius:10px;background:var(--surface-2);border-left:3px solid var(--warm)}
+.why b{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--warm);margin-right:7px}
+@media (max-width:720px){.paidnote{grid-template-columns:repeat(3,minmax(0,1fr))}.paidnote p{grid-column:1/-1}.paidnote .stat b{font-size:18px}.lane{padding:9px 11px}.lane span{font-size:11.5px}}
 @media (max-width:720px){header.top{padding:16px 16px 18px;border-radius:18px;background-image:linear-gradient(180deg,color-mix(in srgb,var(--dye) 55%,transparent) 0%,color-mix(in srgb,var(--dye) 30%,transparent) 100%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%20fill%3D%22none%22%20stroke%3D%22%23e9ebf8%22%20stroke-width%3D%221.4%22%3E%3Cg%20opacity%3D%22.26%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%229%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%224.5%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%221.2%22%20fill%3D%22%23e9ebf8%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%229%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%224.5%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2248%22%20r%3D%221.2%22%20fill%3D%22%23e9ebf8%22/%3E%3Cpath%20d%3D%22M40%208l16%2016M56%208L40%2024M8%2040l16%2016M24%2040L8%2056%22/%3E%3Cg%20fill%3D%22%23e9ebf8%22%20stroke%3D%22none%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%224%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2212%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2220%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2228%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2236%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2244%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2252%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2260%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%224%22%20cy%3D%2232%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2232%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2232%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2232%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%2232%22%20r%3D%221.3%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2232%22%20r%3D%221.3%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");background-size:auto,72px 72px}.pulse b{font-size:18px}.pulse{padding:8px 12px;gap:4px 14px}}
 </style>
 </head>
@@ -346,12 +368,17 @@ header.top .mark i{background:var(--sunlit);box-shadow:0 0 0 2px var(--dye)}
     <p class="pulse" aria-live="polite"><span><b id="cOpen">–</b>open</span><span class="hot"><b id="cSoon">–</b>close this week</span><span class="new"><b id="cNew">–</b>new this week</span><span><b id="cApplied">–</b>applied</span></p>
   </header>
 
+  <nav class="lanes" aria-label="Which list">
+    <button class="lane" data-lane="free"><b>Free to apply <small id="nFree">–</small></b><span>No fees to enter or take part</span></button>
+    <button class="lane paid" data-lane="paid"><b>Paid entry <small id="nPaid">–</small></b><span>Charges a fee. Kept apart, pick a few</span></button>
+  </nav>
+  <section class="paidnote" id="paidNote" hidden aria-label="About paid entries"></section>
   <section class="week" id="bento" aria-label="This week"></section>
 
   <section class="deck" aria-label="Filters">
     <div class="tools">
       <label class="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="2"></circle><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg><input type="search" id="q" placeholder="Search titles, organisations, cities" aria-label="Search"></label>
-      <select id="sort" aria-label="Sort"><option value="deadline">Closing soonest</option><option value="found">Newest first</option></select>
+      <select id="sort" aria-label="Sort"><option value="deadline">Closing soonest</option><option value="found">Newest first</option><option value="cheap">Cheapest first</option></select>
       <div class="trays" role="group" aria-label="Show">
         <button class="tray" data-view="active">To review</button>
         <button class="tray" data-view="saved">Saved</button>
@@ -362,6 +389,7 @@ header.top .mark i{background:var(--sunlit);box-shadow:0 0 0 2px var(--dye)}
     <div class="fgroup"><div class="flabel">What</div><div class="pills" id="fBand" role="group" aria-label="What"></div></div>
     <div class="fgroup"><div class="flabel">Where</div><div class="pills" id="fWorld" role="group" aria-label="Where"></div></div>
     <div class="fgroup"><div class="flabel">Field</div><div class="pills" id="fDisc" role="group" aria-label="Field"></div></div>
+    <div class="fgroup" id="gPrice" hidden><div class="flabel">Price</div><div class="pills" id="fPrice" role="group" aria-label="Price"></div></div>
     <details class="adv" id="adv">
       <summary><span>More filters</span><span class="badge" id="advCount" hidden></span></summary>
       <div class="advbody">
@@ -419,6 +447,12 @@ const SPONS={yes:["ok","Sponsors visas"],no:["bad","No visa sponsorship"],check:
 const BC=Object.fromEntries(BANDS);
 const FOCUS=["Photography & visual arts","Black & Global Majority","Mobility","Grants to organise","Visa & residency routes"];
 const REASONS=["Not my field","Not eligible for me","Costs money","Too far / can't travel","Too senior","Not enough time","Already know it","Other"];
+const PAID_REASONS=["Not worth the fee","Too expensive","Not my field","Not eligible for me","Too far / can't travel","Not enough time","Already know it","Other"];
+const PRICES=[["","Any price"],["low","Under £15"],["mid","£15–40"],["high","Over £40"],["waiver","Waiver available"]];
+const isPaid=o=>!!o.paid;
+const gbp=o=>typeof o.feeGBP==="number"?o.feeGBP:(o.feeGBP&&!isNaN(+o.feeGBP)?+o.feeGBP:null);
+function priceOK(o,k){const g=gbp(o);if(k==="low")return g!==null&&g<15;if(k==="mid")return g!==null&&g>=15&&g<=40;if(k==="high")return g!==null&&g>40;if(k==="waiver")return !!o.feeWaiver;return true}
+const money=n=>"£"+Math.round(n).toLocaleString("en-GB");
 const DISC=[
  ["visual","Visual art",/\b(visual art|painting|sculpt|installation|drawing|mural|textile|exhibition|fine art|craft|public art)/],
  ["photo","Photography",/\b(photo|lens-based|lens based|camera)/],
@@ -502,14 +536,14 @@ function discOf(o){
 }
 const INTL={covered:["ok","Intl fees covered"],check:["warn","Intl fees: check"],"home-only":["bad","Home fees only"]};
 const UI_KEY="radar-ui-v2",ST_KEY="radar-status",RS_KEY="radar-reasons";
-const S={opps:[],status:{},reasons:{},band:"",world:"all",disc:new Set(),focus:new Set(),sector:new Set(),spons:false,q:"",sort:"deadline",view:"active",entry:false,intl:true,closed:false,db:null,place:"",mode:"list",zoom:"world"};
-try{const u=JSON.parse(localStorage.getItem(UI_KEY)||"{}");Object.assign(S,{band:u.band||"",world:u.world||"all",sort:u.sort||"deadline",view:u.view||"active",mode:u.mode==="map"?"map":"list",zoom:u.zoom||"world",intl:u.intl!==false,disc:new Set(u.disc||[]),focus:new Set(u.focus||[])})}catch(e){}
+const S={opps:[],status:{},reasons:{},band:"",world:"all",disc:new Set(),focus:new Set(),sector:new Set(),spons:false,q:"",sort:"deadline",view:"active",entry:false,intl:true,closed:false,db:null,place:"",mode:"list",zoom:"world",lane:"free",price:""};
+try{const u=JSON.parse(localStorage.getItem(UI_KEY)||"{}");Object.assign(S,{band:u.band||"",world:u.world||"all",sort:u.sort||"deadline",view:u.view||"active",mode:u.mode==="map"?"map":"list",zoom:u.zoom||"world",intl:u.intl!==false,disc:new Set(u.disc||[]),focus:new Set(u.focus||[]),lane:u.lane==="paid"?"paid":"free",price:u.price||""})}catch(e){}
 const $=id=>document.getElementById(id);
 const today=new Date();today.setHours(0,0,0,0);
 const days=d=>d?Math.round((new Date(d+"T00:00:00")-today)/864e5):null;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const bc=l=>BC[l]?`var(${BC[l]})`:"var(--muted)";
-function saveUI(){try{localStorage.setItem(UI_KEY,JSON.stringify({band:S.band,world:S.world,sort:S.sort,view:S.view,mode:S.mode,zoom:S.zoom,intl:S.intl,disc:[...S.disc],focus:[...S.focus]}))}catch(e){}}
+function saveUI(){try{localStorage.setItem(UI_KEY,JSON.stringify({band:S.band,world:S.world,sort:S.sort,view:S.view,mode:S.mode,zoom:S.zoom,intl:S.intl,disc:[...S.disc],focus:[...S.focus],lane:S.lane,price:S.price}))}catch(e){}}
 function saveLocal(){try{localStorage.setItem(ST_KEY,JSON.stringify(S.status));localStorage.setItem(RS_KEY,JSON.stringify(S.reasons))}catch(e){}}
 async function persist(id){
   const next=st(id);
@@ -518,7 +552,7 @@ async function persist(id){
 }
 function showToast(id){
   const o=S.opps.find(x=>x.id===id);const t=$("toast");
-  t.innerHTML=`<p>Hidden${o?": "+esc(o.title.length>60?o.title.slice(0,58)+"…":o.title):""}. Why isn't it for you? Your answer tunes tomorrow's searches.</p><div class="opts">${REASONS.map(r=>`<button data-reason="${esc(r)}" data-rid="${esc(id)}">${esc(r)}</button>`).join("")}<button class="undo" data-undo="${esc(id)}">Undo</button><button data-closetoast="1" aria-label="Close">✕</button></div>`;
+  t.innerHTML=`<p>Hidden${o?": "+esc(o.title.length>60?o.title.slice(0,58)+"…":o.title):""}. Why isn't it for you? Your answer tunes tomorrow's searches.</p><div class="opts">${(o&&isPaid(o)?PAID_REASONS:REASONS).map(r=>`<button data-reason="${esc(r)}" data-rid="${esc(id)}">${esc(r)}</button>`).join("")}<button class="undo" data-undo="${esc(id)}">Undo</button><button data-closetoast="1" aria-label="Close">✕</button></div>`;
   t.hidden=false;clearTimeout(S._tt);S._tt=setTimeout(()=>{t.hidden=true},15000);
 }
 function icsDate(d){return d.replace(/-/g,"")}
@@ -535,6 +569,8 @@ const reviewable=o=>isOpen(o)&&!["hidden","applied"].includes(st(o.id));
 
 function matches(o,skip){
   const s=st(o.id),d=days(o.deadline);
+  if(skip!=="lane"&&isPaid(o)!==(S.lane==="paid"))return false;
+  if(skip!=="price"&&S.lane==="paid"&&S.price&&!priceOK(o,S.price))return false;
   if(S.view==="active"&&(s==="hidden"||s==="applied"))return false;
   if(S.view!=="active"&&s!==S.view)return false;
   if(!S.closed&&d!==null&&d<0&&S.view!=="applied")return false;
@@ -562,22 +598,33 @@ function render(){
   document.querySelectorAll(".tray[data-view]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===S.view));
   document.querySelectorAll(".tray[data-zoom]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.zoom===S.zoom));
   document.querySelectorAll(".mode").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===S.mode));
-  renderBento();
+  const paidLane=S.lane==="paid";
+  document.querySelectorAll(".lane").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lane===S.lane));
+  const free=base.filter(o=>!isPaid(o)),paid=base.filter(isPaid);
+  $("nFree").textContent=free.filter(reviewable).length;
+  $("nPaid").textContent=paid.filter(reviewable).length;
+  $("gPrice").hidden=!paidLane;
+  $("fPrice").innerHTML=PRICES.map(([k,n])=>`<button class="pill" data-price="${k}" aria-pressed="${S.price===k}" style="--pc:var(--warm)">${esc(n)}<small>${cnt("price",o=>priceOK(o,k))}</small></button>`).join("");
+  {const opt=$("sort").querySelector('option[value="cheap"]');opt.hidden=opt.disabled=!paidLane;$("sort").value=S.sort==="cheap"&&!paidLane?"deadline":S.sort;}
+  $("bento").hidden=paidLane;$("paidNote").hidden=!paidLane;
+  if(paidLane)renderPaidNote(paid);else renderBento();
   {const n=S.focus.size+S.sector.size+(S.entry?1:0)+(S.spons?1:0)+(S.closed?1:0)+(S.intl?0:1);$("advCount").hidden=!n;$("advCount").textContent=n+" on";}
-  $("cOpen").textContent=base.filter(reviewable).length;
-  $("cSoon").textContent=base.filter(o=>{const d=days(o.deadline);return reviewable(o)&&d!==null&&d<=7}).length;
-  $("cNew").textContent=base.filter(o=>o.found&&(days(o.found)??-99)>=-7).length;
+  $("cOpen").textContent=free.filter(reviewable).length;
+  $("cSoon").textContent=free.filter(o=>{const d=days(o.deadline);return reviewable(o)&&d!==null&&d<=7}).length;
+  $("cNew").textContent=free.filter(o=>o.found&&(days(o.found)??-99)>=-7).length;
   $("cApplied").textContent=base.filter(o=>st(o.id)==="applied").length;
 
   let rows=base.filter(o=>matches(o));
-  rows.sort(S.sort==="found"?(a,b)=>(b.found||"").localeCompare(a.found||"")||((days(a.deadline)??9999)-(days(b.deadline)??9999)):(a,b)=>(days(a.deadline)??9999)-(days(b.deadline)??9999));
+  const byDl=(a,b)=>(days(a.deadline)??9999)-(days(b.deadline)??9999);
+  const sort=S.sort==="cheap"&&!paidLane?"deadline":S.sort;
+  rows.sort(sort==="found"?(a,b)=>(b.found||"").localeCompare(a.found||"")||byDl(a,b):sort==="cheap"?(a,b)=>(gbp(a)??9999)-(gbp(b)??9999)||byDl(a,b):byDl);
   const wName=WORLDS.find(w=>w[0]===S.world)[1];
-  $("rTitle").textContent=(S.band||"Everything")+(S.world!=="all"?" · "+wName:"");
+  $("rTitle").textContent=(paidLane?"Paid entry · ":"")+(S.band||"Everything")+(S.world!=="all"?" · "+wName:"");
   $("rCount").textContent=`${rows.length} ${rows.length===1?"opportunity":"opportunities"}`;
   $("placeChip").innerHTML=S.place?`<button class="placechip" data-clearplace="1" aria-label="Clear place ${esc(S.place)}">● ${esc(S.place)} <span aria-hidden="true">✕</span></button>`:"";
   $("mapwrap").hidden=S.mode!=="map";
   if(S.mode==="map")renderMap();
-  if(!rows.length){$("grid").innerHTML=`<div class="empty"><b>Nothing on this frequency</b>${base.length?"Try another place, drop a discipline, or reset the filters.":"No opportunities loaded yet."}</div>`;return}
+  if(!rows.length){$("grid").innerHTML=paidLane&&!paid.length?`<div class="empty"><b>No paid entries yet</b>From the next daily searches, reputable festivals, prizes, application fees and conference registrations up to about £60 are filed here instead of being thrown away.</div>`:`<div class="empty"><b>Nothing on this frequency</b>${base.length?"Try another place, drop a discipline, or reset the filters.":"No opportunities loaded yet."}</div>`;return}
   $("grid").innerHTML=rows.map((o,i)=>card(o,i)).join("");
 }
 function card(o,i){
@@ -589,7 +636,10 @@ function card(o,i){
   const isNew=o.found&&(days(o.found)??-99)>=-3;
   const wName=WORLDS.find(w=>w[0]===o._w)[1];
   const place=(o.location||"").split(/[;(]/)[0].trim();
+  const pd=isPaid(o),g=gbp(o);
   const chips=[
+    pd&&o.fee?`<span class="chip warn">Fee: ${esc(o.fee)}</span>`:"",
+    pd&&o.feeWaiver?`<span class="chip ok">Waiver: ${esc(o.feeWaiver)}</span>`:"",
     o.type?`<span class="chip">${esc(o.type)}</span>`:"",
     INTL[o.intlFees]?`<span class="chip ${INTL[o.intlFees][0]}">${INTL[o.intlFees][1]}</span>`:"",
     JOBTYPES.has(o.type)&&SPONS[o.sponsorship]?`<span class="chip ${SPONS[o.sponsorship][0]}">${SPONS[o.sponsorship][1]}</span>`:"",
@@ -602,12 +652,13 @@ function card(o,i){
     ...(o.focus||[]).filter(f=>f!=="Photography & visual arts").map(f=>`<span class="chip focus">${esc(f)}</span>`),
     ...(o.fields||[]).slice(0,4).map(f=>`<span class="chip">${esc(f)}</span>`)].join("");
   const stamp=s==="applied"?"Applied":s==="saved"?"Saved":isNew?"New":"";
-  return `<article class="card${d!==null&&d<0?" closed":""}" style="--bc:${bc(o.label)}${i<24?`;view-transition-name:vt${o._i}`:""}" data-card="${esc(o.id)}">
+  return `<article class="card${d!==null&&d<0?" closed":""}${pd?" is-paid":""}" style="--bc:${bc(o.label)}${i<24?`;view-transition-name:vt${o._i}`:""}" data-card="${esc(o.id)}">
     ${stamp?`<span class="sticker">${stamp}</span>`:""}
-    <div class="cardtop"><span class="due ${cls}">${esc(due)}</span><span class="band">${esc(o.label||"")}</span><span class="where">${esc(wName)}</span></div>
+    <div class="cardtop">${pd?`<span class="fee" title="${esc(o.fee||"")}">${g!==null?"≈ "+money(g)+" to enter":"Fee: see listing"}</span>`:""}<span class="due ${cls}">${esc(due)}</span><span class="band">${esc(o.label||"")}</span><span class="where">${esc(wName)}</span></div>
     <h3><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a></h3>
     <div class="org">${esc(o.org)}${place?" · "+esc(place):""}</div>
     ${o.pay?`<div class="pay">${esc(o.pay)}</div>`:""}
+    ${pd&&o.whyPay?`<p class="why"><b>Worth it?</b>${esc(o.whyPay)}</p>`:""}
     ${o.note?`<p class="note">${esc(o.note)}</p>`:""}
     <div class="chips">${chips}</div>
     <div class="acts">
@@ -627,6 +678,8 @@ document.addEventListener("click",async e=>{
   if(t.dataset.focus){const k=t.dataset.focus;update(()=>{S.focus.has(k)?S.focus.delete(k):S.focus.add(k)});return}
   if(t.dataset.sector){const k=t.dataset.sector;update(()=>{S.sector.has(k)?S.sector.delete(k):S.sector.add(k)});return}
   if(t.dataset.view){update(()=>{S.view=t.dataset.view});return}
+  if(t.dataset.lane){const k=t.dataset.lane;update(()=>{S.lane=k;S.place="";if(k!=="paid"&&S.sort==="cheap")S.sort="deadline"});return}
+  if(t.dataset.price!==undefined){const k=t.dataset.price;update(()=>{S.price=k});return}
   if(t.dataset.mode){update(()=>{S.mode=t.dataset.mode});return}
   if(t.dataset.zoom){update(()=>{S.zoom=t.dataset.zoom});return}
   if(t.dataset.place){const k=t.dataset.place;update(()=>{S.place=k;S.mode="list"});document.querySelector(".resulthead").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
@@ -651,7 +704,7 @@ $("tEntry").addEventListener("change",e=>{S.entry=e.target.checked;render()});
 $("tIntl").checked=S.intl;$("tIntl").addEventListener("change",e=>{S.intl=e.target.checked;saveUI();render()});
 $("tClosed").addEventListener("change",e=>{S.closed=e.target.checked;render()});
 $("tSpons").addEventListener("change",e=>{S.spons=e.target.checked;render()});
-$("reset").addEventListener("click",()=>{Object.assign(S,{place:"",band:"",world:"all",disc:new Set(),focus:new Set(),sector:new Set(),spons:false,q:"",entry:false,closed:false,view:"active"});$("q").value="";$("tSpons").checked=false;$("tEntry").checked=false;$("tClosed").checked=false;saveUI();render()});
+$("reset").addEventListener("click",()=>{Object.assign(S,{price:"",place:"",band:"",world:"all",disc:new Set(),focus:new Set(),sector:new Set(),spons:false,q:"",entry:false,closed:false,view:"active"});$("q").value="";$("tSpons").checked=false;$("tEntry").checked=false;$("tClosed").checked=false;saveUI();render()});
 $("tipSend").addEventListener("click",async()=>{
   const v=$("tipText").value.trim();if(!v||!S.db){$("tipNote").textContent="Paste something first.";return}
   try{await S.db.doc("tips/t"+Date.now()).set({text:v.slice(0,4000),at:new Date().toISOString(),done:false});$("tipText").value="";$("tipNote").textContent="Sent. It'll be checked in the next morning's run."}
@@ -677,8 +730,18 @@ function update(fn){
 const FAR=["africa","asia","mideast","oceania","arctic","americas"];
 function dueChip(o){const d=days(o.deadline);if(d===null)return '<span class="d cool">rolling</span>';const c=d<=7?"":d<=21?"warm":"cool";return `<span class="d ${c}">${d===0?"today":d+"d"}</span>`}
 function linkTo(o){return `<a href="${esc(o.url)}" target="_blank" rel="noopener" title="${esc(o.title)}">${esc(o.title)}</a>`}
+function renderPaidNote(paid){
+  const live=paid.filter(isOpen);
+  const saved=live.filter(o=>st(o.id)==="saved"),applied=paid.filter(o=>st(o.id)==="applied");
+  const sum=l=>l.reduce((t,o)=>t+(gbp(o)||0),0);
+  const waivers=live.filter(o=>o.feeWaiver&&st(o.id)!=="hidden").length;
+  $("paidNote").innerHTML=`<p><b>These charge a fee to enter.</b> They stay out of the free list, its counts and the deadline feed. Choose a few that are worth it, and where there's a waiver, ask for it before paying.</p>
+    <div class="stat"><b>${saved.length?money(sum(saved)):"£0"}</b><span>${saved.length} saved to enter</span></div>
+    <div class="stat"><b>${money(sum(applied))}</b><span>spent on ${applied.length} entered</span></div>
+    <div class="stat ok"><b>${waivers}</b><span>with a fee waiver</span></div>`;
+}
 function renderBento(){
-  const live=S.opps.filter(reviewable);
+  const live=S.opps.filter(o=>!isPaid(o)&&reviewable(o));
   if(!live.length){$("bento").innerHTML="";return}
   const byDue=(a,b)=>(days(a.deadline)??9999)-(days(b.deadline)??9999);
   const soon=live.filter(o=>{const d=days(o.deadline);return d!==null&&d<=7}).sort(byDue);

@@ -40,6 +40,8 @@ def main():
     ]
     n = 0
     for o in opps:
+        if o.get("paid"):
+            continue  # paid-entry items stay out of the shared deadline feed
         d = o.get("deadline") or ""
         try:
             day = dt.date.fromisoformat(d)

@@ -18,6 +18,7 @@ KEEP = [
     "id", "title", "org", "location", "region", "type", "label", "focus", "intlFees",
     "url", "source", "deadline", "deadlineNote", "fields", "found", "pay",
     "entryLevel", "sector", "sponsorship", "visaRoute", "cost", "auto",
+    "paid", "fee", "feeGBP", "feeWaiver", "whyPay",
 ]
 
 PERSONAL = re.compile(
@@ -38,7 +39,7 @@ def clean_text(text):
 
 def clean(o):
     out = {k: o[k] for k in KEEP if k in o}
-    for k in ("deadlineNote", "pay", "cost"):
+    for k in ("deadlineNote", "pay", "cost", "feeWaiver", "whyPay"):
         if k in out:
             out[k] = clean_text(out[k])
     if isinstance(out.get("fields"), list):
