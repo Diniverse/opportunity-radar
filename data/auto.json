@@ -142,27 +142,6 @@
   "auto": true
  },
  {
-  "id": "auto-b451e741fe6f",
-  "title": "U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028",
-  "org": "Opportunity Desk",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Art & open calls",
-  "focus": [],
-  "url": "https://opportunitydesk.org/2026/12/04/global-undergraduate-exchange-program-2027-2028/",
-  "source": "Opportunity Desk (auto)",
-  "note": "Deadline: January 11, 2027 Applications are open for the U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028. Sponsored by the U.S. Department of State’s Bureau of Educational and Cultural Affairs, the Global Undergraduate Exchange Program (Global UGRAD) brings exceptional undergradu…",
-  "deadline": "2027-01-11",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "auto-found"
-  ],
-  "found": "2026-12-04",
-  "entryLevel": true,
-  "auto": true
- },
- {
   "id": "auto-a0d1159888f1",
   "title": "DW Akademie International Media Studies (IMS) Programme 2027 for media professionals to study in Germany (Scholarships Available)",
   "org": "Opportunities for Africans",
@@ -206,6 +185,72 @@
   "fields": [
    "research",
    "Africa",
+   "auto-found"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-0a028757640f",
+  "title": "IJ4EU Grants for Cross-Border Investigative Journalism in Europe",
+  "org": "fundsforNGOs",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe/",
+  "source": "fundsforNGOs (auto)",
+  "note": "The IJ4EU Investigation Support Scheme offers grants to support cross-border journalistic teams working on investigations of public interest in Europe. Managed by the International Press Institute (IPI), this scheme provides financial backing for investigative projects. The application deadline is 2 February 2027. The …",
+  "deadline": "2027-02-02",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "auto-found"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-8d4a69e96284",
+  "title": "Best opportunities, grants & awards for creatives this week",
+  "org": "ArtsHub Australia",
+  "location": "See listing",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Funding & grants",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.artshub.com.au/news/career-advice/best-opportunities-grants-awards-for-creatives-this-week-34-2881480/",
+  "source": "ArtsHub Australia (auto)",
+  "note": "Opportunities for 7 to 13 December 2026 include travelling scholarships, residencies, grants, and more.",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "residency",
+   "auto-found"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-b451e741fe6f",
+  "title": "U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028",
+  "org": "Opportunity Desk",
+  "location": "See listing",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://opportunitydesk.org/2026/12/04/global-undergraduate-exchange-program-2027-2028/",
+  "source": "Opportunity Desk (auto)",
+  "note": "Deadline: January 11, 2027 Applications are open for the U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028. Sponsored by the U.S. Department of State’s Bureau of Educational and Cultural Affairs, the Global Undergraduate Exchange Program (Global UGRAD) brings exceptional undergradu…",
+  "deadline": "2027-01-11",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
    "auto-found"
   ],
   "found": "2026-12-04",
@@ -259,51 +304,6 @@
   "auto": true
  },
  {
-  "id": "auto-0a028757640f",
-  "title": "IJ4EU Grants for Cross-Border Investigative Journalism in Europe",
-  "org": "fundsforNGOs",
-  "location": "See listing",
-  "region": "International",
-  "type": "Grant / bursary",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe/",
-  "source": "fundsforNGOs (auto)",
-  "note": "The IJ4EU Investigation Support Scheme offers grants to support cross-border journalistic teams working on investigations of public interest in Europe. Managed by the International Press Institute (IPI), this scheme provides financial backing for investigative projects. The application deadline is 2 February 2027. The …",
-  "deadline": "2027-02-02",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "auto-found"
-  ],
-  "found": "2026-12-04",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-8d4a69e96284",
-  "title": "Best opportunities, grants & awards for creatives this week",
-  "org": "ArtsHub Australia",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Funding & grants",
-  "focus": [
-   "Mobility"
-  ],
-  "url": "https://www.artshub.com.au/news/career-advice/best-opportunities-grants-awards-for-creatives-this-week-34-2881480/",
-  "source": "ArtsHub Australia (auto)",
-  "note": "Opportunities for 7 to 13 December 2026 include travelling scholarships, residencies, grants, and more.",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "residency",
-   "auto-found"
-  ],
-  "found": "2026-12-04",
-  "entryLevel": true,
-  "auto": true
- },
- {
   "id": "auto-685d324b98fa",
   "title": "Fully Funded Ghent University Doctoral Scholarships 2027 for Global South Students in Belgium: 48-Month PhD Funding Opportunity",
   "org": "Opportunities for Youth",
@@ -320,6 +320,118 @@
   "fields": [
    "research",
    "climate",
+   "auto-found"
+  ],
+  "found": "2026-12-03",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-ac115579fe1a",
+  "title": "Apply for Annual Activity and New Initiative Culture Grant Programs (Canada)",
+  "org": "fundsforNGOs",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.fundsforngos.org/how-to-apply/apply-for-annual-activity-and-new-initiative-culture-grant-programs-canada/",
+  "source": "fundsforNGOs (auto)",
+  "note": "The City of Regina offers Cultural Grants to support organizations that align with the city's cultural objectives. These grants aim to preserve cultural heritage, increase access to arts, and enhance public spaces. Organizations can apply for the Community Partner Grant, Annual Activity Grant, or New Initiative Grant, …",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "auto-found"
+  ],
+  "found": "2026-12-03",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-f7de91194964",
+  "title": "A Sample Grant Proposal on “Safe Schools, Confident Children: Preventing Bullying Through School and Community Action”",
+  "org": "fundsforNGOs",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.fundsforngos.org/all-proposals/a-sample-grant-proposal-on-safe-schools-confident-children-preventing-bullying-through-school-and-community-action/",
+  "source": "fundsforNGOs (auto)",
+  "note": "In recent years, the conversation around bullying in schools has gained significant traction. The need for safe environments where children can learn and grow without fear is more pressing than ever. Bullying not only affects the immediate well-being of students but also has long-term implications on their mental healt…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "climate",
+   "auto-found"
+  ],
+  "found": "2026-12-03",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-4cfc1f0a7ce2",
+  "title": "A Sample Grant Proposal on “Healthy Meals, Better Learning: Improving Child Nutrition Through School Feeding Programmes”",
+  "org": "fundsforNGOs",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.fundsforngos.org/all-proposals/a-sample-grant-proposal-on-healthy-meals-better-learning-improving-child-nutrition-through-school-feeding-programmes/",
+  "source": "fundsforNGOs (auto)",
+  "note": "**A Sample Grant Proposal on \"Healthy Meals, Better Learning: Improving Child Nutrition Through School Feeding Programmes\"** Child nutrition plays a pivotal role in educational outcomes. When children receive balanced and nutritious meals, they are more likely to perform better academically. Studies have shown that pro…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "auto-found"
+  ],
+  "found": "2026-12-03",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-4672b529dc28",
+  "title": "Call for Applications: 2027 Oxbelly Retreat, Screenwriters and Fiction Writers Programs | Apply by January 12",
+  "org": "Brittle Paper opportunities",
+  "location": "See listing",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://brittlepaper.com/2026/12/call-for-applications-2027-oxbelly-retreat-screenwriters-and-fiction-writers-programs-apply-by-january-12/",
+  "source": "Brittle Paper opportunities (auto)",
+  "note": "Oxbelly invites writers working in film and literary fiction to apply to the 2027 Oxbelly Retreat, which will take place from July 1 to 9, 2027, at Costa Navarino in Messinia, Greece. The retreat is an annual gathering of international storytellers dedicated to exchanging ideas, deepening craft, and broadening artistic…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "film",
+   "writing",
+   "auto-found"
+  ],
+  "found": "2026-12-03",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-99d38604644b",
+  "title": "Caine Prize for African Writing Opens Submissions for 2027 | Closing on 25 January 2027",
+  "org": "Brittle Paper opportunities",
+  "location": "See listing",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://brittlepaper.com/2026/12/caine-prize-for-african-writing-opens-submissions-for-2027-closing-on-25-january-2027/",
+  "source": "Brittle Paper opportunities (auto)",
+  "note": "The Caine Prize for African Writing has opened its 2027 submission window. Publishers can enter eligible short stories from 23 November 2026 until 25 January 2027, and the shortlist will be announced in August 2027. Writers cannot enter themselves. Entries must come from a publisher, which the Prize defines broadly to …",
+  "deadline": "2027-01-25",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "writing",
+   "Africa",
    "auto-found"
   ],
   "found": "2026-12-03",
@@ -418,70 +530,6 @@
   "auto": true
  },
  {
-  "id": "auto-ac115579fe1a",
-  "title": "Apply for Annual Activity and New Initiative Culture Grant Programs (Canada)",
-  "org": "fundsforNGOs",
-  "location": "See listing",
-  "region": "International",
-  "type": "Grant / bursary",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://www.fundsforngos.org/how-to-apply/apply-for-annual-activity-and-new-initiative-culture-grant-programs-canada/",
-  "source": "fundsforNGOs (auto)",
-  "note": "The City of Regina offers Cultural Grants to support organizations that align with the city's cultural objectives. These grants aim to preserve cultural heritage, increase access to arts, and enhance public spaces. Organizations can apply for the Community Partner Grant, Annual Activity Grant, or New Initiative Grant, …",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "auto-found"
-  ],
-  "found": "2026-12-03",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-f7de91194964",
-  "title": "A Sample Grant Proposal on “Safe Schools, Confident Children: Preventing Bullying Through School and Community Action”",
-  "org": "fundsforNGOs",
-  "location": "See listing",
-  "region": "International",
-  "type": "Grant / bursary",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://www.fundsforngos.org/all-proposals/a-sample-grant-proposal-on-safe-schools-confident-children-preventing-bullying-through-school-and-community-action/",
-  "source": "fundsforNGOs (auto)",
-  "note": "In recent years, the conversation around bullying in schools has gained significant traction. The need for safe environments where children can learn and grow without fear is more pressing than ever. Bullying not only affects the immediate well-being of students but also has long-term implications on their mental healt…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "climate",
-   "auto-found"
-  ],
-  "found": "2026-12-03",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-4cfc1f0a7ce2",
-  "title": "A Sample Grant Proposal on “Healthy Meals, Better Learning: Improving Child Nutrition Through School Feeding Programmes”",
-  "org": "fundsforNGOs",
-  "location": "See listing",
-  "region": "International",
-  "type": "Grant / bursary",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://www.fundsforngos.org/all-proposals/a-sample-grant-proposal-on-healthy-meals-better-learning-improving-child-nutrition-through-school-feeding-programmes/",
-  "source": "fundsforNGOs (auto)",
-  "note": "**A Sample Grant Proposal on \"Healthy Meals, Better Learning: Improving Child Nutrition Through School Feeding Programmes\"** Child nutrition plays a pivotal role in educational outcomes. When children receive balanced and nutritious meals, they are more likely to perform better academically. Studies have shown that pro…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "auto-found"
-  ],
-  "found": "2026-12-03",
-  "entryLevel": true,
-  "auto": true
- },
- {
   "id": "auto-0dfd2aa5aec8",
   "title": "A Sample Grant Proposal on “Every Child Included: Making Classrooms Accessible for Children with Disabilities”",
   "org": "fundsforNGOs",
@@ -500,77 +548,6 @@
    "auto-found"
   ],
   "found": "2026-12-03",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-4672b529dc28",
-  "title": "Call for Applications: 2027 Oxbelly Retreat, Screenwriters and Fiction Writers Programs | Apply by January 12",
-  "org": "Brittle Paper opportunities",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Art & open calls",
-  "focus": [],
-  "url": "https://brittlepaper.com/2026/12/call-for-applications-2027-oxbelly-retreat-screenwriters-and-fiction-writers-programs-apply-by-january-12/",
-  "source": "Brittle Paper opportunities (auto)",
-  "note": "Oxbelly invites writers working in film and literary fiction to apply to the 2027 Oxbelly Retreat, which will take place from July 1 to 9, 2027, at Costa Navarino in Messinia, Greece. The retreat is an annual gathering of international storytellers dedicated to exchanging ideas, deepening craft, and broadening artistic…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "film",
-   "writing",
-   "auto-found"
-  ],
-  "found": "2026-12-03",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-99d38604644b",
-  "title": "Caine Prize for African Writing Opens Submissions for 2027 | Closing on 25 January 2027",
-  "org": "Brittle Paper opportunities",
-  "location": "See listing",
-  "region": "International",
-  "type": "Commission / prize",
-  "label": "Art & open calls",
-  "focus": [
-   "Black & Global Majority"
-  ],
-  "url": "https://brittlepaper.com/2026/12/caine-prize-for-african-writing-opens-submissions-for-2027-closing-on-25-january-2027/",
-  "source": "Brittle Paper opportunities (auto)",
-  "note": "The Caine Prize for African Writing has opened its 2027 submission window. Publishers can enter eligible short stories from 23 November 2026 until 25 January 2027, and the shortlist will be announced in August 2027. Writers cannot enter themselves. Entries must come from a publisher, which the Prize defines broadly to …",
-  "deadline": "2027-01-25",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "writing",
-   "Africa",
-   "auto-found"
-  ],
-  "found": "2026-12-03",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-7f15e0d137d0",
-  "title": "Bocconi University PhD Fellowships for International Students",
-  "org": "Scholars4Dev",
-  "location": "See listing",
-  "region": "International",
-  "type": "Funded PhD",
-  "label": "PhDs & research",
-  "focus": [],
-  "url": "https://www.scholars4dev.com/bocconi-university-phd-fellowships/",
-  "source": "Scholars4Dev (auto)",
-  "note": "Bocconi University PhD Degree Deadline: 18 Jan 2027 (annual) Study in: Italy Course starts Academic Year 2027-28 Brief description: Bocconi University in Milan offers 59 PhD fellowships in its 43rd PhD cycle (academic year 2027-28). The call is open to candidates of any citizenship, and fellowship holders do not pay tu…",
-  "deadline": "2027-01-18",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "AI",
-   "research",
-   "auto-found"
-  ],
-  "found": "2026-12-02",
   "entryLevel": true,
   "auto": true
  },
@@ -722,23 +699,25 @@
   "auto": true
  },
  {
-  "id": "auto-faba6e6071bb",
-  "title": "RFAs: Jean Monnet Network on Internal Policy – The Role of Education and Culture for Integration and Cooperation",
-  "org": "fundsforNGOs",
+  "id": "auto-7f15e0d137d0",
+  "title": "Bocconi University PhD Fellowships for International Students",
+  "org": "Scholars4Dev",
   "location": "See listing",
   "region": "International",
-  "type": "Commission / prize",
-  "label": "Funding & grants",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
   "focus": [],
-  "url": "https://www.fundsforngos.org/how-to-apply/rfas-jean-monnet-network-on-internal-policy-the-role-of-education-and-culture-for-integration-and-cooperation/",
-  "source": "fundsforNGOs (auto)",
-  "note": "The Erasmus+ Jean Monnet Networks for Higher Education Institutions in EU Education and Culture provides funding to support the creation of collaborative networks focused on European Union (EU) education and culture. Offered by the European Commission, this opportunity seeks to foster cooperation among higher education…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "url": "https://www.scholars4dev.com/bocconi-university-phd-fellowships/",
+  "source": "Scholars4Dev (auto)",
+  "note": "Bocconi University PhD Degree Deadline: 18 Jan 2027 (annual) Study in: Italy Course starts Academic Year 2027-28 Brief description: Bocconi University in Milan offers 59 PhD fellowships in its 43rd PhD cycle (academic year 2027-28). The call is open to candidates of any citizenship, and fellowship holders do not pay tu…",
+  "deadline": "2027-01-18",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
+   "AI",
+   "research",
    "auto-found"
   ],
-  "found": "2026-12-01",
+  "found": "2026-12-02",
   "entryLevel": true,
   "auto": true
  },
@@ -797,6 +776,27 @@
   "url": "https://www.fundsforngos.org/all-proposals/a-sample-grant-proposal-on-smart-farming-for-smallholders-using-digital-tools-to-improve-crop-planning-and-market-access/",
   "source": "fundsforNGOs (auto)",
   "note": "**A Sample Grant Proposal on \"Smart Farming for Smallholders: Using Digital Tools to Improve Crop Planning and Market Access\"** Smart farming represents a transformative approach to agriculture, particularly for smallholder farmers who often face unique challenges. By integrating digital tools and technologies, smart f…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "auto-found"
+  ],
+  "found": "2026-12-01",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-faba6e6071bb",
+  "title": "RFAs: Jean Monnet Network on Internal Policy – The Role of Education and Culture for Integration and Cooperation",
+  "org": "fundsforNGOs",
+  "location": "See listing",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.fundsforngos.org/how-to-apply/rfas-jean-monnet-network-on-internal-policy-the-role-of-education-and-culture-for-integration-and-cooperation/",
+  "source": "fundsforNGOs (auto)",
+  "note": "The Erasmus+ Jean Monnet Networks for Higher Education Institutions in EU Education and Culture provides funding to support the creation of collaborative networks focused on European Union (EU) education and culture. Offered by the European Commission, this opportunity seeks to foster cooperation among higher education…",
   "deadline": "",
   "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
