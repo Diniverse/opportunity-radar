@@ -467,6 +467,34 @@
   "entryLevel": true
  },
  {
+  "id": "african-ecologies-symposium-ucd-2027",
+  "title": "African Ecologies: Knowledge and Creativity for Sustainable Planetary Futures – symposium call (scholarly and creative work)",
+  "org": "University College Dublin (organisers Kelsey McFaul, UCD, and Sandrine Ndahiro, Maynooth University)",
+  "location": "Dublin, Ireland",
+  "region": "Ireland",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Black & Global Majority",
+   "Mobility"
+  ],
+  "url": "https://call-for-papers.sas.upenn.edu/node/108955",
+  "source": "UPenn Call for Papers (organisers' own listing; submissions to africanecologies@gmail.com)",
+  "deadline": "2026-12-15",
+  "deadlineNote": "No time zone given; treat it as 23:59 Irish time, which is the same as UK time.",
+  "fields": [
+   "more-than-human",
+   "African cosmology",
+   "environmental humanities",
+   "ecology",
+   "creative research"
+  ],
+  "found": "2026-12-04",
+  "pay": "Unpaid; needs-based travel and accommodation bursaries available",
+  "entryLevel": true,
+  "cost": "No registration fee mentioned on the call. Nigerian passport holders may need an Irish short-stay visa, which has a fee; check the Irish Immigration Service pages and Hull's international advice team."
+ },
+ {
   "id": "agora-xr-lab-2027",
   "title": "AGORA XR Lab 2027",
   "org": "Thessaloniki International Documentary Festival",
@@ -1449,6 +1477,29 @@
   "entryLevel": true
  },
  {
+  "id": "bcs-ethics-sg-competition-2027",
+  "title": "BCS Ethics Specialist Group 2027 Competition: 'AI for Good: Responsible Innovation in a Digital World' (Student class)",
+  "org": "BCS, The Chartered Institute for IT (Ethics Specialist Group)",
+  "location": "Remote",
+  "region": "UK-wide",
+  "type": "Commission / prize",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://www.bcs.org/membership-and-registrations/member-communities/ict-ethics-specialist-group/bcs-ethics-specialist-group-2027-competition/",
+  "source": "BCS website",
+  "deadline": "2027-04-21",
+  "deadlineNote": "12:00 noon BST (UK time) as stated on the page",
+  "fields": [
+   "AI & society",
+   "AI ethics",
+   "visual communication",
+   "student competition"
+  ],
+  "found": "2026-12-04",
+  "pay": "Certificate, no cash prize",
+  "entryLevel": true
+ },
+ {
   "id": "bcu-ahrc-dla-2027",
   "title": "AHRC Doctoral Landscape Awards (Sept 2027 entry)",
   "org": "Birmingham City University",
@@ -1547,6 +1598,58 @@
   "found": "2026-11-21",
   "pay": "$2,500 stipend + housing",
   "entryLevel": true
+ },
+ {
+  "id": "bernheim-gallery-graphic-designer-digital-content",
+  "title": "Graphic Designer & Digital Content Coordinator",
+  "org": "Bernheim Gallery",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://culturejobs.org/job/graphic-designer-digital-content-coordinator-16800/",
+  "source": "Culture Jobs",
+  "deadline": "2026-12-11",
+  "deadlineNote": "",
+  "fields": [
+   "digital content",
+   "gallery",
+   "design"
+  ],
+  "found": "2026-12-05",
+  "pay": "£25,000–£30,000",
+  "entryLevel": true,
+  "sector": "Media & culture",
+  "sponsorship": "check"
+ },
+ {
+  "id": "better-with-bbc-freelance-content-creator",
+  "title": "Freelance Content Creator (Better with the BBC campaign)",
+  "org": "Better with the BBC (independent campaign group)",
+  "location": "Remote, UK",
+  "region": "Remote",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://creativelivesinprogress.com/opportunities/freelance-content-creator-7c8e9047-3121-4a5c-852d-c167a1212351",
+  "source": "Creative Lives in Progress",
+  "deadline": "2026-12-11",
+  "deadlineNote": "may close early",
+  "fields": [
+   "content creation",
+   "social video",
+   "remote"
+  ],
+  "found": "2026-12-05",
+  "pay": "National Minimum Wage",
+  "entryLevel": true,
+  "sector": "Media & culture",
+  "sponsorship": "check"
  },
  {
   "id": "bettys-taylors-group-communications-assistant",
@@ -2322,6 +2425,31 @@
   "cost": "$75 application fee, no waiver for international applicants"
  },
  {
+  "id": "brown-meme-phd-2027",
+  "title": "PhD in Music & Multimedia Composition (MEME), Fall 2027",
+  "org": "Brown University, Department of Music",
+  "location": "Providence, Rhode Island, USA",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://music.brown.edu/graduate/financial-support",
+  "source": "Brown Graduate School / Department of Music",
+  "deadline": "2026-12-15",
+  "deadlineNote": "11:59pm ET = 04:59 UK on 16 Dec",
+  "fields": [
+   "Sound & music tech",
+   "Electronic music",
+   "Multimedia",
+   "Performance"
+  ],
+  "found": "2026-12-05",
+  "pay": "Full tuition + stipend, 5 years",
+  "entryLevel": true,
+  "cost": "US$75 application fee; need-based waiver (request ~2 weeks before deadline; proofs listed are mostly US-based)"
+ },
+ {
   "id": "btb10-harris-interactive-commission",
   "title": "BTB10: The Harris Interactive Commission",
   "org": "British Textile Biennial & The Harris",
@@ -2367,6 +2495,30 @@
   ],
   "found": "2026-11-29",
   "entryLevel": true
+ },
+ {
+  "id": "buro-happold-graduate-av-engineer-2027",
+  "title": "Graduate Audio-Visual Engineer (Autumn 2027)",
+  "org": "Buro Happold",
+  "location": "Manchester or London, UK",
+  "region": "North West",
+  "type": "Graduate scheme",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://vacancies.burohappold.com/jobs/job/Graduate-AudioVisual-Engineer/2727",
+  "source": "Buro Happold careers / Gradcracker",
+  "deadline": "2027-01-17",
+  "deadlineNote": "",
+  "fields": [
+   "live events",
+   "AV",
+   "acoustics"
+  ],
+  "found": "2026-12-05",
+  "pay": "Competitive",
+  "entryLevel": true,
+  "sector": "Tech, data & digital",
+  "sponsorship": "check"
  },
  {
   "id": "busan-eulsukdo-ecological-art",
@@ -2617,6 +2769,30 @@
   "entryLevel": true
  },
  {
+  "id": "camden-peoples-theatre-producer-stages-of-change",
+  "title": "Producer (Stages of Change)",
+  "org": "Camden People's Theatre",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://culturejobs.org/job/producer-stages-of-change-17231/",
+  "source": "Culture Jobs",
+  "deadline": "2027-01-04",
+  "deadlineNote": "",
+  "fields": [
+   "producing",
+   "theatre",
+   "arts admin"
+  ],
+  "found": "2026-12-05",
+  "pay": "£31,000 FTE (£18,600 actual)",
+  "entryLevel": true,
+  "sector": "Media & culture",
+  "sponsorship": "check"
+ },
+ {
   "id": "campuslife-junior-video-editor-leeds",
   "title": "Junior Video Editor",
   "org": "CampusLife",
@@ -2693,6 +2869,30 @@
   "entryLevel": true,
   "visaRoute": "Express Entry (STEM category)",
   "cost": "Government fees apply"
+ },
+ {
+  "id": "cannes-immersive-competition-2027",
+  "title": "Festival de Cannes Immersive Competition 2027: call for XR and video-mapping works",
+  "org": "Festival de Cannes",
+  "location": "Cannes, France",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://competitionimmersive.festival-cannes.com/en/2026/11/call-for-participation-open-for-the-2027-immersive-competition-immersive-market/",
+  "source": "MIT Open Documentary Lab newsletter (3 Dec 2026); confirmed on the Cannes Immersive site",
+  "deadline": "2027-01-08",
+  "deadlineNote": "The page gives no time zone; assume Paris time (CET, one hour ahead of the UK).",
+  "fields": [
+   "XR",
+   "immersive",
+   "projection mapping",
+   "fresh launch",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": false,
+  "cost": "The call page mentions no submission fee, but the festival doesn't say it will cover travel to Cannes for selected creators."
  },
  {
   "id": "cap-prize-watch",
@@ -2862,6 +3062,28 @@
   "entryLevel": true,
   "sector": "Heritage, museums & 3D capture",
   "sponsorship": "check"
+ },
+ {
+  "id": "cc-2027-online-watch",
+  "title": "ACM Creativity & Cognition 2027 (online): watch for papers, pictorials and artworks calls",
+  "org": "ACM SIGCHI (Creativity & Cognition)",
+  "location": "Online",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://cc.acm.org/2027/",
+  "source": "cc.acm.org",
+  "deadline": "",
+  "deadlineNote": "calls not yet published (past paper deadlines fell in January/February)",
+  "fields": [
+   "HCI",
+   "research",
+   "creative tech",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true
  },
  {
   "id": "ccbt-art-incubation-2027-watch",
@@ -3121,6 +3343,29 @@
   "cost": "Presenting needs paid CHI registration (no waiver on the track pages); SRC also needs in-person attendance and ACM student membership. Gary Marsden Travel Awards can give a free registration code."
  },
  {
+  "id": "chi-2027-workshop-position-papers",
+  "title": "CHI 2027 workshops: calls for position papers and participants",
+  "org": "ACM SIGCHI (CHI 2027)",
+  "location": "Pittsburgh, USA",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://chi2027.acm.org/authors/workshops/",
+  "source": "chi2027.acm.org",
+  "deadline": "2027-02-11",
+  "deadlineNote": "approximate; each workshop sets its own date (usually AoE); workshop list published 17 December 2026",
+  "fields": [
+   "HCI",
+   "research",
+   "workshop",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true,
+  "cost": "Paid CHI 2027 workshop/conference registration (Gary Marsden Travel Award can cover it)"
+ },
+ {
   "id": "cig-junior-environment-artist",
   "title": "Junior Environment Artist",
   "org": "Cloud Imperium Games",
@@ -3141,6 +3386,31 @@
   "pay": "£32k–£47k (est.)",
   "sector": "Creative, XR & games",
   "sponsorship": "check"
+ },
+ {
+  "id": "cinematic-tokyo-2027",
+  "title": "Cinematic Tokyo Competition 2027: free-entry short film prize (JPY 1,000,000)",
+  "org": "Short Shorts Film Festival & Asia",
+  "location": "Tokyo, Japan",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://shortshorts.org/tokyo_project/en/",
+  "source": "No Film School",
+  "deadline": "2027-01-31",
+  "deadlineNote": "Japan time not stated on source; submit by 30 January UK time to be safe",
+  "fields": [
+   "film",
+   "money",
+   "prize",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "pay": "JPY 1,000,000 grand prize",
+  "entryLevel": true
  },
  {
   "id": "citi-technology-analyst-belfast-2027",
@@ -3363,6 +3633,30 @@
   "entryLevel": true
  },
  {
+  "id": "concordia-film-moving-image-phd-2027",
+  "title": "PhD in Film & Moving Image Studies, Fall 2027",
+  "org": "Concordia University, Mel Hoppenheim School of Cinema",
+  "location": "Montréal, Québec, Canada",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.concordia.ca/finearts/cinema/programs/graduate-funding.html",
+  "source": "Concordia University",
+  "deadline": "2026-12-15",
+  "deadlineNote": "Programme lists 15 December (year/time zone not shown); assume 11:59pm ET = 04:59 UK on 16 Dec",
+  "fields": [
+   "Film & media studies",
+   "Moving image",
+   "Artistic research"
+  ],
+  "found": "2026-12-05",
+  "pay": "~CA$20,000/yr average + international tuition award",
+  "entryLevel": true,
+  "cost": "CA$103 application fee; no waivers"
+ },
+ {
   "id": "concordia-humanities-phd-2027",
   "title": "Interdisciplinary Humanities PhD (Fall 2027)",
   "org": "Concordia University, Centre for Interdisciplinary Studies in Society and Culture",
@@ -3464,6 +3758,56 @@
   "found": "2026-11-29",
   "pay": "Stipend + full tuition, 5 years",
   "entryLevel": true
+ },
+ {
+  "id": "cornerstone-social-video-coordinator-2026",
+  "title": "Social Media & Video Content Coordinator",
+  "org": "Cornerstone University",
+  "location": "Grand Rapids, Michigan, USA",
+  "region": "International",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://freehire.me/jobs/social-media-video-content-coordinator-cornerstone-university-xdr2h4kp",
+  "source": "freehire.me (copy of Cornerstone listing)",
+  "deadline": "",
+  "deadlineNote": "posted 5 Nov 2026; no closing date",
+  "fields": [
+   "Social media",
+   "Video",
+   "Content creation"
+  ],
+  "found": "2026-12-05",
+  "pay": "US$48,000–52,000",
+  "entryLevel": true,
+  "sector": "Employers & charities",
+  "sponsorship": "check",
+  "visaRoute": "H-1B cap-exempt"
+ },
+ {
+  "id": "cosmos-institute-fellowship-eoi",
+  "title": "Cosmos Fellowship (AI and philosophy): expressions of interest",
+  "org": "Cosmos Institute",
+  "location": "International",
+  "region": "International",
+  "type": "Research / academic",
+  "label": "PhDs & research",
+  "focus": [],
+  "url": "https://www.cosmos-institute.org/research-and-fellowships",
+  "source": "Cosmos Institute website",
+  "deadline": "",
+  "deadlineNote": "Rolling expressions of interest; no application window or deadline published",
+  "fields": [
+   "AI & society",
+   "philosophy of AI",
+   "human autonomy",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "pay": "USD 75,000 per year (pro rata) + travel + compute",
+  "entryLevel": false
  },
  {
   "id": "cost-action-networking-grants",
@@ -3704,6 +4048,28 @@
   "entryLevel": true
  },
  {
+  "id": "csic-rebecca-collins-sound-art-call-2027",
+  "title": "III Jornadas Rebecca Collins: Sound Art Call (art-science sound works up to 7 min)",
+  "org": "Instituto de Física Teórica (IFT UAM-CSIC) with CSIC partners",
+  "location": "Madrid, Spain",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/",
+  "source": "IFT UAM-CSIC",
+  "deadline": "2027-01-15",
+  "deadlineNote": "Time not stated; Madrid is CET (UK time + 1 hour), so submit by 22:59 UK time on 14-15 Jan to be safe.",
+  "fields": [
+   "sound art",
+   "experimental music",
+   "ecoacoustics",
+   "art-science"
+  ],
+  "found": "2026-12-05",
+  "entryLevel": true
+ },
+ {
   "id": "ctm-festival-2028-open-calls-watch",
   "title": "CTM Festival 2028 open calls (e.g. In Listening radio/live commissions, Research Networking Day) (watch)",
   "org": "CTM Festival",
@@ -3922,6 +4288,30 @@
    "open access"
   ],
   "found": "2026-12-04",
+  "entryLevel": true
+ },
+ {
+  "id": "decagon-golden-hour-online-photo-2027",
+  "title": "The Golden Hour: online photography open call (free)",
+  "org": "Decagon Gallery",
+  "location": "Online (Decagon Gallery, USA)",
+  "region": "Remote",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://www2.fundsforngos.org/?p=505350",
+  "source": "fundsforngos",
+  "deadline": "2027-01-31",
+  "deadlineNote": "11:59 p.m. ET on 31 Jan 2027 = 04:59 UK time on 1 Feb 2027.",
+  "fields": [
+   "photography",
+   "online exhibition",
+   "landscape",
+   "free entry"
+  ],
+  "found": "2026-12-05",
   "entryLevel": true
  },
  {
@@ -4218,6 +4608,59 @@
    "art practice"
   ],
   "found": "2026-11-30",
+  "entryLevel": true
+ },
+ {
+  "id": "duke-multimedia-producer-aed-2026",
+  "title": "Multimedia Producer, Communications (Alumni Engagement & Development)",
+  "org": "Duke University",
+  "location": "Durham, North Carolina, USA",
+  "region": "International",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://freehire.me/jobs/multimedia-producer-communications-mcs-duke-alumni-engagement-and-development-aed-duke-nsxxea7n",
+  "source": "freehire.me (copy of careers.duke.edu listing)",
+  "deadline": "",
+  "deadlineNote": "posted 21 Nov 2026; no closing date, apply soon",
+  "fields": [
+   "Video",
+   "Content",
+   "Writing",
+   "Communications"
+  ],
+  "found": "2026-12-05",
+  "pay": "US$61,026–88,434",
+  "entryLevel": true,
+  "sector": "Public sector",
+  "sponsorship": "check",
+  "visaRoute": "H-1B cap-exempt"
+ },
+ {
+  "id": "durban-filmmart-2027-watch",
+  "title": "Durban FilmMart 2027 Pitch & Finance Forum, watch",
+  "org": "Durban FilmMart Institute",
+  "location": "Durban, South Africa",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Black & Global Majority",
+   "Mobility"
+  ],
+  "url": "https://durbanfilmmart.co.za/pitch-and-finance-forum/",
+  "source": "durbanfilmmart.co.za + Savannah Creatives digest #60",
+  "deadline": "",
+  "deadlineNote": "expected 31 Jan 2027, 23:59 SAST (= 21:59 UK), per Savannah Creatives; the DFM site still shows the last round's deadline (1 Feb 2026), so confirm there",
+  "fields": [
+   "film",
+   "co-production market",
+   "pitching",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-05",
   "entryLevel": true
  },
  {
@@ -4738,6 +5181,54 @@
   "entryLevel": true
  },
  {
+  "id": "eryc-beverley-minster-ta-l2-1to1",
+  "title": "Teaching Assistant Level 2 (1:1 support, 20 hrs)",
+  "org": "Beverley Minster C of E Primary School (via East Riding Council jobs)",
+  "location": "Beverley, UK",
+  "region": "Hull & East Yorkshire",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc010112",
+  "source": "East Riding Council job board",
+  "deadline": "2026-12-07",
+  "deadlineNote": "approx. (board shows 2 days left)",
+  "fields": [
+   "teaching assistant",
+   "education",
+   "Beverley"
+  ],
+  "found": "2026-12-05",
+  "pay": "£11,209 a year (20 hrs/week)",
+  "entryLevel": true,
+  "sector": "Public sector",
+  "sponsorship": "check"
+ },
+ {
+  "id": "eryc-bubwith-wraparound-care-assistant",
+  "title": "Wraparound Care Assistant (19.25 hrs)",
+  "org": "Bubwith Community Primary School",
+  "location": "Bubwith, UK",
+  "region": "Hull & East Yorkshire",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc010089",
+  "source": "East Riding Council job board",
+  "deadline": "2026-12-06",
+  "deadlineNote": "",
+  "fields": [
+   "education",
+   "childcare",
+   "East Riding"
+  ],
+  "found": "2026-12-05",
+  "pay": "£11,723–£11,909 a year",
+  "entryLevel": true,
+  "sector": "Public sector",
+  "sponsorship": "check"
+ },
+ {
   "id": "eryc-customer-information-assistant-bridlington",
   "title": "Customer Information Assistant",
   "org": "East Riding of Yorkshire Council",
@@ -4757,6 +5248,54 @@
   ],
   "found": "2026-12-03",
   "pay": "£15,011–£15,257 (pro rata)",
+  "entryLevel": true,
+  "sector": "Public sector",
+  "sponsorship": "check"
+ },
+ {
+  "id": "eryc-driffield-northfield-ta-l2",
+  "title": "Teaching Assistant Level 2 (16.5 hrs)",
+  "org": "Driffield Northfield Infant School",
+  "location": "Driffield, UK",
+  "region": "Hull & East Yorkshire",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc010108",
+  "source": "East Riding Council job board",
+  "deadline": "2026-12-08",
+  "deadlineNote": "approx. (board shows 3 days left)",
+  "fields": [
+   "teaching assistant",
+   "education",
+   "Driffield"
+  ],
+  "found": "2026-12-05",
+  "pay": "£10,996–£11,174 a year",
+  "entryLevel": true,
+  "sector": "Public sector",
+  "sponsorship": "check"
+ },
+ {
+  "id": "eryc-fangfoss-st-martins-ta-l2",
+  "title": "Teaching Assistant Level 2 (21.33 hrs)",
+  "org": "St Martin's CE VA Primary School, Fangfoss",
+  "location": "Fangfoss (near Pocklington), UK",
+  "region": "Hull & East Yorkshire",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc010146",
+  "source": "East Riding Council job board",
+  "deadline": "2027-01-04",
+  "deadlineNote": "approx. (board shows 30 days left)",
+  "fields": [
+   "teaching assistant",
+   "education",
+   "East Riding"
+  ],
+  "found": "2026-12-05",
+  "pay": "£13,584–£13,803 a year",
   "entryLevel": true,
   "sector": "Public sector",
   "sponsorship": "check"
@@ -4808,6 +5347,29 @@
   ],
   "found": "2026-11-24",
   "pay": "50–80% co-funding; feasibility up to €600k",
+  "entryLevel": false
+ },
+ {
+  "id": "esa-bic-uk-2027",
+  "title": "ESA BIC UK: space start-up incubation (2027 application windows)",
+  "org": "ESA Business Incubation Centre UK (STFC / European Space Agency)",
+  "location": "Harwell, UK",
+  "region": "UK-wide",
+  "type": "Accelerator / support",
+  "label": "Studio & startup support",
+  "focus": [],
+  "url": "https://esa-bic.org.uk/apply",
+  "source": "esa-bic.org.uk; gov.uk BASS guidance; commercialisation.esa.int/bic",
+  "deadline": "",
+  "deadlineNote": "Spring and autumn windows each year; 2027 dates not yet published (last was 28 Aug 2026)",
+  "fields": [
+   "space",
+   "Earth observation",
+   "incubator",
+   "start-up"
+  ],
+  "found": "2026-12-05",
+  "pay": "Equity-free funding (around €50k per ESA BIC network) plus technical support",
   "entryLevel": false
  },
  {
@@ -5004,6 +5566,30 @@
   ],
   "found": "2026-11-27",
   "pay": "Fees + £21,805/yr stipend (2026/27)",
+  "entryLevel": true
+ },
+ {
+  "id": "exeter-gw4-celtic-sea-acoustic-phd-2027",
+  "title": "NERC GW4+ DTP PhD: Autonomous Satellite-linked Acoustic Monitoring of Biodiversity and Threats in the Celtic Sea (ref 6077)",
+  "org": "University of Exeter / NERC GW4+ DTP (with Plymouth Marine Laboratory)",
+  "location": "Exeter, UK",
+  "region": "South West",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://www.exeter.ac.uk/study/funding/award/?id=6077",
+  "source": "University of Exeter funding page; jobs.ac.uk DTQ201",
+  "deadline": "2027-01-07",
+  "deadlineNote": "UK time; check exact hour on the Exeter page",
+  "fields": [
+   "ocean acoustics",
+   "marine biodiversity",
+   "sensor hardware",
+   "satellite telemetry"
+  ],
+  "found": "2026-12-05",
+  "pay": "UKRI-rate stipend (about £21.8k/yr at 2026/27 rate) plus fees at home rate",
   "entryLevel": true
  },
  {
@@ -5850,7 +6436,7 @@
    "Visa & residency routes",
    "Mobility"
   ],
-  "url": "https://www.make-it-in-germany.com/en/visa-residence/types/opportunity-card",
+  "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search",
   "source": "Make it in Germany",
   "deadline": "",
   "deadlineNote": "rolling (re-checked on make-it-in-germany.com, 30 Nov 2026: no change)",
@@ -6791,6 +7377,32 @@
   "entryLevel": true
  },
  {
+  "id": "hot-docs-2027-shorts-paid",
+  "title": "Hot Docs 2027 – International Short Documentaries",
+  "org": "Hot Docs Canadian International Documentary Festival",
+  "location": "Toronto, Ontario, Canada",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://hotdocs.ca/industry/submit-a-film",
+  "source": "Hot Docs",
+  "deadline": "2026-12-10",
+  "deadlineNote": "regular deadline; time zone not stated (Toronto, ET). Late deadline 4 Jan 2027",
+  "fields": [
+   "Documentary",
+   "Film",
+   "Shorts",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-05",
+  "entryLevel": true,
+  "paid": true,
+  "fee": "CA$50 regular (10 Dec 2026), CA$70 late (4 Jan 2027)",
+  "feeGBP": 27,
+  "whyPay": "Hot Docs is Oscar-qualifying for documentary shorts, its shorts meet a BAFTA British short eligibility criterion, and it is North America's largest documentary festival."
+ },
+ {
   "id": "hsbc-graduate-marketing-2027",
   "title": "Graduate Programme – Marketing",
   "org": "HSBC",
@@ -7273,6 +7885,29 @@
   "entryLevel": true
  },
  {
+  "id": "iccc-2027-computational-creativity",
+  "title": "ICCC'27: International Conference on Computational Creativity, call for papers",
+  "org": "Association for Computational Creativity",
+  "location": "San José, USA",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://easychair.org/cfp/iccc27",
+  "source": "EasyChair CFP",
+  "deadline": "2027-02-22",
+  "deadlineNote": "abstract registration 22 February, full paper 1 March 2027 (time zone not stated; assume AoE)",
+  "fields": [
+   "creative AI",
+   "research",
+   "HCI",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true,
+  "cost": "Registration fee likely for presenting (not yet published); remote access by request"
+ },
+ {
   "id": "icst-zhdk-air-2028-watch",
   "title": "Artists in Residence at ICST (Institute for Computer Music and Sound Technology), 2028 call (watch)",
   "org": "ICST, Zurich University of the Arts (ZHdK)",
@@ -7346,6 +7981,29 @@
   "entryLevel": true
  },
  {
+  "id": "ieee-vr-2027-research-demos",
+  "title": "IEEE VR 2027: call for research demos",
+  "org": "IEEE VR 2027 (IEEE Computer Society / VGTC)",
+  "location": "Melbourne, Australia",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://ieeevr.org/2027/contribute/demos/",
+  "source": "ieeevr.org",
+  "deadline": "2026-12-07",
+  "deadlineNote": "23:59 AoE (UTC-12) = 11:59 GMT on 8 December 2026",
+  "fields": [
+   "XR",
+   "research",
+   "demo",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true,
+  "cost": "Conference registration plus travel and accommodation in Melbourne; no waiver or travel grant found"
+ },
+ {
   "id": "ihram-indigenous-myths-resistance-2027",
   "title": "IHRAM Press Q2 2027: Indigenous Voices and Cultural Myths for Resistance",
   "org": "Human Rights Art Movement (IHRAM Press)",
@@ -7369,6 +8027,30 @@
   ],
   "found": "2026-11-27",
   "pay": "$50 per written piece; $25 per artist",
+  "entryLevel": true
+ },
+ {
+  "id": "ijeta-routes-roots-special-issue-2027",
+  "title": "Call for papers and visual essays: 'Routes & Roots: Transnational Genealogies of Art Education'",
+  "org": "International Journal of Education Through Art (Intellect)",
+  "location": "Bristol, UK",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://call-for-papers.sas.upenn.edu/cfp/2026/06/01/call-for-papers-%E2%80%98routes-roots-transnational-genealogies-of-art-education%E2%80%99",
+  "source": "UPenn Call for Papers",
+  "deadline": "2027-02-28",
+  "deadlineNote": "abstracts; full articles due 1 Aug 2027",
+  "fields": [
+   "artistic research",
+   "visual essay",
+   "art education",
+   "diaspora"
+  ],
+  "found": "2026-12-05",
   "entryLevel": true
  },
  {
@@ -7519,6 +8201,29 @@
   "sector": "Tech, data & digital",
   "sponsorship": "check",
   "visaRoute": "LMIA (check)"
+ },
+ {
+  "id": "innovate-uk-next-wave-2027",
+  "title": "Innovate UK Next Wave: CreaTech funding rounds (watch for spring 2027 opening)",
+  "org": "Innovate UK",
+  "location": "Swindon, UK",
+  "region": "UK-wide",
+  "type": "Grant / bursary",
+  "label": "Studio & startup support",
+  "focus": [],
+  "url": "https://www.ukri.org/news/government-and-innovate-uk-back-creative-technology-growth/",
+  "source": "ukri.org; iuk-business-connect.org.uk (Next Wave: Breakthrough Wave 1)",
+  "deadline": "",
+  "deadlineNote": "watch: opens spring 2027",
+  "fields": [
+   "CreaTech",
+   "R&D",
+   "immersive",
+   "Innovate UK"
+  ],
+  "found": "2026-12-05",
+  "pay": "2026 wave: projects of £100k–£500k total eligible costs",
+  "entryLevel": false
  },
  {
   "id": "instil-graduate-agentic-software-engineer-2027",
@@ -7715,6 +8420,53 @@
   "found": "2026-11-12"
  },
  {
+  "id": "iskanchi-magazine-spring-2027-watch",
+  "title": "Iskanchi Magazine Spring Issue submissions (window opens January 2027)",
+  "org": "Iska Press / Iskanchi Magazine",
+  "location": "Remote, International",
+  "region": "Remote",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://brittlepaper.com/2026/05/call-for-submissions-iska-press-and-iskanchi-magazine-want-your-unruly-african-writing/",
+  "source": "Brittle Paper",
+  "deadline": "",
+  "deadlineNote": "watch: Spring Issue window opens January 2027 (exact dates not announced)",
+  "fields": [
+   "writing",
+   "short fiction",
+   "African literature",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "pay": "USD 50 per piece",
+  "entryLevel": true
+ },
+ {
+  "id": "ismar-2027-kobe-watch",
+  "title": "IEEE ISMAR 2027 (Kobe): watch for papers, posters, demos and doctoral consortium",
+  "org": "IEEE ISMAR",
+  "location": "Kobe, Japan",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://www.ismar.net/ismar_future",
+  "source": "ismar.net",
+  "deadline": "",
+  "deadlineNote": "calls not yet published (2026 paper abstracts were due early March)",
+  "fields": [
+   "XR",
+   "research",
+   "AR",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true
+ },
+ {
   "id": "itv-sport-technical-trainee-creative-access",
   "title": "Technical Trainee, ITV Sport (12-month traineeship)",
   "org": "ITV (via Creative Access)",
@@ -7739,6 +8491,33 @@
   "entryLevel": true,
   "sector": "Media & culture",
   "sponsorship": "check"
+ },
+ {
+  "id": "iu-multimedia-producer-videographer-2026",
+  "title": "Multimedia Producer (Videographer)",
+  "org": "Indiana University",
+  "location": "Bloomington, Indiana, USA",
+  "region": "International",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://freehire.me/jobs/multimedia-producer-videographer-indiana-university-pp4zcmj3",
+  "source": "freehire.me (copy of IU listing)",
+  "deadline": "",
+  "deadlineNote": "posted 22 Oct 2026, updated 1 Dec; may close at any time",
+  "fields": [
+   "Video",
+   "Videography",
+   "Editing"
+  ],
+  "found": "2026-12-05",
+  "pay": "US$60,000",
+  "entryLevel": true,
+  "sector": "Public sector",
+  "sponsorship": "check",
+  "visaRoute": "H-1B cap-exempt"
  },
  {
   "id": "iwm-immersive-vr-commission-tender-watch",
@@ -7956,7 +8735,7 @@
  },
  {
   "id": "kaist-intl-grad-scholarship-2028-watch",
-  "title": "KAIST international graduate scholarship (incl. Graduate School of Culture Technology), watch",
+  "title": "KAIST international graduate scholarship, Fall 2027 entry (incl. Graduate School of Culture Technology)",
   "org": "KAIST",
   "location": "Daejeon, South Korea",
   "region": "International",
@@ -7964,17 +8743,17 @@
   "label": "PhDs & research",
   "focus": [],
   "intlFees": "covered",
-  "url": "https://al-fanarmedia.org/2026/08/kaist-opens-fully-funded-graduate-scholarships-for-international-students/",
-  "source": "Al-Fanar Media",
-  "deadline": "",
-  "deadlineNote": "expected ~Sept 2027 (last round closed 1 Sept 2026)",
+  "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+  "source": "KAIST admissions (intl graduate)",
+  "deadline": "2027-02-05",
+  "deadlineNote": "Fall 2027 application window: 7 Jan to 5 Feb 2027, KST (UTC+9, 9 hours ahead of the UK); the Spring 2027 round closed 1 Sept 2026",
   "fields": [
    "Culture technology",
    "XR",
    "HCI",
    "Korea"
   ],
-  "found": "2026-11-30",
+  "found": "2026-12-05",
   "entryLevel": true,
   "cost": "Visa costs probably not covered"
  },
@@ -8488,6 +9267,29 @@
   "pay": "£26k",
   "sector": "Public sector",
   "sponsorship": "check"
+ },
+ {
+  "id": "leeds-creative-labs-climate-futures-watch",
+  "title": "Leeds Creative Labs: Climate Futures edition (artist–academic labs, watch)",
+  "org": "University of Leeds Cultural Institute and Priestley Centre for Climate Futures",
+  "location": "Leeds, UK",
+  "region": "Yorkshire",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://climate.leeds.ac.uk/leeds-creative-labs-climate-futures/",
+  "source": "University of Leeds",
+  "deadline": "",
+  "deadlineNote": "check with organiser; previous Labs closed mid-February",
+  "fields": [
+   "climate",
+   "art-science",
+   "research",
+   "ecology"
+  ],
+  "found": "2026-12-05",
+  "pay": "c. £1,250 (previous editions)",
+  "entryLevel": true
  },
  {
   "id": "leeds-dare-art-prize-2027-watch",
@@ -9283,6 +10085,29 @@
   "entryLevel": false
  },
  {
+  "id": "mammon-fiction-prize-2026",
+  "title": "Mammon Fiction Prize (stories about corporate work)",
+  "org": "Mammon",
+  "location": "Remote, International",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://duotrope.com/contest/mammon-fiction-prize-41086",
+  "source": "Duotrope (found via Freedom With Writing roundup)",
+  "deadline": "2026-12-15",
+  "deadlineNote": "Time zone not stated; submit by 14 Dec UK time to be safe",
+  "fields": [
+   "writing",
+   "short fiction",
+   "prize",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "pay": "USD 500 winner",
+  "entryLevel": true
+ },
+ {
   "id": "manchester-africa-futures-phd-2027",
   "title": "Africa Futures Doctoral Scholar Awards (Science & Engineering)",
   "org": "University of Manchester",
@@ -9436,6 +10261,29 @@
   "cost": ""
  },
  {
+  "id": "mcgill-music-tech-phd-2028-watch",
+  "title": "PhD in Music Technology (CIRMMT), Fall 2028 – watch",
+  "org": "McGill University, Schulich School of Music",
+  "location": "Montréal, Québec, Canada",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.mcgill.ca/music/admissions/graduate/funding",
+  "source": "McGill University",
+  "deadline": "",
+  "deadlineNote": "expected 1 Dec 2027 (last round closed 1 Dec 2026)",
+  "fields": [
+   "Sound & music tech",
+   "Music technology",
+   "Research"
+  ],
+  "found": "2026-12-05",
+  "entryLevel": true,
+  "cost": "CA$143.82 application fee"
+ },
+ {
   "id": "mcml-munich-phd-2027",
   "title": "MCML Call for Fully Funded PhD Positions 2027",
   "org": "Munich Center for Machine Learning (LMU & TUM)",
@@ -9583,6 +10431,56 @@
   "cost": "Postage/courier to Abuja; health certificate from a doctor needed"
  },
  {
+  "id": "mg-technology-data-graduate-london-2027",
+  "title": "Technology Data Graduate (London) 2027",
+  "org": "M&G plc",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Graduate scheme",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://targetjobs.co.uk/jobs/technology-data-graduate-london-261461",
+  "source": "TARGETjobs",
+  "deadline": "2026-12-31",
+  "deadlineNote": "may close early",
+  "fields": [
+   "data",
+   "AI",
+   "graduate scheme"
+  ],
+  "found": "2026-12-05",
+  "pay": "Not stated",
+  "entryLevel": true,
+  "sector": "Tech, data & digital",
+  "sponsorship": "no"
+ },
+ {
+  "id": "michael-page-content-producer-videography-remote",
+  "title": "Content Producer and Videography Specialist (temp, 2 days/week)",
+  "org": "Michael Page for a global retail brand",
+  "location": "Remote, England",
+  "region": "Remote",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://www.michaelpage.co.uk/job-detail/content-producer-and-videography-specialist/ref/jn-112026-7140525",
+  "source": "Michael Page",
+  "deadline": "",
+  "deadlineNote": "rolling",
+  "fields": [
+   "videography",
+   "video editing",
+   "remote"
+  ],
+  "found": "2026-12-05",
+  "pay": "£27–£33 an hour",
+  "entryLevel": true,
+  "sector": "Media & culture",
+  "sponsorship": "check"
+ },
+ {
   "id": "microsoft-datacenter-academy-bootcamp-2027",
   "title": "Microsoft Datacenter Academy Skilling Bootcamp (Jan 2027 cohort)",
   "org": "Microsoft",
@@ -9602,6 +10500,29 @@
    "Free training"
   ],
   "found": "2026-11-30",
+  "entryLevel": true
+ },
+ {
+  "id": "microsoft-for-startups-credits",
+  "title": "Microsoft for Startups: free Azure credits and tools for early-stage software start-ups",
+  "org": "Microsoft",
+  "location": "Redmond, USA",
+  "region": "Remote",
+  "type": "Accelerator / support",
+  "label": "Studio & startup support",
+  "focus": [],
+  "url": "https://learn.microsoft.com/en-us/microsoft-for-startups/overview",
+  "source": "learn.microsoft.com (Microsoft for Startups docs)",
+  "deadline": "",
+  "deadlineNote": "rolling",
+  "fields": [
+   "cloud credits",
+   "AI",
+   "in-kind",
+   "start-up"
+  ],
+  "found": "2026-12-05",
+  "pay": "Azure credits from $1,000 up to $150,000",
   "entryLevel": true
  },
  {
@@ -10066,6 +10987,30 @@
   "pay": "£4,000 bursary"
  },
  {
+  "id": "nankai-csc-type-b-phd-2027",
+  "title": "Nankai University Chinese Government Scholarship (Type B) 2027, PhD",
+  "org": "Nankai University / China Scholarship Council",
+  "location": "Tianjin, China",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.gla.ac.uk/explore/confucius/scholarshipsandprogrammes/headline_1300734_en.html",
+  "source": "University of Glasgow Confucius Institute (posted 29 Oct 2026)",
+  "deadline": "2027-03-20",
+  "deadlineNote": "no time zone given; assume China time (UTC+8), which is 8 hours ahead of the UK, so submit by 19 March UK time to be safe",
+  "fields": [
+   "China",
+   "media & communication",
+   "computer vision",
+   "CSC"
+  ],
+  "found": "2026-12-05",
+  "entryLevel": true,
+  "cost": "Visa and travel costs not covered; check for a Nankai application fee"
+ },
+ {
   "id": "nao-graduate-audit-associate-newcastle-2027",
   "title": "Graduate Audit Associate (ACA Training Scheme) September 2027 – Newcastle",
   "org": "National Audit Office",
@@ -10278,6 +11223,30 @@
   "entryLevel": true
  },
  {
+  "id": "nestle-marketing-graduate-scheme-2027",
+  "title": "Marketing Graduate Scheme 2027",
+  "org": "Nestlé UK & Ireland",
+  "location": "Crawley, UK",
+  "region": "South East",
+  "type": "Graduate scheme",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.brightnetwork.co.uk/graduate-jobs/nestle/marketing-graduate-scheme-2027",
+  "source": "Bright Network",
+  "deadline": "",
+  "deadlineNote": "open since 2 Nov 2026; may close early",
+  "fields": [
+   "marketing",
+   "graduate scheme",
+   "brand"
+  ],
+  "found": "2026-12-05",
+  "pay": "£32,000",
+  "entryLevel": true,
+  "sector": "Employers & charities",
+  "sponsorship": "no"
+ },
+ {
   "id": "netherlands-orientation-year",
   "title": "Netherlands orientation year (zoekjaar) for graduates",
   "org": "IND (Dutch Immigration and Naturalisation Service)",
@@ -10327,6 +11296,29 @@
   "found": "2026-12-04",
   "pay": "$15,000–$30,000 unrestricted",
   "entryLevel": false
+ },
+ {
+  "id": "new-northern-poets-2027-watch",
+  "title": "New Northern Poets 2027: paid mentoring and development programme (watch)",
+  "org": "Word Up North with University of Leeds Poetry Centre",
+  "location": "Leeds, UK",
+  "region": "Yorkshire",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://wordupnorth.org.uk/take-part/opportunities-for-writers/new-northern-poets",
+  "source": "Word Up North",
+  "deadline": "",
+  "deadlineNote": "expected spring 2027",
+  "fields": [
+   "poetry",
+   "writing",
+   "mentoring",
+   "performance"
+  ],
+  "found": "2026-12-05",
+  "pay": "paid programme",
+  "entryLevel": true
  },
  {
   "id": "newberry-artists-in-residence-2027-28",
@@ -10666,6 +11658,29 @@
   ],
   "found": "2026-12-01",
   "pay": "Norwegian state stipendiat salary (position code 1017)",
+  "entryLevel": true
+ },
+ {
+  "id": "noema-paid-essay-pitches",
+  "title": "Noema Magazine: paid essay pitches (about $3,000 for first-time writers)",
+  "org": "Noema Magazine (Berggruen Institute)",
+  "location": "Los Angeles, USA",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://healthjournalism.org/wp-content/uploads/2026/11/Noema-Pitch-Guidelines-Oct.-2026.pdf",
+  "source": "Association of Health Care Journalists (Noema pitch guidelines, Oct 2026)",
+  "deadline": "",
+  "deadlineNote": "rolling",
+  "fields": [
+   "writing",
+   "essays",
+   "money",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "pay": "About $3,000 for first-time writers",
   "entryLevel": true
  },
  {
@@ -12053,6 +13068,29 @@
   "cost": "Free"
  },
  {
+  "id": "point-blank-content-producer-2026",
+  "title": "Content Producer",
+  "org": "Point Blank Music School",
+  "location": "London, United Kingdom",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.netinfluencer.com/jobs/content-producer-at-pointblank-music-school/",
+  "source": "Arts Jobs (artsjobs.org.uk, published 26 Nov 2026) / Creator Economy Job Center",
+  "deadline": "2026-12-18",
+  "deadlineNote": "Closing date per the Arts Jobs listing; applications go through LinkedIn",
+  "fields": [
+   "video",
+   "social content",
+   "music",
+   "sound"
+  ],
+  "found": "2026-12-05",
+  "pay": "£30,000–£40,000",
+  "entryLevel": true
+ },
+ {
   "id": "polyu-design-phd-sept-2027",
   "title": "PolyU School of Design PhD, September 2027 entry (non-HKPFS route)",
   "org": "The Hong Kong Polytechnic University, School of Design",
@@ -12202,6 +13240,30 @@
   ],
   "found": "2026-11-27",
   "entryLevel": true
+ },
+ {
+  "id": "princeton-music-composition-phd-2027",
+  "title": "PhD in Music Composition (incl. electronic/computer music), Fall 2027",
+  "org": "Princeton University, Department of Music",
+  "location": "Princeton, New Jersey, USA",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://gradschool.princeton.edu/admission-onboarding/prepare/application-deadlines",
+  "source": "Princeton Graduate School",
+  "deadline": "",
+  "deadlineNote": "Fall 2027 date not confirmed; last cycle 30 Dec 11:59pm ET (04:59 UK next day)",
+  "fields": [
+   "Sound & music tech",
+   "Composition",
+   "Electronic music"
+  ],
+  "found": "2026-12-05",
+  "pay": "Full funding (tuition, health, stipend)",
+  "entryLevel": true,
+  "cost": "US$75 application fee; waivers appear limited to US citizens/permanent residents"
  },
  {
   "id": "prix-ars-electronica-2027",
@@ -12419,6 +13481,30 @@
   "sponsorship": "check"
  },
  {
+  "id": "qatar-museums-digital-experience-internships",
+  "title": "Digital Experience Internships",
+  "org": "Qatar Museums",
+  "location": "Doha, Qatar",
+  "region": "International",
+  "type": "Internship",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://qm.org.qa/en/about-us/careers-and-opportunities/internships/digital-experience-internships/",
+  "source": "Qatar Museums careers and internships page",
+  "deadline": "",
+  "deadlineNote": "Rolling; no closing date published and open status not confirmed",
+  "fields": [
+   "museum digital",
+   "XR",
+   "AI",
+   "interactive",
+   "Gulf"
+  ],
+  "found": "2026-12-05",
+  "pay": "",
+  "entryLevel": true
+ },
+ {
   "id": "qmul-hss-phd-2027",
   "title": "Funded PhD Studentships 2027 (School of the Arts eligible)",
   "org": "Queen Mary University of London",
@@ -12623,6 +13709,29 @@
    "money"
   ],
   "found": "2026-11-30",
+  "entryLevel": true
+ },
+ {
+  "id": "rattle-postman-metaphor-award",
+  "title": "Rattle Neil Postman Award for Metaphor (USD 2,000, via free regular submissions)",
+  "org": "Rattle",
+  "location": "Los Angeles, United States",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://www.rattle.com/awards/postman/",
+  "source": "Rattle",
+  "deadline": "",
+  "deadlineNote": "rolling (chosen from each year's published poems)",
+  "fields": [
+   "writing",
+   "poetry",
+   "prize",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "pay": "USD 2,000 award",
   "entryLevel": true
  },
  {
@@ -13204,6 +14313,31 @@
   "found": "2026-11-11"
  },
  {
+  "id": "sae-london-hpl-games-design",
+  "title": "Hourly Paid Lecturer – Games Design (SAE London)",
+  "org": "SAE Institute UK (AD Education)",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://apply.workable.com/icmp-6/jobs/view/C578669FE6.md",
+  "source": "Workable (AD Education careers)",
+  "deadline": "",
+  "deadlineNote": "rolling (posted 30 Nov 2026, no closing date given)",
+  "fields": [
+   "Games",
+   "Teaching",
+   "Unreal Engine",
+   "Narrative design"
+  ],
+  "found": "2026-12-04",
+  "pay": "Hourly, rate not stated",
+  "entryLevel": false,
+  "sector": "Creative, XR & games",
+  "sponsorship": "check"
+ },
+ {
   "id": "salford-cdt-sustainable-sound-futures-2027",
   "title": "EPSRC CDT in Sustainable Sound Futures: 16 funded PhDs (Sept 2027 cohort)",
   "org": "University of Salford (EPSRC Centre for Doctoral Training in Sustainable Sound Futures)",
@@ -13349,6 +14483,29 @@
   "entryLevel": true,
   "sector": "Media & culture",
   "sponsorship": "check"
+ },
+ {
+  "id": "scrum-theatre-digital-comms-officer-2026",
+  "title": "Digital Comms Officer (part-time)",
+  "org": "SCRUM Theatre",
+  "location": "London, United Kingdom",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.artsjobs.org.uk/jobs",
+  "source": "Arts Jobs (artsjobs.org.uk, published 4 Dec 2026)",
+  "deadline": "2026-12-30",
+  "deadlineNote": "Listed closing date; the same page also advertises a Community Manager and a Studios Lead",
+  "fields": [
+   "arts admin",
+   "digital comms",
+   "theatre",
+   "social media"
+  ],
+  "found": "2026-12-05",
+  "pay": "£30,000–£40,000 FTE (part time, pro rata)",
+  "entryLevel": true
  },
  {
   "id": "sefe-graduate-software-engineering-2027",
@@ -13688,6 +14845,30 @@
   "entryLevel": true
  },
  {
+  "id": "siggraph-asia-2027-tokyo-watch",
+  "title": "SIGGRAPH Asia 2027 (Tokyo): watch for Art Gallery, Art Papers, XR and student volunteer calls",
+  "org": "ACM SIGGRAPH Asia",
+  "location": "Tokyo, Japan",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/",
+  "source": "asia.siggraph.org",
+  "deadline": "",
+  "deadlineNote": "submissions info to be announced",
+  "fields": [
+   "XR",
+   "research",
+   "art",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true
+ },
+ {
   "id": "siggraph-soiree-winter-2027",
   "title": "ACM SIGGRAPH Education Winter 2027 SOIREE: call for talks and panels (free, online)",
   "org": "ACM SIGGRAPH Education Committee",
@@ -13927,6 +15108,30 @@
   "entryLevel": false
  },
  {
+  "id": "snap-ghost-ar-grants",
+  "title": "Snap GHOST Lab fellowships: AR grants for Mobile Lenses and Spectacles",
+  "org": "Snap Inc. (GHOST)",
+  "location": "Santa Monica, USA",
+  "region": "Remote",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://ar.snap.com/ghost",
+  "source": "ar.snap.com/ghost; spectacles.com/lens-fund",
+  "deadline": "",
+  "deadlineNote": "rolling (proposals reviewed monthly)",
+  "fields": [
+   "AR",
+   "Lens Studio",
+   "Spectacles",
+   "XR",
+   "sponsorship"
+  ],
+  "found": "2026-12-05",
+  "pay": "Research track about US$50k; product/Spectacles grants up to US$150k–250k",
+  "entryLevel": false
+ },
+ {
   "id": "sokendai-informatics-mext-2028-watch",
   "title": "SOKENDAI Informatics PhD with MEXT Scholarship (university recommendation) – watch",
   "org": "SOKENDAI (Graduate University for Advanced Studies) / National Institute of Informatics",
@@ -14118,6 +15323,31 @@
   "entryLevel": true
  },
  {
+  "id": "stanford-music-phd-2027",
+  "title": "PhD in Computer-Based Music Theory & Acoustics (CCRMA), Fall 2027",
+  "org": "Stanford University, Department of Music / CCRMA",
+  "location": "Stanford, California, USA",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://music.stanford.edu/admissions/prospective-graduate-students/funding-information",
+  "source": "Stanford Department of Music",
+  "deadline": "2026-12-08",
+  "deadlineNote": "Second Tuesday in December (8 Dec 2026); time zone not stated, assume 11:59pm PT = 07:59 UK on 9 Dec",
+  "fields": [
+   "Sound & music tech",
+   "Computer music",
+   "Acoustics",
+   "AI"
+  ],
+  "found": "2026-12-05",
+  "pay": "5 years of 12-month funding",
+  "entryLevel": true,
+  "cost": "Stanford application fee applies; Music gives no departmental waivers"
+ },
+ {
   "id": "starts-prize-2027-watch",
   "title": "S+T+ARTS Prize 2027",
   "org": "European Commission / Ars Electronica",
@@ -14263,6 +15493,30 @@
   "pay": "UKRI-rate stipend + £10,000 research/training funds",
   "entryLevel": true,
   "cost": ""
+ },
+ {
+  "id": "streetwise-opera-digital-archive-coordinator",
+  "title": "Digital Archive Coordinator (0.4 FTE, 7 months)",
+  "org": "Streetwise Opera",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://culturejobs.org/job/digital-archive-coordinator-16831/",
+  "source": "Culture Jobs",
+  "deadline": "2026-12-07",
+  "deadlineNote": "",
+  "fields": [
+   "digital heritage",
+   "archives",
+   "digitisation"
+  ],
+  "found": "2026-12-05",
+  "pay": "£27,027 FTE pro rata",
+  "entryLevel": true,
+  "sector": "Heritage, museums & 3D capture",
+  "sponsorship": "check"
  },
  {
   "id": "structurist-creative-research-fellowship-4",
@@ -14493,6 +15747,29 @@
   "entryLevel": true,
   "sector": "Tech, data & digital",
   "sponsorship": "check"
+ },
+ {
+  "id": "sundance-documentary-fund-2028",
+  "title": "Sundance Institute Documentary Fund (next open call, watch)",
+  "org": "Sundance Institute",
+  "location": "Park City, USA",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.sundance.org/documentary-fund/",
+  "source": "sundance.org; apply.sundance.org",
+  "deadline": "",
+  "deadlineNote": "watch: next call announced early 2027",
+  "fields": [
+   "documentary",
+   "moving image",
+   "film grant",
+   "international"
+  ],
+  "found": "2026-12-05",
+  "pay": "",
+  "entryLevel": false
  },
  {
   "id": "sunhill-trainee-topographical-surveyor",
@@ -14861,7 +16138,9 @@
   ],
   "found": "2026-12-04",
   "pay": "£15,659 p.a. (£25,750 FTE)",
-  "entryLevel": true
+  "entryLevel": true,
+  "sector": "Heritage, museums & 3D capture",
+  "sponsorship": "check"
  },
  {
   "id": "thames-seed-funder",
@@ -15027,6 +16306,32 @@
   "found": "2026-12-01",
   "pay": "Stipend approx. NT$34,000–40,000/month",
   "entryLevel": true
+ },
+ {
+  "id": "tiverton-museum-collections-officer",
+  "title": "Collections Officer (22.5 hrs, 12 months)",
+  "org": "Tiverton Museum of Mid Devon Life",
+  "location": "Tiverton, UK",
+  "region": "South West",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://culturejobs.org/job/collections-officer-16953/",
+  "source": "Culture Jobs",
+  "deadline": "2026-12-14",
+  "deadlineNote": "",
+  "fields": [
+   "museum collections",
+   "digitisation",
+   "heritage"
+  ],
+  "found": "2026-12-05",
+  "pay": "£30,595 FTE (£18,357 actual)",
+  "entryLevel": true,
+  "sector": "Heritage, museums & 3D capture",
+  "sponsorship": "check"
  },
  {
   "id": "tmu-creative-ai-symposium-2027",
@@ -15198,6 +16503,108 @@
   "entryLevel": true
  },
  {
+  "id": "trestle-lead-facilitator",
+  "title": "Lead Facilitator, Trestle School of Drama",
+  "org": "Trestle Arts Base",
+  "location": "St Albans, UK",
+  "region": "East of England",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://culturejobs.org/job/lead-facilitator-trestle-school-of-drama-16898/",
+  "source": "Culture Jobs",
+  "deadline": "2026-12-23",
+  "deadlineNote": "",
+  "fields": [
+   "workshop leading",
+   "youth arts",
+   "education"
+  ],
+  "found": "2026-12-05",
+  "pay": "£25,000–£30,000 pro rata",
+  "entryLevel": true,
+  "sector": "Employers & charities",
+  "sponsorship": "check"
+ },
+ {
+  "id": "tribeca-2027-digital-creators-paid",
+  "title": "Tribeca Festival 2027 – Digital Creators",
+  "org": "Tribeca Festival",
+  "location": "New York, New York, USA",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://tribecafilm.com/festival/submissions",
+  "source": "Tribeca",
+  "deadline": "2027-02-03",
+  "deadlineNote": "extended deadline 11:59pm ET = 04:59 UK on 4 Feb",
+  "fields": [
+   "Content creation",
+   "Social video",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-05",
+  "entryLevel": true,
+  "paid": true,
+  "fee": "US$60 extended (official US$40 closed 2 Dec)",
+  "feeGBP": 45,
+  "whyPay": "Cheapest route into Tribeca, with a juried award and market exposure tailored to social-first creators."
+ },
+ {
+  "id": "tribeca-2027-games-xr-paid",
+  "title": "Tribeca Festival 2027 – Tribeca Games (incl. VR/AR)",
+  "org": "Tribeca Festival",
+  "location": "New York, New York, USA",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://tribecafilm.com/festival/submissions",
+  "source": "Tribeca",
+  "deadline": "2027-03-04",
+  "deadlineNote": "extended deadline 11:59pm ET = 04:59 UK on 5 Mar",
+  "fields": [
+   "XR",
+   "Games",
+   "Unity",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-05",
+  "entryLevel": true,
+  "paid": true,
+  "fee": "US$80 extended (official US$60 closed 2 Dec)",
+  "feeGBP": 60,
+  "whyPay": "Official selections can enter the D.I.C.E. Awards with the fee waived, and a Tribeca showcase is strong international evidence for XR work."
+ },
+ {
+  "id": "tribeca-2027-shorts-paid",
+  "title": "Tribeca Festival 2027 – Shorts & Music Videos",
+  "org": "Tribeca Festival",
+  "location": "New York, New York, USA",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://tribecafilm.com/festival/submissions",
+  "source": "Tribeca",
+  "deadline": "2027-02-03",
+  "deadlineNote": "extended deadline 11:59pm ET = 04:59 UK on 4 Feb",
+  "fields": [
+   "Film",
+   "Shorts",
+   "Music video",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-05",
+  "entryLevel": true,
+  "paid": true,
+  "fee": "US$80 extended (official US$70 closed 2 Dec); music videos US$50 with code",
+  "feeGBP": 60,
+  "feeWaiver": "Student films made through an accredited institution get a discount code (email entries@tribecafilm.com with student ID); music videos fixed at US$50",
+  "whyPay": "A Tribeca selection is major international recognition and strong Global Talent evidence, and Noah's XO Dini music videos could enter at the cheaper music-video rate."
+ },
+ {
   "id": "trimontium-project-archaeologist-ar",
   "title": "Revealing Trimontium: Project Archaeologist (AR content)",
   "org": "The Trimontium Museum",
@@ -15250,6 +16657,31 @@
   "pay": "Full CGS: tuition + accommodation + monthly stipend + medical insurance (competitive)",
   "entryLevel": true,
   "cost": "RMB 800 non-refundable application fee (not covered by CGS); visa costs extra"
+ },
+ {
+  "id": "tsung-yeh-air-tainan-2028-watch",
+  "title": "Tsung-Yeh Arts and Cultural Center Artists-in-Residence 2028, watch",
+  "org": "Tsung-Yeh Arts and Cultural Center (Tainan City Government)",
+  "location": "Tainan, Taiwan",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://artistcommunities.org/directory/open-calls/tsung-yeh-arts-and-cultural-center-artists-residence-program-2027",
+  "source": "Alliance of Artists Communities directory",
+  "deadline": "",
+  "deadlineNote": "expected ~Sept 2027 (last round closed 10 Sep 2026)",
+  "fields": [
+   "Taiwan",
+   "residency",
+   "emerging artists",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-05",
+  "pay": "Up to NTD 30,000/month living subsidy + accommodation + studio",
+  "entryLevel": true
  },
  {
   "id": "tum-gaussian-splatting-teleoperation-phd-2027",
@@ -15470,6 +16902,30 @@
   "entryLevel": true
  },
  {
+  "id": "ucl-gaussian-splatting-galactic-dust-phd-2027",
+  "title": "PhD project: Differentiable 3D Reconstruction of Galactic Dust with Gaussian Splatting (Data Intensive Science CDT, Oct 2027 start)",
+  "org": "University College London (MSSL, Computer Science, Physics & Astronomy)",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/sites/mathematical_physical_sciences/files/2026-11/Differentiable%203D%20Reconstruction%20of%20Galactic%20Dust%20with%20Gaussian%20Splatting.pdf",
+  "source": "UCL Data Intensive Science and Industry CDT project list (Nov 2026)",
+  "deadline": "",
+  "deadlineNote": "Deadline not found; check the UCL DIS CDT available-projects page",
+  "fields": [
+   "Gaussian splatting",
+   "differentiable rendering",
+   "astro data",
+   "CDT"
+  ],
+  "found": "2026-12-05",
+  "pay": "CDT studentship (UKRI-rate stipend if funded)",
+  "entryLevel": true
+ },
+ {
   "id": "ucph-communication-phd-scholarships-2027",
   "title": "PhD scholarships, Department of Communication, University of Copenhagen (Sept 2027 start)",
   "org": "University of Copenhagen, Faculty of Humanities",
@@ -15491,6 +16947,30 @@
   ],
   "found": "2026-12-04",
   "pay": "Danish PhD salary",
+  "entryLevel": true
+ },
+ {
+  "id": "ucph-revcai-realtime-visual-computing-phd-2027",
+  "title": "PhD fellowship in Real-Time Visual Computing and AI (REVCAI), supervisor Bernhard Kerbl",
+  "org": "University of Copenhagen, Department of Computer Science",
+  "location": "Copenhagen, Denmark",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://jobbank.dk/en/job/3145242/kobenhavns-universitet/phd-project-in-real-time-visual-computing-and-ai",
+  "source": "jobbank.dk / jobrxiv listing of UCPH vacancy",
+  "deadline": "",
+  "deadlineNote": "Deadline not confirmed; check employment.ku.dk",
+  "fields": [
+   "Gaussian splatting",
+   "real-time rendering",
+   "computer graphics",
+   "AI"
+  ],
+  "found": "2026-12-05",
+  "pay": "Danish PhD salary per collective agreement (salaried post)",
   "entryLevel": true
  },
  {
@@ -15844,6 +17324,30 @@
   "entryLevel": true
  },
  {
+  "id": "underbelly-marketing-officer",
+  "title": "Marketing Officer",
+  "org": "Underbelly",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://culturejobs.org/job/marketing-officer-17114/",
+  "source": "Culture Jobs",
+  "deadline": "2026-12-11",
+  "deadlineNote": "",
+  "fields": [
+   "marketing",
+   "live events",
+   "content"
+  ],
+  "found": "2026-12-05",
+  "pay": "£30,200",
+  "entryLevel": true,
+  "sector": "Media & culture",
+  "sponsorship": "check"
+ },
+ {
   "id": "unitary-foundation-quantum-microgrants",
   "title": "Unitary Foundation Quantum Microgrants ($4,000)",
   "org": "Unitary Foundation",
@@ -15984,6 +17488,29 @@
    "Australia"
   ],
   "found": "2026-11-20",
+  "entryLevel": true
+ },
+ {
+  "id": "uoft-cs-phd-2028-watch",
+  "title": "PhD in Computer Science (HCI, graphics, DGP), Fall 2028 – watch",
+  "org": "University of Toronto, Department of Computer Science",
+  "location": "Toronto, Ontario, Canada",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://web.cs.toronto.edu/graduate/funding-and-tuition",
+  "source": "University of Toronto DCS",
+  "deadline": "",
+  "deadlineNote": "expected 1 Dec 2027 (last round closed 1 Dec 2026)",
+  "fields": [
+   "HCI",
+   "Computer graphics",
+   "XR"
+  ],
+  "found": "2026-12-05",
+  "pay": "~CA$41k–49k/yr incl. tuition",
   "entryLevel": true
  },
  {
@@ -16168,6 +17695,30 @@
   "entryLevel": true
  },
  {
+  "id": "utas-antarctic-glacier-radar-ml-phd-2027",
+  "title": "PhD: Subglacial Variability of Antarctic Glacier Systems Investigated Using Radar Data and Machine Learning",
+  "org": "University of Tasmania (Hobart)",
+  "location": "Hobart, Australia",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.utas.edu.au/research/degrees/available-projects?id=12427",
+  "source": "University of Tasmania available research projects",
+  "deadline": "2027-01-15",
+  "deadlineNote": "Hobart time (AEDT); roughly 14 January in the UK",
+  "fields": [
+   "radar",
+   "remote sensing",
+   "machine learning",
+   "Antarctica"
+  ],
+  "found": "2026-12-05",
+  "pay": "Stipend up to AUD 39,315 a year",
+  "entryLevel": true
+ },
+ {
   "id": "utokyo-gsfs-mext-univ-rec-2027",
   "title": "University of Tokyo Frontier Sciences: MEXT Scholarship (University Recommendation), Fall 2027 PhD",
   "org": "University of Tokyo, Graduate School of Frontier Sciences",
@@ -16297,6 +17848,81 @@
   "pay": "Tuition waiver + stipend via TA, min 2 years, up to 4",
   "entryLevel": true,
   "cost": "UW Graduate School application fee applies (amount not confirmed on the DXARTS page)"
+ },
+ {
+  "id": "vcu-simulation-technology-specialist-2026",
+  "title": "Simulation Technology Specialist (Academic & Immersive Technology)",
+  "org": "Virginia Commonwealth University School of Medicine",
+  "location": "Richmond, Virginia, USA",
+  "region": "International",
+  "type": "Job",
+  "label": "Creative tech & XR",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.jobs.virginia.gov/jobs/simulation-technology-specialist-mcv-main-campus-virginia-united-states",
+  "source": "jobs.virginia.gov",
+  "deadline": "",
+  "deadlineNote": "open until filled",
+  "fields": [
+   "XR",
+   "Simulation",
+   "Education technology"
+  ],
+  "found": "2026-12-05",
+  "pay": "US$47,000–52,000",
+  "entryLevel": true,
+  "sector": "Public sector",
+  "sponsorship": "check",
+  "visaRoute": "H-1B cap-exempt"
+ },
+ {
+  "id": "vfe-beverley-college-lsa",
+  "title": "Learning Support Assistant (college, Beverley) – supply",
+  "org": "Vision for Education (Hull branch)",
+  "location": "Beverley, UK",
+  "region": "Hull & East Yorkshire",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://visionforeducation.co.uk/job/teaching-assistant-12479",
+  "source": "Vision for Education",
+  "deadline": "2026-12-31",
+  "deadlineNote": "start 1 Jan 2027",
+  "fields": [
+   "learning support",
+   "teaching assistant",
+   "FE college"
+  ],
+  "found": "2026-12-05",
+  "pay": "£14.24 an hour",
+  "entryLevel": true,
+  "sector": "Public sector",
+  "sponsorship": "check"
+ },
+ {
+  "id": "vfe-tutor-hull",
+  "title": "Tutor – 1:1 Maths and English (Hull)",
+  "org": "Vision for Education (Hull branch)",
+  "location": "Hull, UK",
+  "region": "Hull & East Yorkshire",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://visionforeducation.co.uk/job/tutor-jobs-hull",
+  "source": "Vision for Education",
+  "deadline": "2027-01-04",
+  "deadlineNote": "",
+  "fields": [
+   "tutoring",
+   "education",
+   "Hull"
+  ],
+  "found": "2026-12-05",
+  "pay": "£30 an hour",
+  "entryLevel": true,
+  "sector": "Public sector",
+  "sponsorship": "check"
  },
  {
   "id": "vision-for-education-lsa-hull-dec-2026",
@@ -16637,6 +18263,29 @@
   "sponsorship": "check"
  },
  {
+  "id": "waterloo-cs-phd-2028-watch",
+  "title": "PhD in Computer Science (HCI, computer graphics), Fall 2028 – watch",
+  "org": "University of Waterloo, Cheriton School of Computer Science",
+  "location": "Waterloo, Ontario, Canada",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://cs.uwaterloo.ca/current-graduate-students/funding-and-awards",
+  "source": "University of Waterloo",
+  "deadline": "",
+  "deadlineNote": "expected 1 Dec 2027 (last round closed 1 Dec 2026)",
+  "fields": [
+   "HCI",
+   "Computer graphics",
+   "3D capture"
+  ],
+  "found": "2026-12-05",
+  "pay": "CA$51,090/yr (international rate)",
+  "entryLevel": true
+ },
+ {
   "id": "wave-farm-residencies-2028-watch",
   "title": "Wave Farm Research and Production Program: transmission art residencies and radio art fellowships (2028 round, watch)",
   "org": "Wave Farm",
@@ -16950,6 +18599,30 @@
   ],
   "found": "2026-12-03",
   "entryLevel": true
+ },
+ {
+  "id": "william-morris-society-social-media-marketing",
+  "title": "Social Media and Marketing Manager (part-time)",
+  "org": "The William Morris Society",
+  "location": "Hammersmith, London, UK",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://culturejobs.org/job/social-media-and-marketing-manager-17499/",
+  "source": "Culture Jobs",
+  "deadline": "2026-12-16",
+  "deadlineNote": "",
+  "fields": [
+   "social media",
+   "heritage",
+   "content"
+  ],
+  "found": "2026-12-05",
+  "pay": "£30,000 FTE (£12,000 pro rata)",
+  "entryLevel": true,
+  "sector": "Media & culture",
+  "sponsorship": "check"
  },
  {
   "id": "wiltshire-music-centre-content-campaigns-coordinator",
@@ -17272,6 +18945,29 @@
   "cost": "Author registration is required: EUR 400 with an academic affiliation, EUR 200 without one; no waiver listed. In person only."
  },
  {
+  "id": "xrm-2027-seoul-poster-track",
+  "title": "XRM2027 International XR-Metaverse Conference: poster track for research students",
+  "org": "International Association of Immersive Technology Innovation (IAITI)",
+  "location": "Seoul, South Korea",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://easychair.org/cfp/xrm2027",
+  "source": "EasyChair CFP",
+  "deadline": "2027-01-20",
+  "deadlineNote": "time zone not stated; page also lists 31 March 2027 - treat 20 January as binding",
+  "fields": [
+   "XR",
+   "research",
+   "poster",
+   "Global Talent evidence"
+  ],
+  "found": "2026-12-04",
+  "entryLevel": true,
+  "cost": "In-person presentation; registration fee not yet published and no waiver found"
+ },
+ {
   "id": "y-not-festival-2027-band-app",
   "title": "Y Not Festival 2027 emerging artist applications",
   "org": "Y Not Festival",
@@ -17367,7 +19063,9 @@
   ],
   "found": "2026-12-04",
   "pay": "£24,916 FTE (pro rata by rota)",
-  "entryLevel": true
+  "entryLevel": true,
+  "sector": "Heritage, museums & 3D capture",
+  "sponsorship": "check"
  },
  {
   "id": "york-ahrc-dla-2027",
