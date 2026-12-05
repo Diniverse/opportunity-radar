@@ -123,7 +123,7 @@ def fetch(url):
 
 
 def items_from(feed):
-    root = ET.fromstring(fetch(feed["url"]))
+    root = ET.fromstring(fetch(feed["url"]).lstrip())
     nodes = [e for e in root.iter() if e.tag.split('}')[-1] in ("item", "entry")]
     for n in nodes[:MAX_PER_FEED * 2]:
         title = strip_html(text(n, "title"))
