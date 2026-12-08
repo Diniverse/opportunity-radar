@@ -1,88 +1,325 @@
 [
  {
-  "id": "auto-d9f0380c4850",
-  "title": "Bezos Scholars Program 2027: Applications Now Open for Young Leaders and Educators Driving Community Change",
-  "org": "Opportunities for Youth",
+  "id": "auto-0fea596ef1ea",
+  "title": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
+  "org": "Opportunity Desk",
+  "location": "See listing",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
+  "source": "Opportunity Desk (auto)",
+  "note": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C. Shepard Legacy Fellowship 2027. Alicia “Lisa” Cobb Shepard believed in asking difficult questions, taking chances, and helping others find their voice. An award-winning journalist, author, educator, and mentor, she devoted her career to examining h…",
+  "deadline": "2027-01-11",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "auto-found"
+  ],
+  "found": "2026-12-08",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-4a0997db3d18",
+  "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+  "org": "Opportunity Desk",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+  "source": "Opportunity Desk (auto)",
+  "note": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham's flagship master’s scholarship, founded in 2001, for students from African, South Asian, and other selected Commonwealth countries. This s…",
+  "deadline": "2027-04-14",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "Africa",
+   "auto-found"
+  ],
+  "found": "2026-12-08",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-4ef205412bff",
+  "title": "Wisden Cricket Photograph of the Year Competition 2026 (£1,000 prize)",
+  "org": "Opportunity Desk",
+  "location": "See listing",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://opportunitydesk.org/2026/12/08/wisden-cricket-photograph-of-the-year-competition-2026/",
+  "source": "Opportunity Desk (auto)",
+  "note": "Deadline: January 10, 2027 Applications are open for the Wisden Cricket Photograph of the Year Competition 2026. Launched in 2010, the Wisden Cricket Photograph of the Year Competition invites both amateur and professional photographers from across the globe to submit one or more images that capture the spirit, drama o…",
+  "deadline": "2027-01-10",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "photography",
+   "auto-found"
+  ],
+  "found": "2026-12-08",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-f66c22b5d337",
+  "title": "Center for Financial Inclusion AI Research Fellows Program 2027 (up to $50,000)",
+  "org": "Opportunity Desk",
   "location": "See listing",
   "region": "International",
   "type": "Residency / open call",
+  "label": "PhDs & research",
+  "focus": [],
+  "url": "https://opportunitydesk.org/2026/12/08/cfi-ai-research-fellows-program-2027/",
+  "source": "Opportunity Desk (auto)",
+  "note": "Deadline: March 1, 2027 Applications are open for the Center for Financial Inclusion AI Research Fellows Program 2027. The AI Research Fellows Program at CFI supports rigorous, policy-oriented research that advances contributions to global debates on AI and inclusive finance. Artificial intelligence is reshaping how de…",
+  "deadline": "2027-03-01",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "AI",
+   "research",
+   "auto-found"
+  ],
+  "found": "2026-12-08",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-970dbefdac3c",
+  "title": "LSE Kuwait Programme Policy Research Workshop 2027",
+  "org": "Opportunity Desk",
+  "location": "See listing",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://opportunitydesk.org/2026/12/08/lse-kuwait-programme-policy-research-workshop-2027/",
+  "source": "Opportunity Desk (auto)",
+  "note": "Deadline: January 20, 2027 Applications for the LSE Kuwait Programme Policy Research Workshop 2027 are now open. The LSE-Kuwait Programme is pleased to accept applications for a policy training workshop, titled The Impact of Generative-AI on Social Communication, to be held in Kuwait from 28-29 March 2027. The LSE Kuwa…",
+  "deadline": "2027-01-20",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "AI",
+   "research",
+   "auto-found"
+  ],
+  "found": "2026-12-08",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-d418b4976892",
+  "title": "The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young professionals",
+  "org": "Opportunities for Africans",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.opportunitiesforafricans.com/the-international-monetary-fund-imf-research-analyst-program-rap-2027-for-young-professionals/",
+  "source": "Opportunities for Africans (auto)",
+  "note": "Application Deadline: December 31st, 2026 Applications are now open for the 2027 International Monetary Fund (IMF) Research Analyst Program. The Research Analyst Program (RAP) is designated for candidates who have&#8230; The post The International Monetary Fund (IMF) Research Analyst Program (RAP) 2027 for young profes…",
+  "deadline": "2026-12-31",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "research",
+   "Africa",
+   "auto-found"
+  ],
+  "found": "2026-12-08",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-8c70504658c9",
+  "title": "The Orwell Prize for Exposing Britain’s Social Evils",
+  "org": "fundsforNGOs",
+  "location": "See listing",
+  "region": "International",
+  "type": "Commission / prize",
   "label": "Art & open calls",
   "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/06/bezos-scholars-program-2027-applications-now-open-for-young-leaders-and-educators-driving-community-change/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "The Bezos Scholars Program 2027 is now accepting applications from ambitious young leaders who are passionate about making a positive difference in their communities. The prestigious leadership development initiative offers students an opportunity to strengthen their leadership abilities, discover their purpose, connec…",
+  "url": "https://www.fundsforngos.org/how-to-apply/the-orwell-prize-for-exposing-britains-social-evils/",
+  "source": "fundsforNGOs (auto)",
+  "note": "The Orwell Prize for Exposing Britain's Social Evils is a prestigious award recognizing outstanding reportage and commentary that probes the social issues within the UK. Organized by The Orwell Foundation, the prize welcomes submissions in various media formats, aiming to highlight critical social issues through insigh…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "auto-found"
+  ],
+  "found": "2026-12-08",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-2ee6ba370dc8",
+  "title": "A Sample Proposal on “Reducing Post-Harvest Food Losses Through Improved Storage Solutions”",
+  "org": "fundsforNGOs",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.fundsforngos.org/all-proposals/a-sample-proposal-on-reducing-post-harvest-food-losses-through-improved-storage-solutions/",
+  "source": "fundsforNGOs (auto)",
+  "note": "Post-harvest food losses are a significant issue in the agricultural sector, affecting farmers, consumers, and the environment alike. These losses occur after the harvest and before food reaches the consumer, often due to inadequate storage facilities, poor handling practices, and lack of access to technology. Accordin…",
   "deadline": "",
   "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "climate",
    "auto-found"
   ],
-  "found": "2026-12-06",
+  "found": "2026-12-08",
   "entryLevel": true,
   "auto": true
  },
  {
-  "id": "auto-5d0b7fff4a8e",
-  "title": "SmartRR Civic Nigeria 2027 Elections Recruitment: Apply for Community-Based Focal Persons Positions in Six Nigerian States",
-  "org": "Opportunities for Youth",
+  "id": "auto-f8dbc7fd5578",
+  "title": "A Sample Proposal on “Strengthening Food Security Through Climate-Smart Agriculture”",
+  "org": "fundsforNGOs",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.fundsforngos.org/all-proposals/a-sample-proposal-on-strengthening-food-security-through-climate-smart-agriculture/",
+  "source": "fundsforNGOs (auto)",
+  "note": "Food security remains a pressing global issue, affecting millions of people worldwide. It encompasses not just the availability of food but also access, utilization, and stability over time. As of 2026, the challenges are multifaceted, driven by factors such as population growth, economic instability, and, increasingly…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "climate",
+   "auto-found"
+  ],
+  "found": "2026-12-08",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-233124196086",
+  "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
+  "org": "Opportunity Desk",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+  "source": "Opportunity Desk (auto)",
+  "note": "Deadline: January 31, 2027 Applications are open for the Cambridge Digital Minds Fellowship 2027. Cambridge Digital Minds is a research group at the University of Cambridge, led by Lucius Caviola. They work on open questions about digital minds, such as whether AI systems could have consciousness, welfare or moral stat…",
+  "deadline": "2027-01-31",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "AI",
+   "research",
+   "auto-found"
+  ],
+  "found": "2026-12-07",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-efbd88fb6bf3",
+  "title": "Call for Applications: Claude Ake Visiting Chair 2027 (up to 30,000 SEK)",
+  "org": "Opportunity Desk",
   "location": "See listing",
   "region": "International",
   "type": "Residency / open call",
   "label": "Art & open calls",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "Introduction Are you passionate about democracy, human rights, gender equality, civic participation, community development, and the prevention of electoral violence? Big Family 360 Foundation is recruiting committed and community-oriented individuals to serve as Community-Based Focal Persons under the SmartRR Civic Ini…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://opportunitydesk.org/2026/12/07/claude-ake-visiting-chair-2027/",
+  "source": "Opportunity Desk (auto)",
+  "note": "Deadline: February 1, 2027 Applications are open for the Claude Ake Visiting Chair 2027. The Claude Ake Visiting Chair is designed for social scientists from African universities who champion social justice and specialise in areas such as war, peace, conflict resolution, human rights, democracy and development. The Cla…",
+  "deadline": "2027-02-01",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "Africa",
    "auto-found"
   ],
-  "found": "2026-12-06",
+  "found": "2026-12-07",
   "entryLevel": true,
   "auto": true
  },
  {
-  "id": "auto-22e987143fa9",
-  "title": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027: Research Organisational Learning and Adult Social Care Improvement",
-  "org": "Opportunities for Youth",
+  "id": "auto-3d461c2cb9e8",
+  "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
+  "org": "Opportunities for Africans",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Creative tech & XR",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
+  "source": "Opportunities for Africans (auto)",
+  "note": "Application Deadline: January 6, 2027 Applications are now open for the 2027 OpenAI Foundation Fellowship. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits&#8230; The post The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Enginee…",
+  "deadline": "2027-01-06",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "AI",
+   "Africa",
+   "auto-found"
+  ],
+  "found": "2026-12-07",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-0f4527f958f2",
+  "title": "Top 10+ Scholarships in Australia for International Students",
+  "org": "Scholars4Dev",
   "location": "See listing",
   "region": "International",
   "type": "Funded PhD",
-  "label": "PhDs & research",
+  "label": "Funding & grants",
   "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/06/fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027-research-organisational-learning-and-adult-social-care-improvement/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "Introduction Are you a postgraduate researcher with a strong quantitative research background and a passion for public policy, organisational learning, public administration, social policy, and evidence-based service improvement? The University of Oxford is inviting applications for a funded DPhil studentship in Public…",
-  "deadline": "2027-01-08",
+  "url": "https://www.scholars4dev.com/australia-scholarships/",
+  "source": "Scholars4Dev (auto)",
+  "note": "©iStock.com/scibak The Australian Government and Australian universities offer many scholarships for international students who want to study in Australia, from government awards for developing countries to research scholarships with a living stipend and university scholarships that cut tuition fees by half or more. sc…",
+  "deadline": "2026-12-18",
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "music",
+   "research",
+   "climate",
+   "Africa",
+   "auto-found"
+  ],
+  "found": "2026-12-07",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-1539871be869",
+  "title": "Engineering Biology Infrastructure Scale-Up Fund: phase one design",
+  "org": "UKRI Funding Opportunities",
+  "location": "See listing",
+  "region": "UK-wide",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.ukri.org/opportunity/engineering-biology-infrastructure-scale-up-fund-phase-one-design/",
+  "source": "UKRI Funding Opportunities (auto)",
+  "note": "UK registered businesses, academics or research and technology organisations can apply for a share of up to £6 million for phase one of the Engineering Biology Infrastructure Programme Scale-up Fund. This funding is part of UK Research and Innovation’s Engineering Biology Priority Programme. Innovate UK",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "research",
    "auto-found"
   ],
-  "found": "2026-12-06",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-1edd3eb2e80b",
-  "title": "Smithsonian Science Education Leadership Summit 2027: Apply by December 6 to Build a K-12 STEM Teacher Recruitment and Retention Coalition.",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Creative tech & XR",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/06/smithsonian-science-education-leadership-summit-2027-apply-by-december-6-to-build-a-k-12-stem-teacher-recruitment-and-retention-coalition/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "The Smithsonian Science Education Center is inviting school, district, and state leadership teams across the United States and its territories to its annual Science Education Leadership Summit , held from Friday, February 26, 2027, to Sunday, February 28, 2027, in Washington, DC . The summit helps education systems tac…",
-  "deadline": "2026-12-06",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "auto-found"
-  ],
-  "found": "2026-12-06",
+  "found": "2026-12-07",
   "entryLevel": true,
   "auto": true
  },
@@ -104,77 +341,6 @@
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "Africa",
-   "auto-found"
-  ],
-  "found": "2026-12-05",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-daff75fe4105",
-  "title": "European Solidarity Corps: Volunteering, Local Projects and Humanitarian Aid (Fully-funded)",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Commission / prize",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/05/european-solidarity-corps-volunteering-local-projects-and-humanitarian-aid-fully-funded/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "Are you aged 18 to 30 and looking for a meaningful way to support communities in Europe or beyond? The European Solidarity Corps (ESC) helps young people take part in projects that benefit communities, either abroad or in their own country. Through volunteering and local Solidarity Projects, you can make a positive dif…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "climate",
-   "auto-found"
-  ],
-  "found": "2026-12-05",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-5e37b4bde377",
-  "title": "Call for applications (fully funded): African Migration & Health Policy Dialogue and Training Workshop, Addis Ababa, March 2027",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Funded PhD",
-  "label": "Funding & grants",
-  "focus": [
-   "Black & Global Majority",
-   "Mobility"
-  ],
-  "url": "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "Application deadline: 30 December 2026. Late applications will not be considered. Early career researchers working on migration and health in Africa are invited to apply for a five-day, in-person workshop at Addis Ababa University, Ethiopia, from 15–19 March 2027 . At a glance Workshop: Bridging Research and Policy: Af…",
-  "deadline": "2026-12-30",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "research",
-   "Africa",
-   "residency",
-   "auto-found"
-  ],
-  "found": "2026-12-05",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-f093dcc9881b",
-  "title": "WIPO Young Experts Program 2027–2028: Eligibility, Benefits and How to Apply",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Job",
-  "label": "Graduate schemes & jobs",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/05/wipo-young-experts-program-2027-2028-eligibility-benefits-and-how-to-apply/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "Key Details Program: WIPO Young Experts Program (YEP), 2027–2028 cohort Location: Geneva, Switzerland Duration: 24 months Monthly stipend: CHF 5,000 Application deadline: December 17, 2026 Program start date: May 1, 2027 Age requirement: No more than 30 years old when applying Relevant experience: At least two years Th…",
-  "deadline": "2026-12-17",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "research",
    "auto-found"
   ],
   "found": "2026-12-05",
@@ -317,49 +483,6 @@
   "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "residency",
-   "auto-found"
-  ],
-  "found": "2026-12-04",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-b451e741fe6f",
-  "title": "U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028",
-  "org": "Opportunity Desk",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Art & open calls",
-  "focus": [],
-  "url": "https://opportunitydesk.org/2026/12/04/global-undergraduate-exchange-program-2027-2028/",
-  "source": "Opportunity Desk (auto)",
-  "note": "Deadline: January 11, 2027 Applications are open for the U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028. Sponsored by the U.S. Department of State’s Bureau of Educational and Cultural Affairs, the Global Undergraduate Exchange Program (Global UGRAD) brings exceptional undergradu…",
-  "deadline": "2027-01-11",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "auto-found"
-  ],
-  "found": "2026-12-04",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-0ac1990ff2cd",
-  "title": "OHCHR Minorities Fellowship Programme 2027: Fully Funded United Nations Fellowship Opportunity for Minority Human Rights Defenders Worldwide",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Commission / prize",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/04/ohchr-minorities-fellowship-programme-2027-fully-funded-united-nations-fellowship-opportunity-for-minority-human-rights-defenders-worldwide/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "The Office of the United Nations High Commissioner for Human Rights (OHCHR) is inviting applications from qualified individuals belonging to national, ethnic, religious, and linguistic minority communities worldwide for the 2027 OHCHR Minorities Fellowship Programme (MFP) . This international fellowship provides an imp…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "climate",
    "auto-found"
   ],
   "found": "2026-12-04",
@@ -758,27 +881,6 @@
   "auto": true
  },
  {
-  "id": "auto-faba6e6071bb",
-  "title": "RFAs: Jean Monnet Network on Internal Policy – The Role of Education and Culture for Integration and Cooperation",
-  "org": "fundsforNGOs",
-  "location": "See listing",
-  "region": "International",
-  "type": "Commission / prize",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://www.fundsforngos.org/how-to-apply/rfas-jean-monnet-network-on-internal-policy-the-role-of-education-and-culture-for-integration-and-cooperation/",
-  "source": "fundsforNGOs (auto)",
-  "note": "The Erasmus+ Jean Monnet Networks for Higher Education Institutions in EU Education and Culture provides funding to support the creation of collaborative networks focused on European Union (EU) education and culture. Offered by the European Commission, this opportunity seeks to foster cooperation among higher education…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "auto-found"
-  ],
-  "found": "2026-12-01",
-  "entryLevel": true,
-  "auto": true
- },
- {
   "id": "auto-6348416cb46c",
   "title": "Engineering Biology Programme: foundational technology hubs",
   "org": "UKRI Funding Opportunities",
@@ -1074,81 +1176,6 @@
   "auto": true
  },
  {
-  "id": "auto-1d8bb4d53092",
-  "title": "New Scholarships at Oxford, NTU, Stockholm and Geneva",
-  "org": "Scholars4Dev",
-  "location": "See listing",
-  "region": "International",
-  "type": "Funded PhD",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://www.scholars4dev.com/new-scholarships-23-november-2026/",
-  "source": "Scholars4Dev (auto)",
-  "note": "The latest scholarships added or updated on Scholars4Dev, soonest deadline first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Bachelors/Masters/PhD Degree. Study online with UK university partners. Several start dates each year. Sponsored Start dates Several each year Top 20+ Scholarships in Sweden…",
-  "deadline": "2027-01-15",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "research",
-   "auto-found"
-  ],
-  "found": "2026-11-23",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-96430b6699ec",
-  "title": "Top 20+ Scholarships in Sweden for International Students",
-  "org": "Scholars4Dev",
-  "location": "See listing",
-  "region": "International",
-  "type": "Commission / prize",
-  "label": "Funding & grants",
-  "focus": [
-   "Mobility"
-  ],
-  "url": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
-  "source": "Scholars4Dev (auto)",
-  "note": "©iStock.com/cofkocof Until 2011, Sweden was one of the few countries in Europe where you could study for free . Students from outside the EU/EEA and Switzerland now pay application and tuition fees, which average around SEK 160,000 a year. To help with these costs, the Swedish Institute and almost every Swedish univers…",
-  "deadline": "2027-01-15",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "writing",
-   "climate",
-   "Africa",
-   "auto-found"
-  ],
-  "found": "2026-11-23",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-d2d6174f76f4",
-  "title": "Geneva Academy Scholarships for LLM Programmes in International Humanitarian Law and Human Rights",
-  "org": "Scholars4Dev",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Funding & grants",
-  "focus": [
-   "Black & Global Majority",
-   "Mobility"
-  ],
-  "url": "https://www.scholars4dev.com/geneva-academy-of-international-humanitarian-law-and-human-rights-scholarships/",
-  "source": "Scholars4Dev (auto)",
-  "note": "Geneva Academy Masters (LLM-MAS) Deadline: 17 Jan 2027 (annual) Study in: Geneva, Switzerland Course starts September 2027 Brief description: The Geneva Academy of International Humanitarian Law and Human Rights, set up in 2007 as a joint centre of the University of Geneva's Faculty of Law and the Geneva Graduate Insti…",
-  "deadline": "2027-01-17",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "climate",
-   "Africa",
-   "residency",
-   "auto-found"
-  ],
-  "found": "2026-11-23",
-  "entryLevel": true,
-  "auto": true
- },
- {
   "id": "auto-baba230389d3",
   "title": "Best opportunities, grants & awards for creatives this week",
   "org": "ArtsHub Australia",
@@ -1301,52 +1328,6 @@
   "auto": true
  },
  {
-  "id": "auto-675ff8551c55",
-  "title": "Arctic frontier: shifts in science",
-  "org": "UKRI Funding Opportunities",
-  "location": "See listing",
-  "region": "UK-wide",
-  "type": "Grant / bursary",
-  "label": "Creative tech & XR",
-  "focus": [],
-  "url": "https://www.ukri.org/opportunity/arctic-frontier-shifts-in-science/",
-  "source": "UKRI Funding Opportunities (auto)",
-  "note": "Apply for funding to support a large-scale deployment of autonomy in the high Arctic Ocean, demonstrating how integrated surface and subsurface autonomy, AI-enabled mission planning, and rapid data delivery can advance knowledge. You must be based at a UK research organisation eligible for UKRI funding. UKRI-wide",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "AI",
-   "research",
-   "ocean",
-   "auto-found"
-  ],
-  "found": "2026-11-10",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-b69a6e9f97af",
-  "title": "Open-source semiconductor security",
-  "org": "UKRI Funding Opportunities",
-  "location": "See listing",
-  "region": "UK-wide",
-  "type": "Grant / bursary",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://www.ukri.org/opportunity/open-source-semiconductor-security-platform-development/",
-  "source": "UKRI Funding Opportunities (auto)",
-  "note": "Apply for funding to develop new secure-by-design hardware security technologies, methods and tools, strengthening the UK’s capability to design, test and assure secure hardware, using a new open-source research platform. You must be based at a UK research organisation eligible for EPSRC funding. EPSRC",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "research",
-   "auto-found"
-  ],
-  "found": "2026-11-09",
-  "entryLevel": true,
-  "auto": true
- },
- {
   "id": "auto-77c8fb07cc48",
   "title": "Best opportunities, grants & awards for creatives this week",
   "org": "ArtsHub Australia",
@@ -1431,27 +1412,6 @@
    "auto-found"
   ],
   "found": "2026-10-28",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-ba19759c8ca9",
-  "title": "Best opportunities, grants & awards for creatives this week",
-  "org": "ArtsHub Australia",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://www.artshub.com.au/news/career-advice/best-opportunities-grants-awards-for-creatives-this-week-28-2877653/",
-  "source": "ArtsHub Australia (auto)",
-  "note": "Opportunities for 26 October to 1 November 2026 include prizes, grants and residencies.",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to check the deadline, eligibility and that it's free",
-  "fields": [
-   "auto-found"
-  ],
-  "found": "2026-10-23",
   "entryLevel": true,
   "auto": true
  }
