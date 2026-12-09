@@ -319,6 +319,28 @@
   "sponsorship": "check"
  },
  {
+  "id": "actinspace-2027-watch",
+  "title": "ActInSpace 2027: 24-hour space-tech hackathon (watch)",
+  "org": "ActInSpace (CNES / ESA, national hosts)",
+  "location": "Toulouse, France",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://actinspace.org/",
+  "source": "WebSearch (actinspace.org, commercialisation.esa.int)",
+  "deadline": "",
+  "deadlineNote": "expected Jan 2027 (2026 edition: registration Nov 2025–15 Jan 2026, event 30–31 Jan)",
+  "fields": [
+   "space",
+   "earth observation",
+   "hackathon",
+   "start-up"
+  ],
+  "found": "2026-12-09",
+  "entryLevel": true
+ },
+ {
   "id": "adaf-2027-its-alive",
   "title": "23rd Athens Digital Arts Festival 2027 open call: \"IT'S ALIVE...\"",
   "org": "Athens Digital Arts Festival (ADAF)",
@@ -493,6 +515,31 @@
   "pay": "Unpaid; needs-based travel and accommodation bursaries available",
   "entryLevel": true,
   "cost": "No registration fee mentioned on the call. Nigerian passport holders may need an Irish short-stay visa, which has a fee; check the Irish Immigration Service pages and Hull's international advice team."
+ },
+ {
+  "id": "afritondo-short-story-prize-2027-watch",
+  "title": "Afritondo Short Story Prize 2027 (watch)",
+  "org": "Afritondo",
+  "location": "London, United Kingdom",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.afritondo.com/",
+  "source": "WebSearch (afritondo.com, brittlepaper.com)",
+  "deadline": "",
+  "deadlineNote": "expected late Dec 2026 (the last two rounds closed 23 Dec)",
+  "fields": [
+   "writing",
+   "fiction",
+   "short story",
+   "Africa"
+  ],
+  "found": "2026-12-09",
+  "pay": "up to $1,000",
+  "entryLevel": true
  },
  {
   "id": "agora-xr-lab-2027",
@@ -4435,6 +4482,31 @@
   "entryLevel": false
  },
  {
+  "id": "digicat-black-founders-programme-watch",
+  "title": "Digital Catapult Black Founders Programme (creative industries accelerator, next round watch)",
+  "org": "Digital Catapult with Sony Music UK and Channel 4",
+  "location": "London, United Kingdom",
+  "region": "UK-wide",
+  "type": "Accelerator / support",
+  "label": "Studio & startup support",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.digicatapult.org.uk/apply/open-calls/opportunity/black-founders-programme-3/",
+  "source": "WebSearch (digicatapult.org.uk)",
+  "deadline": "",
+  "deadlineNote": "next round not announced (past rounds opened June 2024 and Sept 2025)",
+  "fields": [
+   "start-up",
+   "creative industries",
+   "deep tech",
+   "Black founders"
+  ],
+  "found": "2026-12-09",
+  "pay": "£3,000 stipend (2025 round)",
+  "entryLevel": true
+ },
+ {
   "id": "digra-2027-wellington",
   "title": "DiGRA 2027: papers, posters, exhibitions and Early Career Researchers Showcase",
   "org": "Digital Games Research Association (Massey University)",
@@ -4784,6 +4856,31 @@
   ],
   "found": "2026-11-20",
   "pay": "Free to enter; prizes TBA",
+  "entryLevel": true
+ },
+ {
+  "id": "east-riding-museums-commissions-watch",
+  "title": "East Riding Museums contemporary art commissions (next commission, watch)",
+  "org": "East Riding Museums Service / Humber Museums Partnership",
+  "location": "Beverley, United Kingdom",
+  "region": "Hull & East Yorkshire",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://www.curatorspace.com/opportunities/detail/art-commission--summer/11057",
+  "source": "WebSearch (curatorspace.com, hu17.net)",
+  "deadline": "",
+  "deadlineNote": "no open brief at the moment; watch the East Riding Museums newsletter",
+  "fields": [
+   "commission",
+   "visual art",
+   "museum",
+   "East Yorkshire"
+  ],
+  "found": "2026-12-09",
+  "pay": "past rounds ~£8,000",
   "entryLevel": true
  },
  {
@@ -8800,6 +8897,30 @@
   "entryLevel": true
  },
  {
+  "id": "jerwood-foundation-funding-2027",
+  "title": "Jerwood Foundation funding round for 2027–28 projects (organisations)",
+  "org": "Jerwood Foundation",
+  "location": "London, United Kingdom",
+  "region": "UK-wide",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [
+   "Grants to organise"
+  ],
+  "url": "https://jerwood.org/funding",
+  "source": "WebSearch (jerwood.org)",
+  "deadline": "2027-03-17",
+  "deadlineNote": "opens 9am 3 Feb 2027, closes 2pm 17 Mar 2027 (GMT)",
+  "fields": [
+   "arts funding",
+   "emerging artists",
+   "organisations",
+   "collective"
+  ],
+  "found": "2026-12-09",
+  "entryLevel": false
+ },
+ {
   "id": "jias-writing-fellowship-2027",
   "title": "JIAS Writing Fellowships 2027",
   "org": "Johannesburg Institute for Advanced Study, University of Johannesburg",
@@ -10008,6 +10129,29 @@
    "criticism"
   ],
   "found": "2026-11-27",
+  "entryLevel": true
+ },
+ {
+  "id": "liverpool-ahrc-dla-2027-watch",
+  "title": "University of Liverpool AHRC Doctoral Landscape Award studentships (2027 round, watch)",
+  "org": "University of Liverpool",
+  "location": "Liverpool, United Kingdom",
+  "region": "North West",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.liverpool.ac.uk/humanities-and-social-sciences/study/postgraduate-research/funding/ahrc/doctoral-landscape-award",
+  "source": "WebSearch (liverpool.ac.uk DLA guidance)",
+  "deadline": "",
+  "deadlineNote": "2027 deadline not yet published; the 2026 round's expression of interest closed 5pm, 12 Dec 2025, so expect a similar date",
+  "fields": [
+   "arts and humanities",
+   "practice-based research",
+   "digital media",
+   "PhD"
+  ],
+  "found": "2026-12-09",
   "entryLevel": true
  },
  {
@@ -13803,6 +13947,28 @@
   "found": "2026-11-11"
  },
  {
+  "id": "radiophrenia-2027-watch",
+  "title": "Radiophrenia open call for sound and transmission artworks (next edition, watch)",
+  "org": "Radiophrenia (CCA Glasgow)",
+  "location": "Glasgow, United Kingdom",
+  "region": "Scotland",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://radiophrenia.scot/",
+  "source": "WebSearch (radiophrenia.scot, soundandmusic.org)",
+  "deadline": "",
+  "deadlineNote": "no 2027 call yet; the 2026 call closed 14 Feb 2026 for September broadcasts",
+  "fields": [
+   "sound",
+   "radio art",
+   "noise",
+   "ecology"
+  ],
+  "found": "2026-12-09",
+  "entryLevel": true
+ },
+ {
   "id": "radon-journal-feb-2027",
   "title": "Radon Journal: February issue submissions (speculative / sci-fi)",
   "org": "Radon Journal",
@@ -16153,6 +16319,31 @@
   "entryLevel": true
  },
  {
+  "id": "swdtp-sociotechnical-futures-digital-methods-2027",
+  "title": "ESRC SWDTP studentships: Sociotechnical Futures and Digital Methods pathway (2027/28 entry)",
+  "org": "South West Doctoral Training Partnership (Exeter, Bristol, Bath, Plymouth, UWE)",
+  "location": "Exeter, United Kingdom",
+  "region": "South West",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.exeter.ac.uk/study/funding/award/?id=6004",
+  "source": "WebSearch (exeter.ac.uk, plymouth.ac.uk, jobs.ac.uk)",
+  "deadline": "2027-01-12",
+  "deadlineNote": "12:00 noon UK time",
+  "fields": [
+   "digital methods",
+   "AI",
+   "futures",
+   "research",
+   "digital media"
+  ],
+  "found": "2026-12-09",
+  "pay": "UKRI stipend (~£21,805 in 2026/27) + fees",
+  "entryLevel": true
+ },
+ {
   "id": "talos-fellowship-spring-2027",
   "title": "Talos Fellowship, Spring 2027 cohort (European AI governance)",
   "org": "Talos Network",
@@ -16374,6 +16565,32 @@
   ],
   "found": "2026-11-12",
   "pay": "Up to £1,000 + £2,000 marketing",
+  "entryLevel": true
+ },
+ {
+  "id": "thami-mnyele-residency-watch",
+  "title": "Thami Mnyele Foundation Full Residency Programme for African artists (watch)",
+  "org": "Thami Mnyele Foundation",
+  "location": "Amsterdam, Netherlands",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Black & Global Majority",
+   "Mobility",
+   "Photography & visual arts"
+  ],
+  "url": "https://www.thami-mnyele.nl/apply-for-a-residency",
+  "source": "WebSearch (thami-mnyele.nl, on-the-move.org, transartists.org)",
+  "deadline": "",
+  "deadlineNote": "applications currently closed; no 2027 date yet",
+  "fields": [
+   "visual art",
+   "residency",
+   "Africa",
+   "studio"
+  ],
+  "found": "2026-12-09",
   "entryLevel": true
  },
  {
@@ -17820,6 +18037,30 @@
   "entryLevel": true
  },
  {
+  "id": "upv-quantum-computing-art-residency-2027-watch",
+  "title": "UPV Artistic Residency in Quantum Computing (2027 edition, watch)",
+  "org": "Universitat Politècnica de València: Àrea de Acció Cultural + Quantum Computing Architectures group (DISCA)",
+  "location": "Valencia, Spain",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.upv.es/entidades/acu/2025/10/28/residencia-artistica-computacion-cuantica-upv/",
+  "source": "WebSearch (upv.es)",
+  "deadline": "",
+  "deadlineNote": "expected Dec 2026–Jan 2027 (the 2026 call closed 7 Jan 2026)",
+  "fields": [
+   "quantum",
+   "art-science",
+   "residency",
+   "research"
+  ],
+  "found": "2026-12-09",
+  "entryLevel": true
+ },
+ {
   "id": "usa-eb2-niw",
   "title": "EB-2 National Interest Waiver green card (reference)",
   "org": "U.S. Citizenship and Immigration Services (USCIS)",
@@ -19124,6 +19365,31 @@
   "entryLevel": false
  },
  {
+  "id": "wro-media-art-biennale-2027-watch",
+  "title": "22nd Media Art Biennale WRO 2027 'Friction' (watch for open call)",
+  "org": "WRO Art Center",
+  "location": "Wrocław, Poland",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://wrocenter.pl/en/wro2027/",
+  "source": "WebSearch (wrocenter.pl)",
+  "deadline": "",
+  "deadlineNote": "call not yet published; biennale opens 12–16 May 2027",
+  "fields": [
+   "new media",
+   "video art",
+   "sound",
+   "AI",
+   "festival"
+  ],
+  "found": "2026-12-09",
+  "entryLevel": true
+ },
+ {
   "id": "wx-the-yard-mural-wakefield-2026",
   "title": "The Yard Mural Commission (Seasons of Culture: Nature)",
   "org": "Wakefield Exchange (WX), supported by West Yorkshire Combined Authority Seasons of Culture",
@@ -19330,7 +19596,7 @@
   "type": "Funded PhD",
   "label": "PhDs & research",
   "focus": [],
-  "intlFees": "check",
+  "intlFees": "home-only",
   "url": "https://www.york.ac.uk/study/postgraduate-research/funding/ahrc-doctoral-landscape-awards-arts-humanities/",
   "source": "york.ac.uk",
   "deadline": "2027-01-20",
