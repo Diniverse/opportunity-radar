@@ -98,6 +98,30 @@
   "found": "2026-11-11"
  },
  {
+  "id": "aalto-responsible-ai-craft-doctoral-2027",
+  "title": "Doctoral Researcher in Responsible AI in Craft",
+  "org": "Aalto University School of Arts, Design and Architecture",
+  "location": "Espoo, Finland",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-responsible-ai-in-craft",
+  "source": "Aalto open positions",
+  "deadline": "2027-01-29",
+  "deadlineNote": "23:59 Finnish time (21:59 UK); date from one snippet, confirm on the posting",
+  "fields": [
+   "creative AI",
+   "craft",
+   "design research",
+   "AI"
+  ],
+  "found": "2026-12-12",
+  "pay": "Salaried (Finnish doctoral scale)",
+  "entryLevel": true
+ },
+ {
   "id": "aarhus-arts-phd-5plus3-2027-watch",
   "title": "Aarhus University Graduate School of Arts: faculty-funded PhD fellowships (5+3), March 2027 call",
   "org": "Aarhus University, Faculty of Arts",
@@ -1104,6 +1128,31 @@
   "entryLevel": true
  },
  {
+  "id": "arole-agarawu-african-poetry-prize-2027-watch",
+  "title": "Alhaji Arole Agarawu African Poetry Prize (2nd edition, watch)",
+  "org": "The Arole Agarawu Foundation",
+  "location": "Lagos, Nigeria",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Funding & grants",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://brittlepaper.com/2026/03/arole-agarawu-foundation-opens-submissions-for-inaugural-african-poetry-prize-with-two-1000-awards/",
+  "source": "Brittle Paper",
+  "deadline": "",
+  "deadlineNote": "expected Mar-May 2027 (first edition closed 31 May 2026)",
+  "fields": [
+   "poetry",
+   "writing",
+   "African diaspora",
+   "prize"
+  ],
+  "found": "2026-12-12",
+  "pay": "$1,000",
+  "entryLevel": true
+ },
+ {
   "id": "arrival-grant-rolling",
   "title": "ARRIVAL Grant (£100 micro-grant, rolling rounds)",
   "org": "ARRIVAL Gallery",
@@ -1444,6 +1493,31 @@
   "entryLevel": true,
   "sector": "Media & culture",
   "sponsorship": "check"
+ },
+ {
+  "id": "bamako-encounters-16th-edition-watch",
+  "title": "Bamako Encounters, African Biennale of Photography (16th edition call, watch)",
+  "org": "Rencontres de Bamako",
+  "location": "Bamako, Mali",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts",
+   "Black & Global Majority"
+  ],
+  "url": "https://biennialfoundation.org/2026/06/bamako-encounters-african-biennale-of-photography-announces-open-call-for-applications/",
+  "source": "Biennial Foundation",
+  "deadline": "",
+  "deadlineNote": "next call not announced (biennial)",
+  "fields": [
+   "photography",
+   "moving image",
+   "biennale",
+   "Pan-African"
+  ],
+  "found": "2026-12-12",
+  "entryLevel": false
  },
  {
   "id": "barclays-technology-developer-graduate-2027",
@@ -3577,6 +3651,32 @@
   "found": "2026-12-04",
   "entryLevel": true,
   "cost": "Paid CHI 2027 workshop/conference registration (Gary Marsden Travel Award can cover it)"
+ },
+ {
+  "id": "chizi-wigwe-african-futurism-prize-2027-watch",
+  "title": "Chizi Wigwe Prize for African Futurism (next edition, watch)",
+  "org": "1952 Africa Foundation with HOW Foundation",
+  "location": "Lagos, Nigeria",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts",
+   "Black & Global Majority"
+  ],
+  "url": "https://contemporaryand.com/en/opportunities/chizi-wigwe-prize-for-african-futurism",
+  "source": "C& Contemporary And",
+  "deadline": "",
+  "deadlineNote": "expected spring 2027",
+  "fields": [
+   "Afrofuturism",
+   "visual art",
+   "prize",
+   "Nigeria"
+  ],
+  "found": "2026-12-12",
+  "pay": "USD 15,000",
+  "entryLevel": true
  },
  {
   "id": "cig-junior-environment-artist",
@@ -5732,6 +5832,29 @@
   "found": "2026-11-17",
   "pay": "€20k–€175k project funding",
   "entryLevel": false
+ },
+ {
+  "id": "esa-philab-grand-marathon-sahel",
+  "title": "ESA Φ-lab Grand Marathon: abandoned cropland in the Sahel (EO + AI challenge)",
+  "org": "European Space Agency (Φ-lab)",
+  "location": "Frascati, Italy",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://cin.philab.esa.int/databases/news-db/esa-lab-grand-marathon",
+  "source": "ESA Φ-lab",
+  "deadline": "2027-01-15",
+  "deadlineNote": "15 Jan 2027 per ESA snippet (CET); competition runs to Oct 2027; confirm",
+  "fields": [
+   "earth observation",
+   "AI",
+   "remote sensing",
+   "Africa",
+   "challenge"
+  ],
+  "found": "2026-12-12",
+  "entryLevel": true
  },
  {
   "id": "esa-philab-pangaea-challenge",
@@ -8681,6 +8804,29 @@
   "entryLevel": true
  },
  {
+  "id": "imprs-trust-mpi-informatics-phd-2027",
+  "title": "IMPRS-TRUST fully funded PhD, MPI for Informatics / Saarland (visual computing, graphics)",
+  "org": "Max Planck Institute for Informatics & Saarland University",
+  "location": "Saarbrücken, Germany",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://www.imprs-trust.mpg.de/admissions/",
+  "source": "imprs-trust.mpg.de",
+  "deadline": "",
+  "deadlineNote": "winter round closes mid/end Dec 2026 (sources differ: 15 Dec or end Dec, CET); next round end of June 2027",
+  "fields": [
+   "Gaussian splatting",
+   "computer vision",
+   "graphics",
+   "3D capture"
+  ],
+  "found": "2026-12-12",
+  "entryLevel": true
+ },
+ {
   "id": "informa-graduate-fellowship-2027",
   "title": "Informa 2027 Graduate Fellowship Scheme",
   "org": "Informa",
@@ -9122,6 +9268,29 @@
   "entryLevel": false
  },
  {
+  "id": "jaclr-communities-in-fiction-2027",
+  "title": "JACLR special issue: Literary and Cultural Perspectives on Communities in Fiction",
+  "org": "Journal of Artistic Creation and Literary Research (Universidad de Oviedo)",
+  "location": "Oviedo, Spain",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://reunido.uniovi.es/index.php/jaclr/announcement/view/226",
+  "source": "JACLR / Penn CFP",
+  "deadline": "2027-02-15",
+  "deadlineNote": "time zone not stated (Spain is CET, 1 hour ahead of UK)",
+  "fields": [
+   "writing",
+   "poetry",
+   "decolonial",
+   "ecology",
+   "research"
+  ],
+  "found": "2026-12-12",
+  "entryLevel": true
+ },
+ {
   "id": "jags-theatre-technician-southwark",
   "title": "Theatre Technician",
   "org": "James Allen's Girls' School (JAGS)",
@@ -9313,6 +9482,31 @@
   "sponsorship": "check"
  },
  {
+  "id": "joe-ushie-poetry-prize-2028-watch",
+  "title": "Joe Ushie Poetry Prize (next cycle, watch)",
+  "org": "Joe Ushie Literature Foundation",
+  "location": "Calabar, Nigeria",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Funding & grants",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://jaylit.com/?p=39676",
+  "source": "JayLit",
+  "deadline": "",
+  "deadlineNote": "expected spring 2027",
+  "fields": [
+   "poetry",
+   "writing",
+   "Nigeria",
+   "prize"
+  ],
+  "found": "2026-12-12",
+  "pay": "$500",
+  "entryLevel": true
+ },
+ {
   "id": "journalism-practice-immersive-journalism-si",
   "title": "Journalism Practice special issue: Immersive Journalism - Practices, Challenges and Futures Across Diverse Contexts",
   "org": "Journalism Practice (Taylor & Francis)",
@@ -9455,6 +9649,31 @@
   ],
   "found": "2026-11-23",
   "pay": "USD 25–30k/yr + tuition, housing, travel",
+  "entryLevel": true
+ },
+ {
+  "id": "kcl-adapt-ai-dfa-phd-2027",
+  "title": "ADAPT-AI Doctoral Focal Award PhDs: audiences, creative technologies & AI (Oct 2027)",
+  "org": "King's College London (AHRC Doctoral Focal Award)",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://adapt-ai.ac.uk/",
+  "source": "adapt-ai.ac.uk / KCL",
+  "deadline": "",
+  "deadlineNote": "not confirmed; KCL Arts & Humanities studentships close 29 Jan 2027, 5pm GMT",
+  "fields": [
+   "creative AI",
+   "XR",
+   "audiences",
+   "HCI",
+   "research"
+  ],
+  "found": "2026-12-12",
+  "pay": "UKRI stipend + full fees",
   "entryLevel": true
  },
  {
@@ -10469,6 +10688,29 @@
    "criticism"
   ],
   "found": "2026-11-27",
+  "entryLevel": true
+ },
+ {
+  "id": "lit-fox-poetry-book-award-2027",
+  "title": "Lit Fox Award for Poetry Book 2027 ($1,500, no submission fee)",
+  "org": "Lit Fox Books",
+  "location": "Austin, USA",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://litfoxbooks.submittable.com/submit/304972/lit-fox-award-for-poetry-book-1500-prize-no-submission-fee",
+  "source": "Lit Fox Books Submittable / Poets & Writers",
+  "deadline": "2027-01-15",
+  "deadlineNote": "Poets & Writers lists 15 Jan 2027 (US time); one aggregator says 16 Dec 2026, so confirm",
+  "fields": [
+   "poetry",
+   "writing",
+   "book prize",
+   "publication"
+  ],
+  "found": "2026-12-12",
+  "pay": "$1,500 + publication",
   "entryLevel": true
  },
  {
@@ -14320,6 +14562,31 @@
   "found": "2026-11-12"
  },
  {
+  "id": "quramo-writers-prize-2027-watch",
+  "title": "Quramo Writers' Prize 2027 (watch)",
+  "org": "Quramo Publishing",
+  "location": "Lagos, Nigeria",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Funding & grants",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://brittlepaper.com/2026/03/the-quramo-writers-prize-returns-for-its-tenth-year-deadline-may-31-2026/",
+  "source": "Brittle Paper",
+  "deadline": "",
+  "deadlineNote": "expected Mar-May 2027 (past windows closed 31 May)",
+  "fields": [
+   "fiction",
+   "writing",
+   "Nigeria",
+   "publishing"
+  ],
+  "found": "2026-12-12",
+  "pay": "N1,000,000 + publication (past)",
+  "entryLevel": true
+ },
+ {
   "id": "qvc-social-commerce-graduate-scheme-2027",
   "title": "Social Commerce Graduate Scheme 2027",
   "org": "QVC UK",
@@ -15300,6 +15567,28 @@
   "entryLevel": true
  },
  {
+  "id": "screen-yorkshire-yorkshire-content-fund",
+  "title": "Yorkshire Content Fund (film, TV, games, digital)",
+  "org": "Screen Yorkshire",
+  "location": "Leeds, UK",
+  "region": "Yorkshire",
+  "type": "Grant / bursary",
+  "label": "Studio & startup support",
+  "focus": [],
+  "url": "https://screenyorkshire.co.uk/?p=6731",
+  "source": "Screen Yorkshire",
+  "deadline": "",
+  "deadlineNote": "rolling expressions of interest",
+  "fields": [
+   "screen",
+   "games",
+   "XR",
+   "moving image"
+  ],
+  "found": "2026-12-12",
+  "entryLevel": false
+ },
+ {
   "id": "screenskills-trainee-finder-2027-28",
   "title": "ScreenSkills Trainee Finder 2027/28 (paid film/TV production placements)",
   "org": "ScreenSkills",
@@ -16204,6 +16493,28 @@
    "data science"
   ],
   "found": "2026-12-10",
+  "entryLevel": true
+ },
+ {
+  "id": "space-humber-c4di-membership",
+  "title": "Space Humber: free space-tech cluster at C4DI Hull",
+  "org": "Space Humber / C4DI",
+  "location": "Hull, UK",
+  "region": "Hull & East Yorkshire",
+  "type": "Accelerator / support",
+  "label": "Studio & startup support",
+  "focus": [],
+  "url": "https://www.prolificnorth.co.uk/?p=121304",
+  "source": "Prolific North",
+  "deadline": "",
+  "deadlineNote": "rolling, free membership",
+  "fields": [
+   "space tech",
+   "earth observation",
+   "AI",
+   "hackathons"
+  ],
+  "found": "2026-12-12",
   "entryLevel": true
  },
  {
@@ -18326,6 +18637,29 @@
   "pay": "Fees + ~£21k/yr"
  },
  {
+  "id": "ulster-immersive-screen-tourism-phd-2027",
+  "title": "PhD: Immersive Screen Tourism Innovation (Studio Ulster, CoSTAR Screen Lab, Belfast Stories)",
+  "org": "Ulster University",
+  "location": "Belfast, UK",
+  "region": "Northern Ireland",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://uk.linkedin.com/in/pjhart",
+  "source": "LinkedIn post by the supervisory team",
+  "deadline": "2027-01-08",
+  "deadlineNote": "4pm UK time",
+  "fields": [
+   "XR",
+   "virtual production",
+   "immersive",
+   "screen"
+  ],
+  "found": "2026-12-12",
+  "entryLevel": true
+ },
+ {
   "id": "umd-coastal-geomorphology-phd-fall-2027",
   "title": "1–2 Fully Funded PhD Positions in Coastal Geomorphology (Fall 2027)",
   "org": "University of Maryland, Department of Geographical Sciences",
@@ -18616,6 +18950,31 @@
   ],
   "found": "2026-11-24",
   "pay": "Part-time salary + project budget",
+  "entryLevel": true
+ },
+ {
+  "id": "upv-biomaterials-tissue-engineering-residency-2027",
+  "title": "UPV Artist-in-Residence 2027: Biomaterials and Tissue Engineering",
+  "org": "Universitat Politècnica de València",
+  "location": "Valencia, Spain",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.upv.es/entidades/acu/en/2026/12/09/call-for-applications-upv-artist-in-residence-program-2027-biomaterials-and-tissue-engineering/",
+  "source": "UPV",
+  "deadline": "2027-01-14",
+  "deadlineNote": "Spanish time (CET, 1 hour ahead of UK)",
+  "fields": [
+   "art-science",
+   "bioart",
+   "research",
+   "residency"
+  ],
+  "found": "2026-12-12",
+  "pay": "past editions up to ~€14,000 incl. fee, production, travel",
   "entryLevel": true
  },
  {
@@ -19598,6 +19957,29 @@
   ],
   "found": "2026-11-16",
   "pay": "Up to £5,000",
+  "entryLevel": true
+ },
+ {
+  "id": "whickers-podcast-pitch-2027",
+  "title": "The Whickers Podcast Pitch Award 2027 (£15,000 audio documentary)",
+  "org": "The Whickers (with Sheffield DocFest)",
+  "location": "Sheffield, UK",
+  "region": "UK-wide",
+  "type": "Commission / prize",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.whickerawards.com/apply/the-podcast-pitch/",
+  "source": "The Whickers",
+  "deadline": "2027-02-26",
+  "deadlineNote": "12:00 GMT, per third-party listings of the 2027 round; confirm on the Whickers site",
+  "fields": [
+   "podcast",
+   "sound",
+   "audio documentary",
+   "storytelling"
+  ],
+  "found": "2026-12-12",
+  "pay": "£15,000 winner; £5,000 runner-up",
   "entryLevel": true
  },
  {
