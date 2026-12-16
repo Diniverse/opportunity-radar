@@ -1,0 +1,33 @@
+name: Sanitise data and rebuild deadline calendar
+on:
+  push:
+    branches: [main]
+    paths: ["data/opps.json"]
+  schedule:
+    - cron: "5 8 * * *"   # daily at 08:05 UTC, so past deadlines drop off
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: sanitise
+  cancel-in-progress: false
+jobs:
+  publish-safe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Remove personal details from the public data
+        run: python scripts/sanitise.py
+      - name: Rebuild the deadline calendar
+        run: python scripts/build_ics.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "opportunity-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/opps.json data/deadlines.ics
+          git diff --cached --quiet || git commit -m "Sanitise public data and rebuild calendar $(date -u +%F)"
+          git pull --rebase
+          git push
