@@ -1719,6 +1719,31 @@
   "sponsorship": "check"
  },
  {
+  "id": "barnsley-owd-marthas-yard-mural-2027",
+  "title": "Owd Martha's Yard community garden mural commission (Hoyland, Barnsley)",
+  "org": "Barnsley Council Culture Development team with Owd Martha's Yard garden and South Area Council",
+  "location": "Barnsley, United Kingdom",
+  "region": "Yorkshire",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://content.govdelivery.com/attachments/UKBARNSLEY/2026/11/19/file_attachments/3864410/Owd%20Marthas%20Yard%20-%20Creative%20Commission%20Brief.pdf",
+  "source": "Barnsley Council brief (GOV.UK Delivery, 19 Nov 2026)",
+  "deadline": "",
+  "deadlineNote": "deadline in the brief (published 19 Nov 2026); delivery Jan–Mar 2027",
+  "fields": [
+   "mural",
+   "public art",
+   "community",
+   "ecology"
+  ],
+  "found": "2026-12-17",
+  "pay": "£3,000 inclusive (excl. VAT)",
+  "entryLevel": true
+ },
+ {
   "id": "bayimba-festival-2027-call-for-artists",
   "title": "Bayimba Festival 2027 – Call for Artists",
   "org": "Bayimba Foundation",
@@ -2587,6 +2612,29 @@
    "writing"
   ],
   "found": "2026-12-10",
+  "entryLevel": true
+ },
+ {
+  "id": "bright-wall-dark-room-paid-essays",
+  "title": "Bright Wall/Dark Room: paid film and TV essays (themed issues, rolling)",
+  "org": "Bright Wall/Dark Room",
+  "location": "Los Angeles, USA",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://brightwalldarkroom.submittable.com/submit",
+  "source": "Bright Wall/Dark Room Submittable",
+  "deadline": "",
+  "deadlineNote": "rolling; themed issue calls posted on Submittable",
+  "fields": [
+   "writing",
+   "criticism",
+   "film",
+   "essays"
+  ],
+  "found": "2026-12-17",
+  "pay": "about $50–$150 per piece",
   "entryLevel": true
  },
  {
@@ -6759,6 +6807,31 @@
    "writing"
   ],
   "found": "2026-11-27",
+  "entryLevel": true
+ },
+ {
+  "id": "founders-fund-africa-creative-accelerator-2027-watch",
+  "title": "Founders Fund Africa Creative Economy Accelerator (next cohort, watch)",
+  "org": "Chocolate City Group with Argentil Capital and CcHUB",
+  "location": "Lagos, Nigeria",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Studio & startup support",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://culturecustodian.com/chocolate-city-groups-founders-fund-africa-opens-applications-for-inaugural-creative-economy-accelerator-programme/",
+  "source": "Culture Custodian",
+  "deadline": "",
+  "deadlineNote": "watch; first cohort closed 28 Aug 2026",
+  "fields": [
+   "startup",
+   "creative tech",
+   "music",
+   "film"
+  ],
+  "found": "2026-12-17",
+  "pay": "$20,000–$50,000 per startup",
   "entryLevel": true
  },
  {
@@ -12367,6 +12440,31 @@
   "entryLevel": true
  },
  {
+  "id": "naarca-climate-residencies-2027-watch",
+  "title": "NAARCA residencies on climate action (Iceland, Finland, Scotland): next call, watch",
+  "org": "Nordic Alliance of Artists' Residencies on Climate Action (Cove Park, Skaftfell, Saari)",
+  "location": "Seyðisfjörður, Iceland",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://covepark.org/residency-type/naarca-the-nordic-alliance-of-artists-residencies-on-climate-action/",
+  "source": "Cove Park / Skaftfell",
+  "deadline": "",
+  "deadlineNote": "watch; previous call closed 8 Dec 2025",
+  "fields": [
+   "climate",
+   "ecology",
+   "Arctic",
+   "residency"
+  ],
+  "found": "2026-12-17",
+  "pay": "about £3,000 fee + travel and materials allowances (past rounds)",
+  "entryLevel": true
+ },
+ {
   "id": "nae-reside-2027",
   "title": "RESIDE 2027/28 Residency",
   "org": "New Art Exchange",
@@ -13707,6 +13805,31 @@
   "entryLevel": false
  },
  {
+  "id": "onassis-air-2027-28-watch",
+  "title": "Onassis AiR residencies and fellowships 2027/28, Athens (watch)",
+  "org": "Onassis Foundation",
+  "location": "Athens, Greece",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.onassis.org/initiatives/onassis-air/what-the-program-offers-onassis-air-open-call-2026-27",
+  "source": "Onassis AiR",
+  "deadline": "",
+  "deadlineNote": "next call launching early 2027 (last deadline 3 Mar 2026, 12:00 UTC+2 = 10:00 GMT)",
+  "fields": [
+   "research",
+   "residency",
+   "interdisciplinary",
+   "writing"
+  ],
+  "found": "2026-12-17",
+  "pay": "€3,500 fee + travel + housing (2026/27 terms)",
+  "entryLevel": true
+ },
+ {
   "id": "one-earth-young-filmmakers-contest-2027",
   "title": "One Earth Young Filmmakers Contest 2027 (free entry, environmental short films)",
   "org": "One Earth Film Festival",
@@ -14539,6 +14662,31 @@
   "found": "2026-11-17",
   "pay": "€2,500/month + travel + housing",
   "entryLevel": true
+ },
+ {
+  "id": "platform-dali-residencies-2028-watch",
+  "title": "Platform Dalí art-science residencies at Barcelona research institutes (next call, watch)",
+  "org": "Platform Dalí (Gala-Salvador Dalí Foundation)",
+  "location": "Barcelona, Spain",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://on-the-move.org/news/platform-dali-research-and-creation-residencies-scientific-institutions-2027-spain",
+  "source": "On the Move",
+  "deadline": "",
+  "deadlineNote": "expected ~Sept 2027 (last deadline 7 Sep 2026, 23:59 CET)",
+  "fields": [
+   "art-science",
+   "research",
+   "residency",
+   "new media"
+  ],
+  "found": "2026-12-17",
+  "pay": "€7,500 fee + up to €25,000 production (2027 edition)",
+  "entryLevel": false
  },
  {
   "id": "playstation-user-research-panel-uk",
@@ -16115,6 +16263,31 @@
   "found": "2026-11-11",
   "sector": "Creative, XR & games",
   "sponsorship": "check"
+ },
+ {
+  "id": "sanford-lab-surf-air-2028-watch",
+  "title": "Sanford Underground Research Facility Artist-in-Residence 2028 (watch)",
+  "org": "Sanford Underground Research Facility (SURF)",
+  "location": "Lead, USA",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://sanfordlab.org/programs/SURFAiR",
+  "source": "Sanford Lab / On the Move",
+  "deadline": "",
+  "deadlineNote": "expected ~1 Nov 2027 (2027 deadline was 1 Nov 2026)",
+  "fields": [
+   "art-science",
+   "physics",
+   "residency",
+   "quantum"
+  ],
+  "found": "2026-12-17",
+  "pay": "$5,000 stipend + up to $5,000 materials",
+  "entryLevel": true
  },
  {
   "id": "sauti-za-busara-2028-watch",
@@ -19530,6 +19703,28 @@
    "UNDP"
   ],
   "found": "2026-12-15",
+  "entryLevel": true
+ },
+ {
+  "id": "union-made-game-jam-2027",
+  "title": "Union-Made Game Jam 2027 (online, itch.io)",
+  "org": "Union-Made Jam organisers",
+  "location": "Online, Remote",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://itch.io/jam/union-made-jam-2027",
+  "source": "itch.io",
+  "deadline": "2027-02-01",
+  "deadlineNote": "",
+  "fields": [
+   "games",
+   "Unity",
+   "creative coding",
+   "interactive"
+  ],
+  "found": "2026-12-17",
   "entryLevel": true
  },
  {
