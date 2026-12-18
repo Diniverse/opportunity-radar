@@ -28,3 +28,11 @@ The folder includes a GitHub Action (`.github/workflows/daily.yml`) that runs `s
 To switch it on after uploading: Settings → Actions → General → allow actions, and under "Workflow permissions" choose "Read and write permissions". Then Actions → "Daily opportunity sweep" → "Run workflow" to test it once.
 
 To add more sources, add {"name", "url", "category_hint"} entries to `data/feeds.json`.
+
+## Support Role Radar (`/support/`)
+A second page, `support/index.html`, lists school-support, SEND/SEMH, cover, invigilation, mentoring, youth and student jobs around Hull and Yorkshire. `.github/workflows/support-daily.yml` runs `support/scripts/crawl_jobs.py` every morning (free, standard library only) and writes `support/data/jobs.json`.
+
+- Main source: the GOV.UK Teaching Vacancies open-data API (every state school in England, filtered to Yorkshire and the Humber and to support roles).
+- DWP Find a Job is tried too, but it currently refuses GitHub's servers, so it usually adds nothing.
+- To add supply agencies and other boards, create free developer keys and save them under Settings → Secrets and variables → Actions: `ADZUNA_APP_ID` and `ADZUNA_APP_KEY` (developer.adzuna.com), and/or `REED_API_KEY` (reed.co.uk/developers). The crawler uses them automatically.
+- Search words, areas and scoring live at the top of `crawl_jobs.py` (`ROLES`, `AREAS`, `EXCLUDE_TITLE`).
