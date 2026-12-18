@@ -1,0 +1,36 @@
+name: Support Role Radar daily crawl
+on:
+  schedule:
+    - cron: "47 5 * * *"   # every day at 05:47 UTC (05:47 UK in winter, 06:47 in summer)
+  workflow_dispatch: {}
+  push:
+    branches: [support-radar]
+    paths: ["support/scripts/**", ".github/workflows/support-daily.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: support-crawl
+  cancel-in-progress: false
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Crawl job boards
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          REED_API_KEY: ${{ secrets.REED_API_KEY }}
+        run: python support/scripts/crawl_jobs.py --debug 2>&1 | tee support/data/last_run.txt
+      - name: Commit if anything changed
+        run: |
+          git config user.name "opportunity-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add support/data
+          git diff --cached --quiet || git commit -m "Support Role Radar crawl $(date -u +%F)"
+          git pull --rebase
+          git push
