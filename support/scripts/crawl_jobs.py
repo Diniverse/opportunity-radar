@@ -173,7 +173,13 @@ def classify(job):
     return job
 
 
+PAY = re.compile(r"£\s?\d[\d,]*(?:\.\d+)?(?:\s?(?:-|–|to)\s?£?\s?\d[\d,]*(?:\.\d+)?)?(?:\s?(?:per hour|an hour|ph\b|per annum|pa\b|p\.a\.|fte|actual|pro rata|per day|a day))?", re.I)
+
+
 def make(source, url, title, org, location="", postcode="", pay="", hours="", posted="", deadline="", desc=""):
+    if not pay:
+        m = PAY.search(clean(desc))
+        pay = m.group(0) if m else ""
     return {
         "id": "j-" + hashlib.sha1(url.split("?")[0].encode()).hexdigest()[:12],
         "title": clean(title)[:160], "org": clean(org)[:120], "location": clean(location)[:120],
@@ -216,8 +222,12 @@ def teaching_vacancies():
                 continue
             sal = it.get("baseSalary") or {}
             pay = ""
+            if isinstance(sal, list):
+                sal = sal[0] if sal else {}
             if isinstance(sal, dict):
                 v = sal.get("value") or {}
+                if isinstance(v, (int, float, str)) and str(v).replace(".", "").isdigit():
+                    pay = f"£{float(v):,.0f}"
                 if isinstance(v, dict):
                     lo, hi, unit = v.get("minValue"), v.get("maxValue"), (v.get("unitText") or "").lower()
                     if lo or hi:
@@ -345,11 +355,17 @@ def faj_details(job):
 def find_a_job(known):
     out, seen = [], set()
     searches = [(t, "Hull", 30) for t in FAJ_TERMS_HULL] + [(t, p, 10) for p in FAJ_WIDE_PLACES for t in FAJ_TERMS_WIDE]
+    fails = 0
     for term, where, dist in searches:
+        if fails >= 3:
+            log("  Find a Job: 3 failures in a row, skipping the rest today (it often blocks cloud servers)")
+            break
         try:
             got = faj_search(term, where, dist)
+            fails = 0
         except Exception as e:
             log(f"  Find a Job '{term}' near {where} failed: {e}")
+            fails += 1
             continue
         n = 0
         for j in got:

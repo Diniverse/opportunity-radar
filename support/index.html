@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="School support, SEND and SEMH, mentoring, youth and student jobs around Hull and Yorkshire, refreshed every morning.">
+<title>Support Role Radar · Hull &amp; Yorkshire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Layout: an indigo adire banner with name and live counts, a short filter deck (role, area, hours), then a grid of job cards sorted by best match. Same family as Opportunity Radar. */
+:root{
+  --dye:#141b4f;--dye-2:#1e2877;--cloth:#eceefa;--cloth-dim:#b9bfe4;--sunlit:#f5c33b;--ember:#ff8b72;
+  --bg:#edeef7;--surface:#fcfcff;--surface-2:#f1f2fa;--ink:#141a3d;--muted:#545b7f;--line:#d7daec;
+  --accent:#2d3c97;--accent-ink:#fff;--accent-soft:#e2e6f8;--sun:#f2b705;--sun-ink:#2a2000;
+  --hot:#c2361f;--hot-soft:#fbe3dd;--warm:#a46100;--warm-soft:#fbecd3;--ok:#23774a;--ok-soft:#dcf0e3;
+  --r1:#ae2f6e;--r2:#3b4bc8;--r3:#1d7489;--r4:#9a6a00;--r5:#c24e1b;--r6:#4b7a1c;--r7:#6f3fb6;--r8:#2d6a8a;--r9:#7a5230;
+  --shadow:0 1px 2px rgba(20,26,61,.06),0 10px 24px -14px rgba(20,26,61,.28);
+  --display:"Unbounded",ui-sans-serif,system-ui,sans-serif;--body:"Figtree",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0d1232;--surface:#151c47;--surface-2:#1b2454;--ink:#eceefe;--muted:#a1a8cf;--line:#283267;
+  --accent:#9aabff;--accent-ink:#0b1030;--accent-soft:#232e6c;--hot:#ff8b72;--hot-soft:#3f1f2a;--warm:#f2ae55;--warm-soft:#382c1d;--ok:#7bd8a0;--ok-soft:#163827;
+  --r1:#f08cc0;--r2:#a3b0ff;--r3:#5ec8d8;--r4:#f2c75c;--r5:#ff9b6b;--r6:#a8d46a;--r7:#c5a3ff;--r8:#7cc4e8;--r9:#e0b48a;
+  --shadow:0 1px 2px rgba(0,0,0,.35),0 12px 26px -14px rgba(0,0,0,.7);color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left)) 64px;display:flex;flex-direction:column;gap:18px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2.5px solid var(--accent);outline-offset:2px}
+header{position:relative;overflow:hidden;background:var(--dye) radial-gradient(120% 140% at 100% 0%,var(--dye-2),transparent 60%);color:var(--cloth);border-radius:22px;padding:22px 24px 20px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;box-shadow:0 18px 40px -22px rgba(13,18,50,.75)}
+header::after{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:repeating-linear-gradient(90deg,var(--sunlit) 0 18px,transparent 18px 26px);opacity:.85}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(22px,3vw,30px);line-height:1.05;margin:0;letter-spacing:-.01em}
+.tag{margin:6px 0 0;color:var(--cloth-dim);font-size:14.5px}
+.tag a{color:var(--sunlit)}
+.pulse{margin:0;display:flex;flex-wrap:wrap;gap:4px 20px;font-size:13px;font-weight:600;color:var(--cloth-dim);background:rgba(20,27,79,.8);padding:8px 14px;border-radius:14px;border:1px solid rgba(233,235,248,.14)}
+.pulse b{font-family:var(--display);font-size:22px;color:var(--cloth);margin-right:6px}
+.pulse .hot b{color:var(--ember)}.pulse .new b{color:var(--sunlit)}
+.deck{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 16px 12px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.row{display:grid;grid-template-columns:72px minmax(0,1fr);gap:6px 12px;align-items:start}
+.lab{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:7px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.pill{border:1.5px solid var(--line);background:var(--surface-2);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13.5px;font-weight:600;display:inline-flex;gap:7px;align-items:center}
+.pill:hover{border-color:var(--pc,var(--accent))}
+.pill .dot{width:9px;height:9px;border-radius:50%;background:var(--pc,var(--accent))}
+.pill small{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.pill[aria-pressed=true]{background:var(--pc,var(--ink));border-color:var(--pc,var(--ink));color:var(--surface)}
+.pill[aria-pressed=true] .dot{background:var(--surface)}.pill[aria-pressed=true] small{color:inherit;opacity:.85}
+.tools{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.search{flex:1 1 240px;display:flex;align-items:center;gap:8px;background:var(--surface-2);border:1.5px solid var(--line);border-radius:12px;padding:0 12px}
+.search input{flex:1;min-width:0;border:0;background:transparent;font:inherit;color:var(--ink);padding:10px 0;outline:none}
+select{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--surface-2);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px}
+.trays{display:flex;gap:4px;background:var(--surface-2);border:1.5px solid var(--line);border-radius:12px;padding:3px}
+.tray{border:0;background:transparent;border-radius:9px;padding:6px 11px;font-size:13.5px;font-weight:600;color:var(--muted);cursor:pointer}
+.tray[aria-pressed=true]{background:var(--ink);color:var(--surface)}
+.status{font-family:var(--mono);font-size:11.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between}
+.linkbtn{border:0;background:none;color:var(--accent);font-weight:700;cursor:pointer;padding:0;font-size:12.5px;font-family:var(--body)}
+.head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.head h2{font-family:var(--display);font-weight:700;font-size:20px;margin:0}
+.head span{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr));gap:14px;align-items:start}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--bc);border-radius:18px;padding:15px 17px 13px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;min-width:0}
+.top{display:flex;gap:8px 10px;align-items:center;flex-wrap:wrap}
+.due{font-family:var(--mono);font-weight:700;font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+.due.hot{background:var(--hot-soft);color:var(--hot)}.due.warm{background:var(--warm-soft);color:var(--warm)}.due.cool{background:var(--accent-soft);color:var(--accent)}
+.role{font-size:12px;font-weight:700;color:var(--bc);display:inline-flex;gap:6px;align-items:center}
+.role::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--bc);transform:rotate(45deg)}
+.area{margin-left:auto;font-size:12px;font-weight:600;color:var(--muted)}
+.sticker{position:absolute;top:-9px;right:16px;background:var(--sun);color:var(--sun-ink);font-weight:800;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:6px;transform:rotate(4deg)}
+.card h3{font-weight:700;font-size:18px;line-height:1.25;margin:0}
+.card h3 a{color:inherit;text-decoration:none}.card h3 a:hover{text-decoration:underline;text-decoration-color:var(--bc)}
+.org{font-size:14px;color:var(--muted);margin-top:-3px}
+.pay{font-size:14px;font-weight:600}
+.note{font-size:14px;margin:0;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--surface-2);color:var(--muted)}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}.chip.warn{background:var(--warm-soft);color:var(--warm)}.chip.bad{background:var(--hot-soft);color:var(--hot)}
+.acts{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.btn{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none;color:var(--ink)}
+.btn:hover{border-color:var(--accent)}
+.btn.go{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn[aria-pressed=true]{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.via{margin-left:auto;font-size:12px;color:var(--muted)}
+.empty{grid-column:1/-1;text-align:center;padding:44px 18px;border:2px dashed var(--line);border-radius:18px;color:var(--muted)}
+.empty b{display:block;font-family:var(--display);font-size:20px;color:var(--ink);margin-bottom:4px}
+.watch{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:var(--shadow)}
+.watch h2{font-family:var(--display);font-size:15px;margin:0 0 4px}
+.watch p{margin:0 0 10px;font-size:13.5px;color:var(--muted)}
+.watch .pills a{text-decoration:none}
+footer{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 16px}
+footer a{color:var(--accent)}
+@media (max-width:720px){.row{grid-template-columns:1fr}.lab{padding-top:0}.pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px 4px}.pill{flex:0 0 auto}.area{margin-left:0}.via{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Support Role Radar</h1>
+      <p class="tag">Teaching assistant, cover, SEND &amp; SEMH, invigilation, mentoring and youth jobs around Hull and Yorkshire. Refreshed every morning. <a href="../">Opportunity Radar ↗</a></p>
+    </div>
+    <p class="pulse" aria-live="polite"><span><b id="cOpen">–</b>open</span><span class="new"><b id="cNew">–</b>new in 3 days</span><span class="hot"><b id="cSoon">–</b>close this week</span><span><b id="cApplied">–</b>applied</span></p>
+  </header>
+
+  <section class="deck" aria-label="Filters">
+    <div class="tools">
+      <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="q" placeholder="Search titles, schools, towns" aria-label="Search"></label>
+      <select id="sort" aria-label="Sort"><option value="match">Best match</option><option value="new">Newest first</option><option value="deadline">Closing soonest</option></select>
+      <div class="trays" role="group" aria-label="Show">
+        <button class="tray" data-view="active">To review</button><button class="tray" data-view="saved">Saved</button><button class="tray" data-view="applied">Applied</button><button class="tray" data-view="hidden">Hidden</button>
+      </div>
+    </div>
+    <div class="row"><div class="lab">Role</div><div class="pills" id="fRole"></div></div>
+    <div class="row"><div class="lab">Area</div><div class="pills" id="fArea"></div></div>
+    <div class="row"><div class="lab">Hours</div><div class="pills" id="fHours"></div></div>
+    <div class="status"><span id="lastRun">Loading…</span><button class="linkbtn" id="reset">Reset filters</button></div>
+  </section>
+
+  <div class="head"><h2 id="rTitle">All roles</h2><span id="rCount"></span></div>
+  <div class="grid" id="grid"><div class="empty"><b>Tuning in…</b>Loading jobs.</div></div>
+
+  <section class="watch" aria-label="Check by hand">
+    <h2>Also check by hand</h2>
+    <p>These boards can't be read by the daily crawl. Open them once or twice a week.</p>
+    <div class="pills" id="watch"></div>
+  </section>
+
+  <footer>
+    <span>Saved, Applied and Hidden are remembered in this browser.</span>
+    <span>Sources: <a href="https://teaching-vacancies.service.gov.uk/" target="_blank" rel="noopener">Teaching Vacancies</a> and <a href="https://findajob.dwp.gov.uk/" target="_blank" rel="noopener">DWP Find a Job</a> (Open Government Licence), plus Adzuna and Reed when keys are set.</span>
+  </footer>
+</div>
+<script>
+const ROLES=[["SEND & SEMH","--r1"],["Teaching assistant","--r2"],["Cover supervisor","--r3"],["Exams & invigilation","--r4"],["Mentoring & pastoral","--r5"],["Youth & community","--r6"],["Arts & media in education","--r7"],["University & student roles","--r8"],["Tutoring","--r9"]];
+const RC=Object.fromEntries(ROLES);
+const AREAS=["Hull & East Riding","Across the Humber","York & North Yorkshire","West Yorkshire","South Yorkshire"];
+const HOURS=[["Up to 20 hrs","ok"],["Part-time / flexible","ok"],["Hours: check","warn"],["Full-time","bad"]];
+const WATCH=[
+ ["University of Hull campus jobs","https://www.hull.ac.uk/life-at-hull/careers-support/campus-jobs"],["Unitemps","https://www.unitemps.com/"],["Hull City Council jobs","https://www.hullcc.gov.uk/jobs/Index.aspx"],
+ ["TES: support jobs, East Riding","https://www.tes.com/jobs/browse/non-teaching-support-east-riding-of-yorkshire-england"],["MyNewTerm","https://mynewterm.com/"],["Teaching Personnel","https://www.teachingpersonnel.com/"],
+ ["Tradewind","https://www.tradewindrecruitment.com/"],["Academics","https://www.academics.co.uk/"],["Hull College","https://www.hull-college.ac.uk/"],
+ ["IntoUniversity","https://intouniversity.org/"],["CharityJob","https://www.charityjob.co.uk/"],["jobs.ac.uk","https://www.jobs.ac.uk/"]];
+const KEY_UI="srr-ui",KEY_ST="srr-status";
+const S={jobs:[],status:{},role:"",area:"",hours:"",q:"",sort:"match",view:"active"};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY_UI)||"{}"));S.q=""}catch(e){}
+try{S.status=JSON.parse(localStorage.getItem(KEY_ST)||"{}")}catch(e){}
+const $=id=>document.getElementById(id);
+const today=new Date();today.setHours(0,0,0,0);
+const days=d=>d?Math.round((new Date(d+"T00:00:00")-today)/864e5):null;
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const st=id=>S.status[id]||"";
+const save=()=>{try{localStorage.setItem(KEY_UI,JSON.stringify({role:S.role,area:S.area,hours:S.hours,sort:S.sort,view:S.view}));localStorage.setItem(KEY_ST,JSON.stringify(S.status))}catch(e){}};
+function matches(j,skip){
+  const s=st(j.id);
+  if(S.view==="active"&&(s==="hidden"||s==="applied"))return false;
+  if(S.view!=="active"&&s!==S.view)return false;
+  const d=days(j.deadline);if(d!==null&&d<0&&S.view!=="applied")return false;
+  if(skip!=="role"&&S.role&&j.role!==S.role)return false;
+  if(skip!=="area"&&S.area&&j.area!==S.area)return false;
+  if(skip!=="hours"&&S.hours&&j.hours!==S.hours)return false;
+  if(S.q&&![j.title,j.org,j.location,j.note,j.role].join(" ").toLowerCase().includes(S.q))return false;
+  return true;
+}
+function pills(el,list,key,skip,colour){
+  const cnt=v=>S.jobs.filter(j=>matches(j,skip)&&(!v||j[key]===v)).length;
+  $(el).innerHTML=[["","All"],...list.map(x=>[x,x])].map(([v,n])=>`<button class="pill" data-k="${key}" data-v="${esc(v)}" aria-pressed="${S[skip]===v}" style="--pc:${v&&colour?colour(v):"var(--ink)"}">${v&&colour?'<span class="dot"></span>':""}${esc(n)}<small>${cnt(v)}</small></button>`).join("");
+}
+function render(){
+  pills("fRole",ROLES.map(r=>r[0]),"role","role",v=>`var(${RC[v]})`);
+  pills("fArea",AREAS,"area","area");
+  pills("fHours",HOURS.map(h=>h[0]),"hours","hours");
+  document.querySelectorAll(".tray").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===S.view));
+  $("sort").value=S.sort;
+  const live=S.jobs.filter(j=>{const d=days(j.deadline);return (d===null||d>=0)&&!["hidden","applied"].includes(st(j.id))});
+  $("cOpen").textContent=live.length;
+  $("cNew").textContent=live.filter(j=>(days(j.found)??-99)>=-3).length;
+  $("cSoon").textContent=live.filter(j=>{const d=days(j.deadline);return d!==null&&d<=7}).length;
+  $("cApplied").textContent=S.jobs.filter(j=>st(j.id)==="applied").length;
+  let rows=S.jobs.filter(j=>matches(j));
+  const dl=(a,b)=>(days(a.deadline)??9999)-(days(b.deadline)??9999);
+  rows.sort(S.sort==="new"?(a,b)=>(b.found||"").localeCompare(a.found||"")||(b.posted||"").localeCompare(a.posted||""):S.sort==="deadline"?dl:(a,b)=>(b.score||0)-(a.score||0)||dl(a,b));
+  $("rTitle").textContent=[S.role||"All roles",S.area,S.hours].filter(Boolean).join(" · ");
+  $("rCount").textContent=`${rows.length} ${rows.length===1?"job":"jobs"}`;
+  $("grid").innerHTML=rows.length?rows.map(card).join(""):`<div class="empty"><b>Nothing on this frequency</b>${S.jobs.length?"Try another area or role, or reset the filters.":"No jobs loaded yet. The first crawl runs tomorrow morning."}</div>`;
+}
+function card(j){
+  const d=days(j.deadline),s=st(j.id);let due="Closing date: check",cls="";
+  if(d!==null){const dt=new Date(j.deadline+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"});due=d<0?"Closed":d===0?"Closes today":d===1?"Closes tomorrow":`${d} days · ${dt}`;cls=d<=7?"hot":d<=21?"warm":"cool"}
+  const isNew=(days(j.found)??-99)>=-3;
+  const hc=(HOURS.find(h=>h[0]===j.hours)||[0,""])[1];
+  const chips=[j.hours?`<span class="chip ${hc}">${esc(j.hours)}</span>`:"",...(j.flags||[]).map(f=>`<span class="chip ${/right to work|Level 3|Driving/.test(f)?"warn":""}">${esc(f)}</span>`)].join("");
+  const stamp=s==="applied"?"Applied":s==="saved"?"Saved":isNew?"New":"";
+  return `<article class="card" style="--bc:var(${RC[j.role]||"--muted"})">${stamp?`<span class="sticker">${stamp}</span>`:""}
+  <div class="top"><span class="due ${cls}">${esc(due)}</span><span class="role">${esc(j.role)}</span><span class="area">${esc(j.area)}</span></div>
+  <h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
+  <div class="org">${esc(j.org)}${j.location?" · "+esc(j.location):""}</div>
+  ${j.pay?`<div class="pay">${esc(j.pay)}</div>`:""}
+  ${j.note?`<p class="note">${esc(j.note)}</p>`:""}
+  <div class="chips">${chips}</div>
+  <div class="acts"><a class="btn go" href="${esc(j.url)}" target="_blank" rel="noopener">Open listing ↗</a>
+  <button class="btn" data-id="${esc(j.id)}" data-set="saved" aria-pressed="${s==="saved"}">${s==="saved"?"★ Saved":"☆ Save"}</button>
+  <button class="btn" data-id="${esc(j.id)}" data-set="applied" aria-pressed="${s==="applied"}">${s==="applied"?"✓ Applied":"Applied"}</button>
+  <button class="btn" data-id="${esc(j.id)}" data-set="hidden" aria-pressed="${s==="hidden"}">${s==="hidden"?"Unhide":"Hide"}</button>
+  <span class="via">${esc(j.source)}${j.posted?" · posted "+new Date(j.posted+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"}):""}</span></div></article>`;
+}
+document.addEventListener("click",e=>{const t=e.target.closest("button");if(!t)return;
+  if(t.dataset.k){S[t.dataset.k]=t.dataset.v;save();render();return}
+  if(t.dataset.view){S.view=t.dataset.view;save();render();return}
+  if(t.dataset.set){const id=t.dataset.id,n=st(id)===t.dataset.set?"":t.dataset.set;if(n)S.status[id]=n;else delete S.status[id];save();render()}});
+$("q").addEventListener("input",e=>{S.q=e.target.value.toLowerCase().trim();render()});
+$("sort").addEventListener("change",e=>{S.sort=e.target.value;save();render()});
+$("reset").addEventListener("click",()=>{Object.assign(S,{role:"",area:"",hours:"",q:"",view:"active"});$("q").value="";save();render()});
+$("watch").innerHTML=WATCH.map(([n,u])=>`<a class="pill" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("");
+render();
+(async()=>{try{const v="?v="+Date.now();const [jobs,meta]=await Promise.all([fetch("data/jobs.json"+v).then(r=>r.json()),fetch("data/meta.json"+v).then(r=>r.ok?r.json():{}).catch(()=>({}))]);
+  S.jobs=Array.isArray(jobs)?jobs:[];render();
+  if(meta.lastRun)$("lastRun").textContent=`Last crawl ${new Date(meta.lastRun).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})} · ${meta.added??0} new · ${S.jobs.length} on file`;
+  else $("lastRun").textContent="Waiting for the first crawl.";
+}catch(e){$("lastRun").textContent="Couldn't load data/jobs.json. Open this page from GitHub Pages, not as a local file."}})();
+</script>
+</body>
+</html>
