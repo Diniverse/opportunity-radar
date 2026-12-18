@@ -112,6 +112,7 @@ footer a{color:var(--accent)}
       </div>
     </div>
     <div class="row"><div class="lab">Role</div><div class="pills" id="fRole"></div></div>
+    <div class="row"><div class="lab">No car</div><div class="pills" id="fReach" title="Places reachable by city bus or a short direct train"></div></div>
     <div class="row"><div class="lab">Area</div><div class="pills" id="fArea"></div></div>
     <div class="row"><div class="lab">Hours</div><div class="pills" id="fHours"></div></div>
     <div class="status"><span id="lastRun">Loading…</span><button class="linkbtn" id="reset">Reset filters</button></div>
@@ -134,7 +135,7 @@ footer a{color:var(--accent)}
 <script>
 const ROLES=[["SEND & SEMH","--r1"],["Teaching assistant","--r2"],["Cover supervisor","--r3"],["Exams & invigilation","--r4"],["Mentoring & pastoral","--r5"],["Youth & community","--r6"],["Arts & media in education","--r7"],["University & student roles","--r8"],["Tutoring","--r9"]];
 const RC=Object.fromEntries(ROLES);
-const AREAS=["Hull & East Riding","Across the Humber","York & North Yorkshire","West Yorkshire","South Yorkshire"];
+const AREAS=["Hull & East Riding","Leeds","Across the Humber","York & North Yorkshire","West Yorkshire","South Yorkshire"];
 const HOURS=[["Up to 20 hrs","ok"],["Part-time / flexible","ok"],["Hours: check","warn"],["Full-time","bad"]];
 const WATCH=[
  ["University of Hull campus jobs","https://www.hull.ac.uk/life-at-hull/careers-support/campus-jobs"],["Unitemps","https://www.unitemps.com/"],["Hull City Council jobs","https://www.hullcc.gov.uk/jobs/Index.aspx"],
@@ -142,7 +143,8 @@ const WATCH=[
  ["Tradewind","https://www.tradewindrecruitment.com/"],["Academics","https://www.academics.co.uk/"],["Hull College","https://www.hull-college.ac.uk/"],
  ["IntoUniversity","https://intouniversity.org/"],["CharityJob","https://www.charityjob.co.uk/"],["jobs.ac.uk","https://www.jobs.ac.uk/"]];
 const KEY_UI="srr-ui",KEY_ST="srr-status";
-const S={jobs:[],status:{},role:"",area:"",hours:"",q:"",sort:"match",view:"active"};
+const REACH=[["both","Hull or Leeds"],["Hull","From Hull"],["Leeds","From Leeds"]];
+const S={jobs:[],status:{},reach:"both",role:"",area:"",hours:"",q:"",sort:"match",view:"active"};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY_UI)||"{}"));S.q=""}catch(e){}
 try{S.status=JSON.parse(localStorage.getItem(KEY_ST)||"{}")}catch(e){}
 const $=id=>document.getElementById(id);
@@ -150,7 +152,7 @@ const today=new Date();today.setHours(0,0,0,0);
 const days=d=>d?Math.round((new Date(d+"T00:00:00")-today)/864e5):null;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const st=id=>S.status[id]||"";
-const save=()=>{try{localStorage.setItem(KEY_UI,JSON.stringify({role:S.role,area:S.area,hours:S.hours,sort:S.sort,view:S.view}));localStorage.setItem(KEY_ST,JSON.stringify(S.status))}catch(e){}};
+const save=()=>{try{localStorage.setItem(KEY_UI,JSON.stringify({reach:S.reach,role:S.role,area:S.area,hours:S.hours,sort:S.sort,view:S.view}));localStorage.setItem(KEY_ST,JSON.stringify(S.status))}catch(e){}};
 function matches(j,skip){
   const s=st(j.id);
   if(S.view==="active"&&(s==="hidden"||s==="applied"))return false;
@@ -158,16 +160,19 @@ function matches(j,skip){
   const d=days(j.deadline);if(d!==null&&d<0&&S.view!=="applied")return false;
   if(skip!=="role"&&S.role&&j.role!==S.role)return false;
   if(skip!=="area"&&S.area&&j.area!==S.area)return false;
+  if(skip!=="reach"&&S.reach&&!reachOK(j,S.reach))return false;
   if(skip!=="hours"&&S.hours&&j.hours!==S.hours)return false;
   if(S.q&&![j.title,j.org,j.location,j.note,j.role].join(" ").toLowerCase().includes(S.q))return false;
   return true;
 }
+function reachOK(j,k){const r=j.reach||[];return k==="both"?r.length>0:r.includes(k)}
 function pills(el,list,key,skip,colour){
   const cnt=v=>S.jobs.filter(j=>matches(j,skip)&&(!v||j[key]===v)).length;
   $(el).innerHTML=[["","All"],...list.map(x=>[x,x])].map(([v,n])=>`<button class="pill" data-k="${key}" data-v="${esc(v)}" aria-pressed="${S[skip]===v}" style="--pc:${v&&colour?colour(v):"var(--ink)"}">${v&&colour?'<span class="dot"></span>':""}${esc(n)}<small>${cnt(v)}</small></button>`).join("");
 }
 function render(){
   pills("fRole",ROLES.map(r=>r[0]),"role","role",v=>`var(${RC[v]})`);
+  $("fReach").innerHTML=[["","Anywhere"],...REACH].map(([v,n])=>`<button class="pill" data-k="reach" data-v="${v}" aria-pressed="${S.reach===v}" style="--pc:var(--ink)">${esc(n)}<small>${S.jobs.filter(j=>matches(j,"reach")&&(!v||reachOK(j,v))).length}</small></button>`).join("");
   pills("fArea",AREAS,"area","area");
   pills("fHours",HOURS.map(h=>h[0]),"hours","hours");
   document.querySelectorAll(".tray").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===S.view));
@@ -180,7 +185,7 @@ function render(){
   let rows=S.jobs.filter(j=>matches(j));
   const dl=(a,b)=>(days(a.deadline)??9999)-(days(b.deadline)??9999);
   rows.sort(S.sort==="new"?(a,b)=>(b.found||"").localeCompare(a.found||"")||(b.posted||"").localeCompare(a.posted||""):S.sort==="deadline"?dl:(a,b)=>(b.score||0)-(a.score||0)||dl(a,b));
-  $("rTitle").textContent=[S.role||"All roles",S.area,S.hours].filter(Boolean).join(" · ");
+  $("rTitle").textContent=[S.role||"All roles",S.reach?(REACH.find(r=>r[0]===S.reach)||[0,""])[1]+" without a car":"",S.area,S.hours].filter(Boolean).join(" · ");
   $("rCount").textContent=`${rows.length} ${rows.length===1?"job":"jobs"}`;
   $("grid").innerHTML=rows.length?rows.map(card).join(""):`<div class="empty"><b>Nothing on this frequency</b>${S.jobs.length?"Try another area or role, or reset the filters.":"No jobs loaded yet. The first crawl runs tomorrow morning."}</div>`;
 }
@@ -189,7 +194,7 @@ function card(j){
   if(d!==null){const dt=new Date(j.deadline+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"});due=d<0?"Closed":d===0?"Closes today":d===1?"Closes tomorrow":`${d} days · ${dt}`;cls=d<=7?"hot":d<=21?"warm":"cool"}
   const isNew=(days(j.found)??-99)>=-3;
   const hc=(HOURS.find(h=>h[0]===j.hours)||[0,""])[1];
-  const chips=[j.hours?`<span class="chip ${hc}">${esc(j.hours)}</span>`:"",...(j.flags||[]).map(f=>`<span class="chip ${/right to work|Level 3|Driving/.test(f)?"warn":""}">${esc(f)}</span>`)].join("");
+  const chips=[j.hours?`<span class="chip ${hc}">${esc(j.hours)}</span>`:"",...(j.flags||[]).map(f=>`<span class="chip ${/Driving/.test(f)?"bad":/right to work|Level 3/.test(f)?"warn":""}">${esc(f)}</span>`)].join("");
   const stamp=s==="applied"?"Applied":s==="saved"?"Saved":isNew?"New":"";
   return `<article class="card" style="--bc:var(${RC[j.role]||"--muted"})">${stamp?`<span class="sticker">${stamp}</span>`:""}
   <div class="top"><span class="due ${cls}">${esc(due)}</span><span class="role">${esc(j.role)}</span><span class="area">${esc(j.area)}</span></div>
@@ -210,7 +215,7 @@ document.addEventListener("click",e=>{const t=e.target.closest("button");if(!t)r
   if(t.dataset.set){const id=t.dataset.id,n=st(id)===t.dataset.set?"":t.dataset.set;if(n)S.status[id]=n;else delete S.status[id];save();render()}});
 $("q").addEventListener("input",e=>{S.q=e.target.value.toLowerCase().trim();render()});
 $("sort").addEventListener("change",e=>{S.sort=e.target.value;save();render()});
-$("reset").addEventListener("click",()=>{Object.assign(S,{role:"",area:"",hours:"",q:"",view:"active"});$("q").value="";save();render()});
+$("reset").addEventListener("click",()=>{Object.assign(S,{reach:"both",role:"",area:"",hours:"",q:"",view:"active"});$("q").value="";save();render()});
 $("watch").innerHTML=WATCH.map(([n,u])=>`<a class="pill" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("");
 render();
 (async()=>{try{const v="?v="+Date.now();const [jobs,meta]=await Promise.all([fetch("data/jobs.json"+v).then(r=>r.json()),fetch("data/meta.json"+v).then(r=>r.ok?r.json():{}).catch(()=>({}))]);

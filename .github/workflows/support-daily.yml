@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "47 5 * * *"   # every day at 05:47 UTC (05:47 UK in winter, 06:47 in summer)
   workflow_dispatch: {}
+  push:
+    branches: [support-radar]
+    paths: ["support/scripts/**"]
 permissions:
   contents: write
 concurrency:

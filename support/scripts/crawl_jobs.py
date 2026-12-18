@@ -100,13 +100,21 @@ AREAS = [
                           r"north east lincolnshire|dn(1[5-9]|20|3[1-9]|40))\b"),
     ("York & North Yorkshire", r"\b(york|yo\d{1,2}|scarborough|whitby|filey|malton|selby|harrogate|hg\d|ripon|knaresborough|"
                                r"northallerton|thirsk|skipton|richmond|north yorkshire|tadcaster)\b"),
-    ("West Yorkshire", r"\b(leeds|ls\d{1,2}|bradford|bd\d{1,2}|huddersfield|hd\d|halifax|hx\d|wakefield|wf\d{1,2}|dewsbury|"
+    ("Leeds", r"\b(leeds|ls\d{1,2})\b"),
+    ("West Yorkshire", r"\b(bradford|bd\d{1,2}|huddersfield|hd\d|halifax|hx\d|wakefield|wf\d{1,2}|dewsbury|"
                        r"batley|keighley|pontefract|castleford|morley|pudsey|west yorkshire|calderdale|kirklees)\b"),
     ("South Yorkshire", r"\b(sheffield|s\d{1,2}|rotherham|barnsley|doncaster|dn([1-9]|1[0-4])|south yorkshire|mexborough|wath)\b"),
 ]
-AREA_WEIGHT = {"Hull & East Riding": 4, "Across the Humber": 2, "York & North Yorkshire": 2,
+AREA_WEIGHT = {"Hull & East Riding": 4, "Leeds": 4, "Across the Humber": 2, "York & North Yorkshire": 2,
                "West Yorkshire": 1, "South Yorkshire": 1}
 
+# Places easy to reach without a car: city buses, or a direct train of under about 40 minutes.
+REACH = {
+    "Hull": r"\b(hull|kingston[- ]upon[- ]hull|hu([1-9]|10|13|16|17)|cottingham|hessle|anlaby|willerby|beverley|brough|"
+            r"gilberdyke|howden|goole|selby|driffield|bridlington)\b",
+    "Leeds": r"\b(leeds|ls([1-9]|1[0-9]|2[0678])|horsforth|pudsey|morley|garforth|bradford|shipley|bingley|keighley|wakefield|"
+             r"dewsbury|batley|huddersfield|halifax|castleford|pontefract|harrogate|york)\b",
+}
 PART = re.compile(r"\b(part[- ]time|casual|term[- ]time|zero[- ]hours?|ad[- ]hoc|as and when|bank (staff|worker)|relief|"
                   r"flexible hours|sessional|hourly paid|weekends?|evenings?|saturday|holiday (club|scheme)|"
                   r"supply|day[- ]to[- ]day|temporary)\b", re.I)
@@ -161,7 +169,8 @@ def classify(job):
         flags.append("Level 3 qualification asked")
     if re.search(r"\b(supply|agency)\b", blob, re.I) or re.search(r"recruit|personnel|staffing|tradewind|academics|teachingpersonnel|prospero|randstad|vision for education|reeson|engage|hays|aspire|aquinas|qualiteach|tes\b", job.get("org", ""), re.I):
         flags.append("Agency")
-    job.update(role=role, area=area, hours=hours, flags=flags)
+    reach = [k for k, rx in REACH.items() if re.search(rx, loc + " " + title, re.I)]
+    job.update(role=role, area=area, hours=hours, flags=flags, reach=reach)
     days_old = 0
     try:
         days_old = (TODAY - datetime.date.fromisoformat(job.get("posted") or TODAY.isoformat())).days
@@ -169,7 +178,7 @@ def classify(job):
         pass
     job["score"] = (ROLE_WEIGHT.get(role, 1) + AREA_WEIGHT.get(area, 0)
                     + {"Up to 20 hrs": 3, "Part-time / flexible": 2, "Hours: check": 1, "Full-time": 0}[hours]
-                    - (1 if "Driving licence or car" in flags else 0) + (1 if days_old <= 3 else 0))
+                    + (2 if reach else 0) - (3 if "Driving licence or car" in flags else 0) + (1 if days_old <= 3 else 0))
     return job
 
 
