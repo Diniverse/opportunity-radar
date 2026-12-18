@@ -1,0 +1,111 @@
+Source: tv
+  TV top-level keys: ['info', 'openapi', 'data', 'links', 'meta'] links: {'self': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=1', 'first': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=1', 'last': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=76', 'prev': None, 'next': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=2'} meta: {'totalPages': 76, 'count': 7508}
+  TV categories seen: {'teacher': 2060, 'teaching_assistant': 1750, 'other_support': 958, 'administration_hr_data_and_finance': 741, 'catering_cleaning_and_site_management': 652, 'pastoral_health_and_welfare': 408, 'education_support': 163, 'headteacher': 145, 'other_leadership': 125, 'assistant_headteacher': 79, 'higher_level_teaching_assistant': 77, 'head_of_department_or_curriculum': 66, 'deputy_headteacher': 62, 'it_support': 58, 'student_support_learning_and_progress': 47, 'sendco': 44, 'leadership_and_management': 27, 'head_of_year_or_phase': 23, 'business_support_administration_and_corporate_services': 20, 'apprenticeships_and_commercial_services': 7, 'marketing_and_communications': 3}
+  Teaching Vacancies: 545 Yorkshire support roles from 77 pages
+Source: faj
+  retry https://findajob.dwp.gov.uk/search?q=teaching+assistant&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'teaching assistant' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=cover+supervisor&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'cover supervisor' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=learning+support&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'learning support' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=SEN&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'SEN' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=SEMH&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'SEMH' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=special+needs&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'special needs' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=invigilator&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'invigilator' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=learning+mentor&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'learning mentor' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=pastoral&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'pastoral' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=behaviour&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'behaviour' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=youth+worker&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'youth worker' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=tutor&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'tutor' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=activity+leader&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'activity leader' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=student+ambassador&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'student ambassador' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=children+support+worker&w=Hull&d=30&pp=50&sb=date&sd= (HTTP Error 503: Service Unavailable)
+  Find a Job 'children support worker' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=school&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'school' near Hull failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=teaching+assistant&w=York&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'teaching assistant' near York failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=cover+supervisor&w=York&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'cover supervisor' near York failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=SEMH&w=York&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'SEMH' near York failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=invigilator&w=York&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'invigilator' near York failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=youth+worker&w=York&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'youth worker' near York failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=teaching+assistant&w=Leeds&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'teaching assistant' near Leeds failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=cover+supervisor&w=Leeds&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'cover supervisor' near Leeds failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=SEMH&w=Leeds&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'SEMH' near Leeds failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=invigilator&w=Leeds&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'invigilator' near Leeds failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=youth+worker&w=Leeds&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'youth worker' near Leeds failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=teaching+assistant&w=Sheffield&d=10&pp=50&sb=date&sd= (HTTP Error 503: Service Unavailable)
+  Find a Job 'teaching assistant' near Sheffield failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=cover+supervisor&w=Sheffield&d=10&pp=50&sb=date&sd=do (HTTP Error 503: Service Unavailable)
+  Find a Job 'cover supervisor' near Sheffield failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=SEMH&w=Sheffield&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'SEMH' near Sheffield failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=invigilator&w=Sheffield&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'invigilator' near Sheffield failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=youth+worker&w=Sheffield&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'youth worker' near Sheffield failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=teaching+assistant&w=Doncaster&d=10&pp=50&sb=date&sd= (HTTP Error 503: Service Unavailable)
+  Find a Job 'teaching assistant' near Doncaster failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=cover+supervisor&w=Doncaster&d=10&pp=50&sb=date&sd=do (HTTP Error 503: Service Unavailable)
+  Find a Job 'cover supervisor' near Doncaster failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=SEMH&w=Doncaster&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'SEMH' near Doncaster failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=invigilator&w=Doncaster&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'invigilator' near Doncaster failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=youth+worker&w=Doncaster&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'youth worker' near Doncaster failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=teaching+assistant&w=Scunthorpe&d=10&pp=50&sb=date&sd (HTTP Error 503: Service Unavailable)
+  Find a Job 'teaching assistant' near Scunthorpe failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=cover+supervisor&w=Scunthorpe&d=10&pp=50&sb=date&sd=d (HTTP Error 503: Service Unavailable)
+  Find a Job 'cover supervisor' near Scunthorpe failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=SEMH&w=Scunthorpe&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'SEMH' near Scunthorpe failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=invigilator&w=Scunthorpe&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'invigilator' near Scunthorpe failed: HTTP Error 503: Service Unavailable
+  retry https://findajob.dwp.gov.uk/search?q=youth+worker&w=Scunthorpe&d=10&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
+  Find a Job 'youth worker' near Scunthorpe failed: HTTP Error 503: Service Unavailable
+  Find a Job: 0 listings from 41 searches, 0 detail pages read
+Source: adzuna
+  Adzuna: skipped (no ADZUNA_APP_ID / ADZUNA_APP_KEY secret)
+Source: reed
+  Reed: skipped (no REED_API_KEY secret)
+
+Kept 348 jobs (348 new today). Raw per source: {'tv': 545, 'faj': 0, 'adzuna': 0, 'reed': 0}
+By role: {'Teaching assistant': 177, 'Youth & community': 13, 'Cover supervisor': 23, 'SEND & SEMH': 63, 'Mentoring & pastoral': 50, 'Exams & invigilation': 16, 'Tutoring': 3, 'Arts & media in education': 2, 'University & student roles': 1}
+By area: {'Hull & East Riding': 36, 'Across the Humber': 28, 'York & North Yorkshire': 51, 'South Yorkshire': 90, 'West Yorkshire': 143}
+  [12] Advanced Teaching Assistant | Liberty Academy | Hull | Up to 20 hrs | closes 2027-01-03 | Teaching Vacancies
+  [12] Teaching Assistant Level 3 - ELSA | Bricknell Primary School | Hull | Up to 20 hrs | closes 2027-01-10 | Teaching Vacancies
+  [11] Achievement Support Assistant | East Park Primary School | Hull | Up to 20 hrs | closes 2027-01-04 | Teaching Vacancies
+  [11] Breakfast Club Supervisory Assistant | Woodland Primary School | Kingston-upon-Hull | Up to 20 hrs | closes 2027-01-04 | Teaching Vacancies
+  [11] EYFS Achievement Support Assistant | Neasden Primary School | Hull | Part-time / flexible | closes 2027-01-04 | Teaching Vacancies
+  [11] Teaching Assistant Level 1 (8150) | Estcourt Primary Academy | Hull | Part-time / flexible | closes 2027-01-04 | Teaching Vacancies
+  [11] Learning Support Assistant | Cottingham High School | Cottingham | Part-time / flexible | closes 2027-01-18 | Teaching Vacancies
+  [10] Cover Supervisor (7855) | Hull Trinity House Academy | Hull | Part-time / flexible | closes 2027-01-03 | Teaching Vacancies
+  [10] SEN Support Officer (7969) | Mersey Primary Academy | Hull | Part-time / flexible | closes 2027-01-03 | Teaching Vacancies
+  [10] Teaching Assistant Level 2 (EYFS) (7913) | Craven Primary Academy | Hull | Part-time / flexible | closes 2027-01-03 | Teaching Vacancies
+  [10] Teaching Assistant Level 2 SEND | Bricknell Primary School | Hull | Part-time / flexible | closes 2027-01-03 | Teaching Vacancies
+  [10] Child Supervisory Support Officer | East Park Primary School | Hull | Up to 20 hrs | closes 2027-01-06 | Teaching Vacancies
+  [10] After School Club Assistant Level 2 | Bricknell Primary School | Hull | Part-time / flexible | closes 2027-01-10 | Teaching Vacancies
+  [9] Higher Level Teaching Assistant | Aspire Academy | Kingston-upon-Hull | Full-time | closes 2026-12-31 | Teaching Vacancies
+  [9] Teaching Assistant Level 2 (8096) | Meridian Academy | Grimsby | Part-time / flexible | closes 2027-01-03 | Teaching Vacancies
