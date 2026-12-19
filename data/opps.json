@@ -735,6 +735,31 @@
   "entryLevel": true
  },
  {
+  "id": "ajom-finding-afrotopia-special-issue-2027",
+  "title": "Africa Journal of Management special issue: Finding Afrotopia in Times of Technological Transformation",
+  "org": "Africa Journal of Management (Africa Academy of Management / Taylor & Francis)",
+  "location": "Online, Nigeria",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://think.taylorandfrancis.com/special_issues/finding-afrotopia-times-technological-transformation-toward-pluriversal-african-future-making/",
+  "source": "Taylor & Francis; Academy of Management community posts",
+  "deadline": "2027-11-01",
+  "deadlineNote": "Deadline taken from the AOM community posts; the T&F page left it blank, so confirm",
+  "fields": [
+   "Afrofuturism",
+   "African futures",
+   "technology",
+   "research",
+   "writing"
+  ],
+  "found": "2026-12-19",
+  "entryLevel": true
+ },
+ {
   "id": "akbank-short-film-festival-2027-international",
   "title": "23rd Akbank Short Film Festival: International Competition (submissions)",
   "org": "Akbank Sanat",
@@ -2738,6 +2763,33 @@
   ],
   "found": "2026-11-30",
   "pay": "£15,000–£20,000 per partnership + access costs",
+  "entryLevel": true
+ },
+ {
+  "id": "british-council-villa-karo-design-for-climate-2027",
+  "title": "Design for Climate 2027: British Council x Villa Karo designer residency",
+  "org": "British Council / Villa Karo",
+  "location": "Grand-Popo, Benin",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility",
+   "Black & Global Majority"
+  ],
+  "url": "https://arts.britishcouncil.org/node/283",
+  "source": "British Council Arts; On the Move",
+  "deadline": "2027-01-04",
+  "deadlineNote": "Applications 7 Dec 2026 to 4 Jan 2027 via apply.villakaro.org; residency 16 Aug to 10 Oct 2027",
+  "fields": [
+   "design",
+   "climate",
+   "ecology",
+   "residency",
+   "West Africa"
+  ],
+  "found": "2026-12-19",
+  "pay": "Travel, accommodation and stipend (2026 terms: £1,000)",
   "entryLevel": true
  },
  {
@@ -8062,10 +8114,10 @@
   "focus": [
    "Mobility"
   ],
-  "url": "https://hausmedienkunst.de/en/about-us/grants/",
+  "url": "https://www.e-flux.com/announcements/6785727/foundation-of-lower-saxony-grant-for-media-art",
   "source": "Haus für Medienkunst grants page; e-flux and noemalab listings of past rounds",
-  "deadline": "",
-  "deadlineNote": "Application window December 2026 to February 2027. The exact closing day is not yet published; past rounds closed in late February (26 Feb 2026, 27 Feb 2025), CET, which is 1 hour ahead of UK time.",
+  "deadline": "2027-02-27",
+  "deadlineNote": "Window 19 Dec 2026 to 27 Feb 2027, 23:59 CET (22:59 UK). One listing says 25 Feb, so confirm on the live call.",
   "fields": [
    "media art",
    "moving image",
@@ -12145,6 +12197,31 @@
   "entryLevel": true,
   "sector": "Public sector",
   "sponsorship": "check"
+ },
+ {
+  "id": "midlands-graduate-school-esrc-dtp-2027",
+  "title": "ESRC Midlands Graduate School DTP PhD studentships, October 2027 entry",
+  "org": "Midlands Graduate School DTP (Warwick, Nottingham, Birmingham, Leicester, Loughborough and partners)",
+  "location": "Coventry, United Kingdom",
+  "region": "Midlands",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships",
+  "source": "jobs.ac.uk; Midlands Graduate School DTP",
+  "deadline": "2027-01-12",
+  "deadlineNote": "12:00 GMT",
+  "fields": [
+   "PhD",
+   "social science",
+   "digital society",
+   "research",
+   "media"
+  ],
+  "found": "2026-12-19",
+  "pay": "UKRI stipend plus fees",
+  "entryLevel": true
  },
  {
   "id": "mientras-tanto-cine-9-2027",
