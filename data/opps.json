@@ -3136,6 +3136,30 @@
   "entryLevel": true
  },
  {
+  "id": "calverley-old-hall-creative-workshop-facilitator",
+  "title": "Freelance Creative Workshop Facilitator, Calverley Old Hall (expression of interest)",
+  "org": "Landmark Trust",
+  "location": "Calverley, Leeds, UK",
+  "region": "Yorkshire",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.landmarktrust.org.uk/globalassets/3.-images-and-documents-to-keep/job-descriptions/freelance-creative-workshop-facilitator-brief-at-calverley-old-hall.pdf",
+  "source": "Landmark Trust brief (via web search)",
+  "deadline": "",
+  "deadlineNote": "rolling expression of interest (no deadline stated)",
+  "fields": [
+   "workshops",
+   "facilitation",
+   "heritage",
+   "community arts"
+  ],
+  "found": "2026-12-20",
+  "pay": "fixed workshop fee plus materials",
+  "entryLevel": true,
+  "sponsorship": "check"
+ },
+ {
   "id": "cambridge-cdh-colombo-ra-2027",
   "title": "Research Assistant/Associate (fixed term), 'Colombo: Layered Histories in the Global South City'",
   "org": "Cambridge Digital Humanities, University of Cambridge",
@@ -10134,6 +10158,31 @@
    "Storytelling"
   ],
   "found": "2026-12-03",
+  "entryLevel": true
+ },
+ {
+  "id": "joyland-free-submissions-black-writers",
+  "title": "Joyland Magazine: free submissions for Black writers (paid fiction)",
+  "org": "Joyland Magazine",
+  "location": "Online, International",
+  "region": "Remote",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://joylandmagazine.submittable.com/submit/168016/free-submissions-for-black-writers",
+  "source": "Joyland Submittable and site (via web search)",
+  "deadline": "",
+  "deadlineNote": "rolling; response usually 12-16 weeks",
+  "fields": [
+   "writing",
+   "fiction",
+   "short stories",
+   "magazine"
+  ],
+  "found": "2026-12-20",
+  "pay": "$200-$350 per story (check current rate)",
   "entryLevel": true
  },
  {
@@ -17404,6 +17453,30 @@
   "pay": "£39,560–£45,641"
  },
  {
+  "id": "sound-and-music-essentials-fund-round-5",
+  "title": "Sound and Music Essentials Fund, Round Five (£250-£450 grants)",
+  "org": "Sound and Music",
+  "location": "London, UK",
+  "region": "UK-wide",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://soundandmusic.org/programmes/essentials-fund",
+  "source": "Sound and Music and Youth Music listings (via web search)",
+  "deadline": "2027-01-10",
+  "deadlineNote": "registration window reported as 14 Dec 2026 to 10 Jan 2027; confirm",
+  "fields": [
+   "sound",
+   "music",
+   "noise",
+   "composition",
+   "equipment"
+  ],
+  "found": "2026-12-20",
+  "pay": "£250-£450",
+  "entryLevel": true
+ },
+ {
   "id": "sound-city-2027-apply-to-play",
   "title": "Sound City 2027: Apply to Play",
   "org": "Sound City",
@@ -19139,6 +19212,31 @@
   ],
   "found": "2026-12-05",
   "pay": "Up to NTD 30,000/month living subsidy + accommodation + studio",
+  "entryLevel": true
+ },
+ {
+  "id": "tudelft-xr-inclusive-av-interaction-phd-2027",
+  "title": "PhD Position: eXtended Reality for Inclusive Automated Vehicle Interaction",
+  "org": "TU Delft, Mobility in eXtended Reality Lab",
+  "location": "Delft, Netherlands",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://www.academictransfer.com/en/jobs/366616/phd-position-extended-reality-for-inclusive-automated-vehicle-interaction/",
+  "source": "AcademicTransfer and TU Delft careers (via web search)",
+  "deadline": "2027-01-17",
+  "deadlineNote": "17 January 2027 per one listing (CET = UK +1h); confirm on the live advert",
+  "fields": [
+   "XR",
+   "virtual reality",
+   "Unity",
+   "HCI",
+   "accessibility"
+  ],
+  "found": "2026-12-20",
+  "pay": "Dutch PhD salary scale (salaried employment)",
   "entryLevel": true
  },
  {
