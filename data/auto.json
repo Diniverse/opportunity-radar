@@ -1,5 +1,30 @@
 [
  {
+  "id": "auto-b1d364d17ff4",
+  "title": "Erasmus Mundus and European Joint Master’s Opportunities 2027: Applications Open for FIPDes and BIOCEB Programmes",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://opportunitiesforyouth.org/2026/12/20/erasmus-mundus-and-european-joint-masters-opportunities-2027-applications-open-for-fipdes-and-bioceb-programmes/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "Students seeking international higher education opportunities in Europe can explore two specialised European joint master's programmes currently accepting applications for their upcoming 2027 academic intake. The FIPDes (Food Innovation and Product Design) and BIOCEB programmes offer opportunities for prospective appli…",
+  "deadline": "2027-01-25",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "climate",
+   "residency",
+   "auto-found"
+  ],
+  "found": "2026-12-20",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
   "id": "auto-be9b69dde7c3",
   "title": "Emerson Collective Summer Internship Programme 2027: Earn $25 Per Hour Working on Education, Climate, Health, Social Impact and More",
   "org": "Opportunities for Youth",
@@ -337,29 +362,6 @@
   "auto": true
  },
  {
-  "id": "auto-2cc2ba287c9a",
-  "title": "Columbia University Human Rights Essay Contest 2027: Win Up to $700 for Outstanding Undergraduate and Graduate Research Papers",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Commission / prize",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/18/columbia-university-human-rights-essay-contest-2027-win-up-to-700-for-outstanding-undergraduate-and-graduate-research-papers/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "Are you a student at Columbia University with a passion for human rights, academic research, critical thinking, and addressing some of the world's most important social and political issues? The Institute for the Study of Human Rights (ISHR) at Columbia University invites eligible undergraduate and graduate students to…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "writing",
-   "research",
-   "auto-found"
-  ],
-  "found": "2026-12-18",
-  "entryLevel": true,
-  "auto": true
- },
- {
   "id": "auto-9bdda354ba79",
   "title": "The Ford Family Foundation Visual Arts Funding 2026–2027: Grants, Fellowships and Artist Support Opportunities Worth Up to $50,000 in Oregon, USA",
   "org": "Opportunities for Youth",
@@ -379,6 +381,29 @@
   "fields": [
    "climate",
    "residency",
+   "auto-found"
+  ],
+  "found": "2026-12-18",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-2cc2ba287c9a",
+  "title": "Columbia University Human Rights Essay Contest 2027: Win Up to $700 for Outstanding Undergraduate and Graduate Research Papers",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://opportunitiesforyouth.org/2026/12/18/columbia-university-human-rights-essay-contest-2027-win-up-to-700-for-outstanding-undergraduate-and-graduate-research-papers/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "Are you a student at Columbia University with a passion for human rights, academic research, critical thinking, and addressing some of the world's most important social and political issues? The Institute for the Study of Human Rights (ISHR) at Columbia University invites eligible undergraduate and graduate students to…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "writing",
+   "research",
    "auto-found"
   ],
   "found": "2026-12-18",
@@ -2550,28 +2575,6 @@
   "deadline": "",
   "deadlineNote": "Auto-found: open the listing to check the deadline, eligibility and that it's free",
   "fields": [
-   "auto-found"
-  ],
-  "found": "2026-11-20",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-0db3e6fce15c",
-  "title": "Hello world!",
-  "org": "After School Africa",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Art & open calls",
-  "focus": [],
-  "url": "https://www.afterschoolafrica.com/2026/11/20/hello-world/",
-  "source": "After School Africa (auto)",
-  "note": "Welcome to WordPress. This is your first post. Edit or delete it, then start writing!",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "writing",
    "auto-found"
   ],
   "found": "2026-11-20",
