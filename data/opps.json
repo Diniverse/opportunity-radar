@@ -640,6 +640,32 @@
   "entryLevel": true
  },
  {
+  "id": "agbowo-2027-submissions-watch",
+  "title": "Agbowó Magazine 2027 Submissions (watch)",
+  "org": "Agbowó",
+  "location": "Ibadan, Nigeria",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Black & Global Majority",
+   "Photography & visual arts"
+  ],
+  "url": "https://agbowo.org/submissions/",
+  "source": "agbowo.org submissions page; Chillsubs; Jaylit (2025 call)",
+  "deadline": "",
+  "deadlineNote": "watch: previous window 6 Apr-31 May; 2027 dates not yet announced",
+  "fields": [
+   "magazine",
+   "Nigeria",
+   "poetry",
+   "essays",
+   "visual art"
+  ],
+  "found": "2026-12-21",
+  "entryLevel": true
+ },
+ {
   "id": "agora-xr-lab-2027",
   "title": "AGORA XR Lab 2027",
   "org": "Thessaloniki International Documentary Festival",
@@ -661,6 +687,28 @@
   ],
   "found": "2026-11-17",
   "pay": "Accommodation + partial travel",
+  "entryLevel": true
+ },
+ {
+  "id": "ai-creativity-edited-collection-curtin-2027",
+  "title": "Call for chapters: 'AI and Creativity: Authorship, Identity and Practice in AI-Mediated Creative Work'",
+  "org": "Curtin University editors (Sonia Tascon, Kara-Jane Lombard, Janey Umback)",
+  "location": "Perth, Australia",
+  "region": "Remote",
+  "type": "Research / academic",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://call-for-papers.sas.upenn.edu/node/109983",
+  "source": "UPenn CFP aggregator",
+  "deadline": "2027-02-01",
+  "deadlineNote": "Abstracts 1 Feb 2027 (Australian time, so submit on 31 Jan UK time to be safe); first drafts due 1 Jul 2027",
+  "fields": [
+   "AI",
+   "creativity",
+   "book chapter",
+   "authorship"
+  ],
+  "found": "2026-12-21",
   "entryLevel": true
  },
  {
@@ -2818,6 +2866,28 @@
   "entryLevel": true
  },
  {
+  "id": "british-museum-editorial-assistant-2027",
+  "title": "Editorial Assistant (24-month fixed term), British Museum",
+  "org": "British Museum",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.nationalmuseums.org.uk/jobs/search/?page=1&search_in=both&searchtext=museum&searchtype=phrase&sortby=expires&sortorder=desc",
+  "source": "National Museum Directors' Council jobs board (posted 18/12/2026); also on Indeed/Glassdoor",
+  "deadline": "2027-01-08",
+  "deadlineNote": "Friday 8 January 2027 (UK time)",
+  "fields": [
+   "museums",
+   "publishing",
+   "editorial"
+  ],
+  "found": "2026-12-21",
+  "pay": "c. £31,675 a year",
+  "entryLevel": true
+ },
+ {
   "id": "british-science-festival-2027-open-call",
   "title": "British Science Festival 2027 (Manchester): Open Call for events, performances and installations",
   "org": "British Science Association with the University of Manchester, Manchester Metropolitan University and the University of Salford",
@@ -4341,6 +4411,28 @@
   "cost": "Application fee applies (amount not on funding page)"
  },
  {
+  "id": "conductr-creative-technologist-manchester",
+  "title": "Creative Technologist (Art and Media team)",
+  "org": "CONDUCTR",
+  "location": "Manchester, UK",
+  "region": "North West",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.jobbird.com/uk/job/24876653-creative-technologist",
+  "source": "JobBird listing via web search",
+  "deadline": "",
+  "deadlineNote": "rolling (no closing date shown)",
+  "fields": [
+   "creative technology",
+   "Unity",
+   "TouchDesigner",
+   "real-time"
+  ],
+  "found": "2026-12-21",
+  "entryLevel": false
+ },
+ {
   "id": "connections-through-culture-2027-watch",
   "title": "British Council Connections Through Culture grants, next round, watch",
   "org": "British Council Arts",
@@ -4390,6 +4482,31 @@
   ],
   "found": "2026-11-27",
   "pay": "€200 per visual essay or reportage; €100 op-ed; €50 artistic feature",
+  "entryLevel": true
+ },
+ {
+  "id": "copernicus-master-digital-earth-emjm-2027",
+  "title": "Copernicus Master in Digital Earth: Erasmus Mundus scholarships (2027 intake)",
+  "org": "Copernicus Master in Digital Earth consortium (Univ. Salzburg, Univ. South Brittany, Palacký Univ. Olomouc)",
+  "location": "Salzburg, Austria",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://master-cde.eu/call-open-emjm/",
+  "source": "master-cde.eu call page + ScholarshipSpace via web search",
+  "deadline": "2027-01-22",
+  "deadlineNote": "23:59 CET (22:59 UK)",
+  "fields": [
+   "earth observation",
+   "geoinformatics",
+   "scholarship",
+   "Erasmus Mundus"
+  ],
+  "found": "2026-12-21",
+  "pay": "Erasmus Mundus scholarship (fees, living, travel)",
   "entryLevel": true
  },
  {
@@ -6666,6 +6783,30 @@
   "entryLevel": true,
   "sector": "Media & culture",
   "sponsorship": "check"
+ },
+ {
+  "id": "fafnir-nordic-sf-journal-1-2027",
+  "title": "Fafnir: Nordic Journal of Science Fiction and Fantasy Research, call for papers issue 1/2027",
+  "org": "Finnish Society for Science Fiction and Fantasy Research (Finfar)",
+  "location": "Helsinki, Finland",
+  "region": "Remote",
+  "type": "Research / academic",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://fafnir.journal.fi/article/view/186191",
+  "source": "Fafnir journal site (journal.fi)",
+  "deadline": "",
+  "deadlineNote": "Check the call page. The previous issue (1/2026) closed on 31 Dec 2025, so this one probably closes around 31 Dec 2026, which is very soon.",
+  "fields": [
+   "science fiction",
+   "Afrofuturism",
+   "Nordic",
+   "journal"
+  ],
+  "found": "2026-12-21",
+  "entryLevel": true
  },
  {
   "id": "fca-ddat-graduate-programme-2027",
@@ -10606,6 +10747,31 @@
   "entryLevel": true
  },
  {
+  "id": "kurzfilm-hamburg-triple-axel-pop-2027",
+  "title": "Kurzfilm Festival Hamburg 2027: Triple Axel competition (3-minute films, theme 'POP')",
+  "org": "Kurzfilm Festival Hamburg (Hamburg International Short Film Festival)",
+  "location": "Hamburg, Germany",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://festival.shortfilm.com/en/submissions",
+  "source": "Festival submissions page and FilmFreeway listing (filmfreeway.com/KurzfilmFestivalHamburg)",
+  "deadline": "2027-01-31",
+  "deadlineNote": "31 Jan 2027 (CET; UK time is one hour earlier)",
+  "fields": [
+   "moving image",
+   "short film",
+   "experimental video",
+   "festival"
+  ],
+  "found": "2026-12-21",
+  "pay": "EUR 1,000 audience award (Triple Axel)",
+  "entryLevel": true
+ },
+ {
   "id": "l-air-himeji-2027",
   "title": "L-AIR Himeji Artist-in-Residence 2027",
   "org": "L-AIR (Takagi, Himeji)",
@@ -10655,6 +10821,28 @@
   ],
   "found": "2026-12-04",
   "pay": "Salaried fellowship (approx. €35k+/yr gross on previous calls)",
+  "entryLevel": true
+ },
+ {
+  "id": "lacma-art-tech-lab-grants-next-watch",
+  "title": "LACMA Art + Technology Lab Grants, next call (watch)",
+  "org": "Los Angeles County Museum of Art",
+  "location": "Los Angeles, USA",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.lacma.org/art/lab/grants",
+  "source": "LACMA grants page via web search",
+  "deadline": "",
+  "deadlineNote": "watch: next round not yet announced (2026 call closed 22 Apr 2026)",
+  "fields": [
+   "art and technology",
+   "XR",
+   "AI",
+   "grant"
+  ],
+  "found": "2026-12-21",
   "entryLevel": true
  },
  {
@@ -11562,6 +11750,31 @@
   "sponsorship": "check"
  },
  {
+  "id": "lolwe-2027-submissions-watch",
+  "title": "Lolwe Magazine 2027 Open Submissions: visual art, hybrid, orature, translation (watch)",
+  "org": "Lolwe",
+  "location": "Nairobi, Kenya",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Black & Global Majority",
+   "Photography & visual arts"
+  ],
+  "url": "https://lolwe.submittable.com/submit",
+  "source": "Lolwe Submittable; NYC Playwrights listing (May 2026 window)",
+  "deadline": "",
+  "deadlineNote": "watch: annual window expected around May 2027",
+  "fields": [
+   "magazine",
+   "visual art",
+   "hybrid writing",
+   "Black diaspora"
+  ],
+  "found": "2026-12-21",
+  "entryLevel": true
+ },
+ {
   "id": "londonmet-al-computing-digital-media-2026",
   "title": "Associate Lecturers in Computing and Digital Media",
   "org": "London Metropolitan University (School of Computing and Digital Media)",
@@ -11584,6 +11797,30 @@
   "entryLevel": true,
   "sector": "Public sector",
   "sponsorship": "check"
+ },
+ {
+  "id": "lse-ai-and-society-phd-2027",
+  "title": "AI and Society PhD Studentships (September 2027 entry)",
+  "org": "London School of Economics (Data Science Institute)",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://www.lse.ac.uk/dsi/study/ai-and-society-phd-studentships",
+  "source": "LSE DSI page + jobs.ac.uk listing (DTL974) via web search",
+  "deadline": "2027-01-13",
+  "deadlineNote": "UK time; main LSE funding deadline (some departments earlier)",
+  "fields": [
+   "AI",
+   "society",
+   "digital media",
+   "data science"
+  ],
+  "found": "2026-12-21",
+  "pay": "Full fees + stipend",
+  "entryLevel": true
  },
  {
   "id": "luton-sixth-form-marketing-services-2026",
@@ -14029,6 +14266,30 @@
   "entryLevel": false
  },
  {
+  "id": "olh-restorying-archive-storytelling-2027",
+  "title": "Open Library of Humanities special collection: 'Restor(y)ing the Archive: Explorations of Storytelling as a Critical Praxis'",
+  "org": "Open Library of Humanities Journal (eds. Kamila Krakowska Rodrigues, Bram Ieven, Sanne Rotmeijer, Bareez Majid)",
+  "location": "London, UK",
+  "region": "Remote",
+  "type": "Research / academic",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.openlibhums.org/news/tag/CFP",
+  "source": "Open Library of Humanities CFP news",
+  "deadline": "2027-02-28",
+  "deadlineNote": "Final submissions 28 Feb 2027 (via OLH portal)",
+  "fields": [
+   "archives",
+   "storytelling",
+   "decolonial",
+   "open access"
+  ],
+  "found": "2026-12-21",
+  "entryLevel": true
+ },
+ {
   "id": "onassis-air-2027-28-watch",
   "title": "Onassis AiR residencies and fellowships 2027/28, Athens (watch)",
   "org": "Onassis Foundation",
@@ -14419,6 +14680,28 @@
   "entryLevel": true,
   "sector": "Heritage, museums & 3D capture",
   "sponsorship": "check"
+ },
+ {
+  "id": "oxford-engineering-digital-comms-officer-190424",
+  "title": "Digital Communications Officer, Engineering Science and Materials (Grade 6)",
+  "org": "University of Oxford, Department of Engineering Science",
+  "location": "Oxford, UK",
+  "region": "South East",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://eng.ox.ac.uk/jobs/job-detail?vacancyID=190424",
+  "source": "eng.ox.ac.uk job detail; University of Oxford job search",
+  "deadline": "2027-01-08",
+  "deadlineNote": "12 noon UK time, Friday 8 January 2027",
+  "fields": [
+   "communications",
+   "digital content",
+   "higher education"
+  ],
+  "found": "2026-12-21",
+  "pay": "£36,360–£42,434 a year",
+  "entryLevel": false
  },
  {
   "id": "oxford-intelligent-earth-cdt-2027",
@@ -15449,6 +15732,57 @@
   "sponsorship": "check"
  },
  {
+  "id": "pulitzer-global-reporting-grants",
+  "title": "Pulitzer Center Global Reporting Grants (rolling)",
+  "org": "Pulitzer Center",
+  "location": "Washington, USA",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://pulitzercenter.org/reporting-grants",
+  "source": "Pulitzer Center reporting grants page; Music in Africa listing",
+  "deadline": "",
+  "deadlineNote": "rolling, no deadline",
+  "fields": [
+   "journalism",
+   "documentary",
+   "photography",
+   "writing"
+  ],
+  "found": "2026-12-21",
+  "pay": "reporting costs, most international awards $5,000-10,000",
+  "entryLevel": true
+ },
+ {
+  "id": "pulitzer-ocean-fisheries-reporting-grants",
+  "title": "Pulitzer Center Ocean and Fisheries Reporting Grants",
+  "org": "Pulitzer Center",
+  "location": "Washington, USA",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ocean-and-fisheries-reporting",
+  "source": "Pulitzer Center; IJNet (worldwide); GFMD listing (ongoing)",
+  "deadline": "",
+  "deadlineNote": "rolling (one aggregator lists 31 Dec 2026, but Pulitzer and GFMD say rolling)",
+  "fields": [
+   "ocean",
+   "journalism",
+   "photography",
+   "coast",
+   "reporting"
+  ],
+  "found": "2026-12-21",
+  "pay": "reporting costs (typically $5,000-10,000 for Pulitzer international grants)",
+  "entryLevel": true
+ },
+ {
   "id": "pwc-xr-developer",
   "title": "XR Developer",
   "org": "PwC UK",
@@ -16422,6 +16756,31 @@
   ],
   "found": "2026-11-28",
   "pay": "₦1,000,000 Grand Prize + staging; ₦200,000 runner-up",
+  "entryLevel": true
+ },
+ {
+  "id": "sacatar-open-call-2028-watch",
+  "title": "Instituto Sacatar Residency Open Call (next call July 2027, watch)",
+  "org": "Instituto Sacatar",
+  "location": "Itaparica, Bahia, Brazil",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility",
+   "Black & Global Majority"
+  ],
+  "url": "https://sacatar.org/en/fellowships/",
+  "source": "sacatar.org fellowships page; Amplify Arts",
+  "deadline": "",
+  "deadlineNote": "watch: next open call expected July 2027 (2027 call closed 28 Aug 2026)",
+  "fields": [
+   "residency",
+   "Brazil",
+   "Afro-diaspora",
+   "interdisciplinary"
+  ],
+  "found": "2026-12-21",
   "entryLevel": true
  },
  {
@@ -21172,6 +21531,28 @@
   "entryLevel": true
  },
  {
+  "id": "wekeo-hackathon-2027",
+  "title": "WEkEO Hackathon 2027 (Copernicus data: land, rivers and ocean)",
+  "org": "WEkEO (Copernicus DIAS: EUMETSAT, ECMWF, Mercator Ocean, EEA)",
+  "location": "Darmstadt, Germany",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://events.wekeo.eu/wekeo-hackathon-2027",
+  "source": "Web search (events.wekeo.eu)",
+  "deadline": "",
+  "deadlineNote": "Event 11-13 March 2027; registration deadline not yet confirmed",
+  "fields": [
+   "earth observation",
+   "Copernicus",
+   "ocean",
+   "hackathon"
+  ],
+  "found": "2026-12-21",
+  "entryLevel": true
+ },
+ {
   "id": "welkin-writing-prize-2027",
   "title": "Welkin Writing Prize (100-word prose)",
   "org": "Welkin Press (Matt Kendrick)",
@@ -21314,6 +21695,31 @@
   ],
   "found": "2026-11-16",
   "pay": "Up to £5,000",
+  "entryLevel": true
+ },
+ {
+  "id": "whickers-film-tv-funding-award-2027",
+  "title": "The Whickers Film & TV Funding Award 2027 (first-time documentary directors)",
+  "org": "The Whickers",
+  "location": "Sheffield, UK",
+  "region": "Yorkshire",
+  "type": "Commission / prize",
+  "label": "Funding & grants",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.whickerawards.com/apply/film-and-tv/",
+  "source": "whickerawards.com; fundsforngos / grantexec listings",
+  "deadline": "2027-01-22",
+  "deadlineNote": "12pm GMT (UK time), 22 January 2027",
+  "fields": [
+   "documentary",
+   "film",
+   "moving image",
+   "funding"
+  ],
+  "found": "2026-12-21",
+  "pay": "£120,000 main award; £25,000 runner-up",
   "entryLevel": true
  },
  {
