@@ -830,6 +830,32 @@
   "entryLevel": true
  },
  {
+  "id": "akbild-phd-in-practice-praedoc-2027",
+  "title": "PhD in Practice: salaried doctoral positions (2027 call, watch)",
+  "org": "Academy of Fine Arts Vienna (Akademie der bildenden Künste Wien)",
+  "location": "Vienna, Austria",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "intlFees": "check",
+  "url": "https://calls.akbild.ac.at",
+  "source": "akbild.ac.at call portal",
+  "deadline": "",
+  "deadlineNote": "Last round closed 2 March 2026 (CET); check the portal for the 2027 date (CET = UK time + 1h).",
+  "fields": [
+   "artistic research",
+   "practice-led PhD",
+   "fine art",
+   "salaried"
+  ],
+  "found": "2026-12-22",
+  "pay": "University assistant prae doc salary (75%)",
+  "entryLevel": true
+ },
+ {
   "id": "alternativa-film-festival-2027-africa-shorts",
   "title": "Alternativa Film Festival 2027 open call (African shorts competition)",
   "org": "Alternativa Film Festival",
@@ -3033,6 +3059,32 @@
   "entryLevel": true
  },
  {
+  "id": "buchsenhausen-fellowship-watch",
+  "title": "Büchsenhausen Fellowship Program for Art and Theory (next call, watch)",
+  "org": "Künstler:innenhaus Büchsenhausen",
+  "location": "Innsbruck, Austria",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts",
+   "Mobility"
+  ],
+  "url": "https://www.buchsenhausen.at/en/fellowship-program/call-for-application/",
+  "source": "buchsenhausen.at / e-flux",
+  "deadline": "",
+  "deadlineNote": "Previous deadlines: 9 Feb 2024 and 31 Jan 2025 (CET = UK time + 1h).",
+  "fields": [
+   "media art",
+   "fellowship",
+   "theory",
+   "exhibition"
+  ],
+  "found": "2026-12-22",
+  "pay": "Stipend (listed €4,000) + studio + production budget",
+  "entryLevel": false
+ },
+ {
   "id": "buffalo-media-study-phd-2027",
   "title": "PhD in Media Study (2027-28 entry)",
   "org": "University at Buffalo, Department of Media Study",
@@ -4089,6 +4141,31 @@
   ],
   "found": "2026-12-04",
   "pay": "JPY 1,000,000 grand prize",
+  "entryLevel": true
+ },
+ {
+  "id": "cite-arts-in-situ-carasso-watch",
+  "title": "In situ residency, Cité internationale des arts with Fondation Daniel et Nina Carasso (next call, watch)",
+  "org": "Cité internationale des arts",
+  "location": "Paris, France",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.citeinternationaledesarts.fr/en/appels-a-candidature/in-situ/",
+  "source": "citeinternationaledesarts.fr",
+  "deadline": "",
+  "deadlineNote": "Last call closed 27 Sept 2026 (CEST = UK time + 1h).",
+  "fields": [
+   "residency",
+   "art and ecology",
+   "research-creation",
+   "Paris"
+  ],
+  "found": "2026-12-22",
+  "pay": "€1,000/month + €2,000 production grant (last edition)",
   "entryLevel": true
  },
  {
@@ -5905,6 +5982,28 @@
    "Global Talent evidence"
   ],
   "found": "2026-11-17",
+  "entryLevel": true
+ },
+ {
+  "id": "emaf-2028-call-watch",
+  "title": "European Media Art Festival (EMAF) 2028 call for entries (watch)",
+  "org": "European Media Art Festival",
+  "location": "Osnabrück, Germany",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://www.emaf.de/en/news/",
+  "source": "emaf.de / ArtRabbit",
+  "deadline": "",
+  "deadlineNote": "Recent calls closed mid to late December (CET = UK time + 1h).",
+  "fields": [
+   "moving image",
+   "media art",
+   "experimental film",
+   "installation"
+  ],
+  "found": "2026-12-22",
   "entryLevel": true
  },
  {
@@ -9143,6 +9242,32 @@
   ],
   "found": "2026-11-17",
   "pay": "Monthly allowance + travel + accommodation",
+  "entryLevel": true
+ },
+ {
+  "id": "iaf-emerging-space-leaders-2027",
+  "title": "IAF Emerging Space Leaders Grant Programme 2027 (funded place at IAC 2027)",
+  "org": "International Astronautical Federation (IAF)",
+  "location": "Poznań, Poland",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.iafastro.org/activities/next-generation/emerging-space-leaders-grant-programme/",
+  "source": "iafastro.org (programme page says the 2027 call is open)",
+  "deadline": "",
+  "deadlineNote": "The 2027 deadline is in the handbook and could not be confirmed from search. The 2026 deadline was 30 Jan, 23:59 Paris time (22:59 UK), so expect late January or February 2027.",
+  "fields": [
+   "space",
+   "earth observation",
+   "art-science",
+   "travel grant",
+   "conference"
+  ],
+  "found": "2026-12-22",
+  "pay": "Travel, accommodation, per diem and registration (2026 terms)",
   "entryLevel": true
  },
  {
@@ -12584,6 +12709,30 @@
   "sponsorship": "check"
  },
  {
+  "id": "mishmash-uib-ai-artistic-processes-watch",
+  "title": "MishMash Centre for AI and Creativity: PhD Research Fellow posts in artistic research (watch for next round)",
+  "org": "University of Bergen, Art Academy (KMD) / MishMash Centre for AI and Creativity",
+  "location": "Bergen, Norway",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://www4.uib.no/en/about-uib/featured/kmd-takes-on-a-key-role-in-national-centre-for-ai-and-creativity",
+  "source": "UiB / finn.no",
+  "deadline": "",
+  "deadlineNote": "No open round confirmed; earlier posts closed late January to early February (CET = UK time + 1h).",
+  "fields": [
+   "creative AI",
+   "artistic research",
+   "sound",
+   "salaried PhD"
+  ],
+  "found": "2026-12-22",
+  "pay": "About NOK 568,700 a year (last round)",
+  "entryLevel": true
+ },
+ {
   "id": "mlh-fellowship-spring-2027",
   "title": "MLH Fellowship, Spring 2027 batch (Software Engineering)",
   "org": "Major League Hacking",
@@ -14290,6 +14439,31 @@
   "entryLevel": true
  },
  {
+  "id": "omenana-next-window",
+  "title": "Omenana Speculative Fiction Magazine: next submissions window (watch)",
+  "org": "Omenana",
+  "location": "Online",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://omenana.com/omenana-submissions/",
+  "source": "omenana.com submissions page",
+  "deadline": "",
+  "deadlineNote": "No 2027 window announced yet. The last one closed 15 Mar 2026.",
+  "fields": [
+   "speculative fiction",
+   "Afrofuturism",
+   "African writing",
+   "illustration"
+  ],
+  "found": "2026-12-22",
+  "pay": "USD 20 per story",
+  "entryLevel": true
+ },
+ {
   "id": "onassis-air-2027-28-watch",
   "title": "Onassis AiR residencies and fellowships 2027/28, Athens (watch)",
   "org": "Onassis Foundation",
@@ -14385,6 +14559,30 @@
   ],
   "found": "2026-11-24",
   "pay": "Unpaid (exhibition exposure)",
+  "entryLevel": true
+ },
+ {
+  "id": "open-notebook-early-career-fellowship-2028",
+  "title": "The Open Notebook Early-Career Fellowship 2028 (remote science-writing fellowship, watch)",
+  "org": "The Open Notebook",
+  "location": "Online",
+  "region": "Remote",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.theopennotebook.com/early-career-fellowship-program/",
+  "source": "theopennotebook.com; Opportunity Desk / Opportunities for Africans listings",
+  "deadline": "",
+  "deadlineNote": "The 2027 round closed 31 Oct 2026 (US Central). The 2028 call is expected around late September 2027, with a deadline likely about late October (UK is 6 hours ahead of US Central).",
+  "fields": [
+   "science writing",
+   "journalism",
+   "mentorship",
+   "remote",
+   "art-science"
+  ],
+  "found": "2026-12-22",
+  "pay": "USD 6,600 stipend",
   "entryLevel": true
  },
  {
@@ -15502,8 +15700,8 @@
   ],
   "url": "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
   "source": "On the Move",
-  "deadline": "",
-  "deadlineNote": "2027 call is open (listed on On the Move); exact closing date not confirmed, last round closed 8 Jan 2026 17:00 CET = 16:00 UK, and applications are capped at 2,000 so apply early",
+  "deadline": "2027-01-11",
+  "deadlineNote": "11 Jan 2027 17:00 CET = 16:00 UK, or earlier if the 2,000-application cap is reached",
   "fields": [
    "unrestricted grant",
    "emerging artists",
