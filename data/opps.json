@@ -1401,6 +1401,53 @@
   "entryLevel": true
  },
  {
+  "id": "artology-aesthetic-habits-2027",
+  "title": "Artology journal CFP: 'Aesthetic Habits: Intercultural Perspectives between Europe and China' (diamond open access)",
+  "org": "Artology: Studies in the Arts (University of Milan)",
+  "location": "Milan, Italy",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://riviste.unimi.it/index.php/artology/announcement",
+  "source": "Artology announcements",
+  "deadline": "2027-05-31",
+  "deadlineNote": "Publication December 2027",
+  "fields": [
+   "research",
+   "writing",
+   "aesthetics",
+   "criticism"
+  ],
+  "found": "2026-12-23",
+  "entryLevel": true
+ },
+ {
+  "id": "artology-coding-decoding-mona-lisa-2027",
+  "title": "Artology journal CFP: 'Coding, Decoding, and Recoding the Mona Lisa' (diamond open access)",
+  "org": "Artology: Studies in the Arts (University of Milan)",
+  "location": "Milan, Italy",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://riviste.unimi.it/index.php/artology/announcement",
+  "source": "Artology announcements",
+  "deadline": "2027-08-01",
+  "deadlineNote": "Publication December 2027; confirm the deadline on the announcements page, as listings have been extended before.",
+  "fields": [
+   "research",
+   "writing",
+   "AI",
+   "digital image",
+   "art history"
+  ],
+  "found": "2026-12-23",
+  "entryLevel": true
+ },
+ {
   "id": "arts-at-cern-collide-watch",
   "title": "Arts at CERN: Collide residency (next international call)",
   "org": "Arts at CERN",
@@ -2263,6 +2310,32 @@
    "curating"
   ],
   "found": "2026-11-17",
+  "entryLevel": true
+ },
+ {
+  "id": "biennale-college-musica-2027",
+  "title": "Biennale College Musica 2027: international call for transmedia music collectives (under 30)",
+  "org": "La Biennale di Venezia",
+  "location": "Venice, Italy",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.labiennale.org/en/music/2027/biennale-college-musica-2027-call",
+  "source": "La Biennale di Venezia",
+  "deadline": "2027-01-17",
+  "deadlineNote": "Call open 15 Dec 2026 to 17 Jan 2027 (Italian time, CET = UK +1h). Residency windows Mar-Apr, Jun-Jul or Sep-Oct 2027.",
+  "fields": [
+   "sound",
+   "music",
+   "transmedia",
+   "performance",
+   "residency"
+  ],
+  "found": "2026-12-23",
+  "pay": "Travel and accommodation covered",
   "entryLevel": true
  },
  {
@@ -5022,6 +5095,31 @@
   "entryLevel": true,
   "sector": "Heritage, museums & 3D capture",
   "sponsorship": "check"
+ },
+ {
+  "id": "cwa-photo-of-the-year-2027",
+  "title": "Current World Archaeology Photo of the Year 2027",
+  "org": "Current World Archaeology (Current Publishing)",
+  "location": "London, United Kingdom",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://the-past.com/shorts/competitions/calling-all-photographers-current-world-archaeology-photo-of-the-year-2027/",
+  "source": "The Past / Current World Archaeology",
+  "deadline": "2027-01-25",
+  "deadlineNote": "Email entries by 25 Jan 2027 (UK time); winners notified by 8 Feb 2027.",
+  "fields": [
+   "photography",
+   "heritage",
+   "landscape",
+   "archaeology"
+  ],
+  "found": "2026-12-23",
+  "pay": "Publication + conference tickets",
+  "entryLevel": true
  },
  {
   "id": "daad-berlin-2028-sound-film",
@@ -8811,6 +8909,28 @@
   "entryLevel": true,
   "sector": "Employers & charities",
   "sponsorship": "check"
+ },
+ {
+  "id": "huawei-london-3d-cv-research-intern",
+  "title": "Research Intern – 3D Computer Vision (Gaussian splatting, 3D world modelling)",
+  "org": "Huawei London Research Centre",
+  "location": "London, United Kingdom",
+  "region": "London",
+  "type": "Internship",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://huaweiuk.teamtailor.com/jobs/6833835-research-intern-3d-computer-vision",
+  "source": "Huawei UK careers (Teamtailor)",
+  "deadline": "",
+  "deadlineNote": "rolling (no closing date shown)",
+  "fields": [
+   "Gaussian splatting",
+   "3D capture",
+   "computer vision",
+   "AI"
+  ],
+  "found": "2026-12-23",
+  "entryLevel": false
  },
  {
   "id": "hub-school-learning-support-officer",
@@ -14683,6 +14803,28 @@
   "entryLevel": true
  },
  {
+  "id": "opera-north-social-media-specialist-2026",
+  "title": "Social Media Specialist (permanent, full time)",
+  "org": "Opera North",
+  "location": "Leeds, United Kingdom",
+  "region": "Yorkshire",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.creativeboom.com/jobs/social-media-specialist-opera-north-dec-2026/",
+  "source": "Creative Boom jobs",
+  "deadline": "2026-12-23",
+  "deadlineNote": "23 Dec 2026, 16:00 UK time (may close early)",
+  "fields": [
+   "social media",
+   "video",
+   "content",
+   "arts marketing"
+  ],
+  "found": "2026-12-23",
+  "entryLevel": false
+ },
+ {
   "id": "organised-sound-32-3-art-craft-2027",
   "title": "Organised Sound 32/3 call for submissions: 'Art and Craft in Electroacoustic Music'",
   "org": "Organised Sound (Cambridge University Press)",
@@ -19490,6 +19632,29 @@
    "Japan"
   ],
   "found": "2026-12-01",
+  "entryLevel": true
+ },
+ {
+  "id": "tom-grass-adventure-prize-2027",
+  "title": "Tom Grass Spirit of Adventure Literary Prize 2027 (free early-bird entry)",
+  "org": "Tom Grass Prize / LBA Books",
+  "location": "London, United Kingdom",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://www.pw.org/node/1218417",
+  "source": "Poets & Writers listing; past cycles on LBA Books and The Bookseller",
+  "deadline": "2027-02-28",
+  "deadlineNote": "Free entry until the early-bird deadline 28 Feb 2027; paid entry after that, so do not enter late.",
+  "fields": [
+   "writing",
+   "fiction",
+   "non-fiction",
+   "prose"
+  ],
+  "found": "2026-12-23",
+  "pay": "GBP 1,000 first prize (past cycles)",
   "entryLevel": true
  },
  {
