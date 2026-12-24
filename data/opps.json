@@ -1127,6 +1127,32 @@
   "entryLevel": true
  },
  {
+  "id": "ap-arts-antwerp-phd-fellowships-2027",
+  "title": "AP School of Arts Antwerp: artistic research PhD fellowships 2027 (Royal Academy of Fine Arts / Royal Conservatoire)",
+  "org": "AP University of Applied Sciences and Arts & University of Antwerp (ARIA)",
+  "location": "Antwerp, Belgium",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "intlFees": "check",
+  "url": "https://www.ap-arts.be/en/submit-phd-proposal-academy",
+  "source": "AP School of Arts / ARIA (via web search)",
+  "deadline": "2027-03-01",
+  "deadlineNote": "Conservatoire: 12:00 CET (11:00 UK) 1 March 2027; confirm the Academy's date on its page",
+  "fields": [
+   "artistic research",
+   "fine art",
+   "sound",
+   "practice-based PhD"
+  ],
+  "found": "2026-12-24",
+  "pay": "55% salaried research contract",
+  "entryLevel": true
+ },
+ {
   "id": "apexart-international-open-call-2027",
   "title": "apexart International Open Call (2027–28 season)",
   "org": "apexart",
@@ -1372,6 +1398,30 @@
   ],
   "found": "2026-11-27",
   "pay": "Up to €4,000 (2026 edition)",
+  "entryLevel": true
+ },
+ {
+  "id": "artica-svalbard-oca-funded-residencies-watch",
+  "title": "Artica Svalbard x OCA funded residencies, Longyearbyen (next international call, watch)",
+  "org": "Artica Svalbard & Office for Contemporary Art Norway",
+  "location": "Longyearbyen, Norway",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://articasvalbard.no/our-residencies",
+  "source": "Artica Svalbard / On the Move",
+  "deadline": "",
+  "deadlineNote": "watch: previous international round closed 23 May 2025",
+  "fields": [
+   "Arctic",
+   "residency",
+   "ecology",
+   "visual art"
+  ],
+  "found": "2026-12-24",
   "entryLevel": true
  },
  {
@@ -2364,6 +2414,30 @@
   "entryLevel": true
  },
  {
+  "id": "birmingham-wolfson-humanities-scholarships-2027",
+  "title": "Wolfson Postgraduate Scholarships in the Humanities 2027/28 (Birmingham)",
+  "org": "University of Birmingham & Wolfson Foundation",
+  "location": "Birmingham, UK",
+  "region": "Midlands",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.birmingham.ac.uk/study/scholarships-funding/wolfson-postgraduate-scholarships-in-the-humanities-1",
+  "source": "University of Birmingham",
+  "deadline": "2027-02-24",
+  "deadlineNote": "",
+  "fields": [
+   "literature",
+   "writing",
+   "humanities",
+   "PhD"
+  ],
+  "found": "2026-12-24",
+  "pay": "£38,000 per year",
+  "entryLevel": true
+ },
+ {
   "id": "biscuit-gallery-grid-next-2027",
   "title": "grid next: 2027 Emerging Artists Showcase",
   "org": "biscuit gallery with THEO (Seoul)",
@@ -2962,6 +3036,30 @@
   ],
   "found": "2026-11-15",
   "pay": "£150–£5,000",
+  "entryLevel": true
+ },
+ {
+  "id": "british-library-eccles-creative-fellowship-watch",
+  "title": "British Library Eccles Institute creative fellowships for artists (next round, watch)",
+  "org": "British Library, Eccles Institute for the Americas and Oceania",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.bl.uk/stories/blogs/posts/black-music-across-the-americas-creative-fellowship-opportunity",
+  "source": "British Library blog",
+  "deadline": "",
+  "deadlineNote": "watch: 2026 rounds closed early June",
+  "fields": [
+   "archives",
+   "sound",
+   "music",
+   "diaspora"
+  ],
+  "found": "2026-12-24",
   "entryLevel": true
  },
  {
@@ -5337,6 +5435,30 @@
   "entryLevel": true
  },
  {
+  "id": "design-and-culture-afrikan-design-special-section",
+  "title": "Design and Culture special section: Design Across Afrikan Regions – decolonising practices, pluriversal futures",
+  "org": "Design and Culture (Taylor & Francis)",
+  "location": "Abingdon, UK",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://think.taylorandfrancis.com/special_issues/design-across-afrikan-regions-decolonising-practices-pluriversal-futures/",
+  "source": "Taylor & Francis",
+  "deadline": "",
+  "deadlineNote": "check the page for the manuscript deadline",
+  "fields": [
+   "design",
+   "African futures",
+   "decolonial",
+   "research writing"
+  ],
+  "found": "2026-12-24",
+  "entryLevel": true
+ },
+ {
   "id": "dfi-grants-spring-2027",
   "title": "Doha Film Institute Grants Programme – Spring 2027 cycle",
   "org": "Doha Film Institute",
@@ -5961,6 +6083,29 @@
   ],
   "found": "2026-12-02",
   "pay": "Unpaid",
+  "entryLevel": true
+ },
+ {
+  "id": "edinburgh-doctoral-college-scholarships-2027",
+  "title": "Edinburgh Doctoral College Scholarships 2027/28 (tuition plus UKRI-rate stipend)",
+  "org": "University of Edinburgh",
+  "location": "Edinburgh, UK",
+  "region": "Scotland",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/other-funding/doctoral-college",
+  "source": "University of Edinburgh",
+  "deadline": "2027-02-02",
+  "deadlineNote": "ECA / most arts, humanities and social sciences schools: 23:59 UK time; other schools differ (e.g. Engineering 14 Jan, Geosciences 25 Jan)",
+  "fields": [
+   "PhD",
+   "digital media",
+   "art and design",
+   "research"
+  ],
+  "found": "2026-12-24",
   "entryLevel": true
  },
  {
@@ -7294,6 +7439,28 @@
    "Global Talent evidence"
   ],
   "found": "2026-12-01",
+  "entryLevel": true
+ },
+ {
+  "id": "framestore-launchpad-2027-watch",
+  "title": "Framestore Launchpad Internships 2027 (immersive, realtime and creative tech roles) – watch",
+  "org": "Framestore",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Internship",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://www.framestore.com/resource/launchpad-internship",
+  "source": "Framestore",
+  "deadline": "",
+  "deadlineNote": "expected to open spring 2027 (2026 round closed 12 April)",
+  "fields": [
+   "XR",
+   "Unity/realtime",
+   "immersive",
+   "VFX"
+  ],
+  "found": "2026-12-24",
   "entryLevel": true
  },
  {
@@ -15805,6 +15972,30 @@
   "entryLevel": true
  },
  {
+  "id": "powster-junior-multimedia-artist",
+  "title": "Junior Multi-Media Artist (design, motion and 3D)",
+  "org": "Powster",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://jobs.workable.com/jobs/053e5714-76dd-4b80-a4a5-c3fd2f68b247",
+  "source": "Workable / Built In",
+  "deadline": "",
+  "deadlineNote": "rolling until filled",
+  "fields": [
+   "motion design",
+   "3D",
+   "visual design",
+   "creative studio"
+  ],
+  "found": "2026-12-24",
+  "entryLevel": true
+ },
+ {
   "id": "prh-writenow-2027",
   "title": "WriteNow 2027 (writer development programme for under-represented writers)",
   "org": "Penguin Random House UK",
@@ -17621,6 +17812,31 @@
   "found": "2026-11-15",
   "pay": "Full fees + ~£21.8k/yr stipend",
   "entryLevel": true
+ },
+ {
+  "id": "sheffield-ctl-public-art-commission-2027",
+  "title": "Public Art Commission: Central Teaching Laboratories (up to £50,000)",
+  "org": "University of Sheffield",
+  "location": "Sheffield, UK",
+  "region": "Yorkshire",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://sheffield.ac.uk/city-region/enhancing-cultural-vibrancy/public-art-commission-ctl",
+  "source": "University of Sheffield (via web search)",
+  "deadline": "2027-01-15",
+  "deadlineNote": "12 noon UK time",
+  "fields": [
+   "public art",
+   "art-science",
+   "sculpture",
+   "light"
+  ],
+  "found": "2026-12-24",
+  "pay": "up to £50,000 (all-in budget)",
+  "entryLevel": false
  },
  {
   "id": "shell-idt-graduate-programme-2027",
@@ -22771,6 +22987,30 @@
   "entryLevel": true,
   "sector": "Media & culture",
   "sponsorship": "check"
+ },
+ {
+  "id": "york-wolfson-humanities-scholarships-2027",
+  "title": "Wolfson Postgraduate Scholarships in the Humanities 2027/28 (York)",
+  "org": "University of York & Wolfson Foundation",
+  "location": "York, UK",
+  "region": "Yorkshire",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://www.york.ac.uk/study/postgraduate-research/funding/wolfson/",
+  "source": "University of York",
+  "deadline": "2027-01-20",
+  "deadlineNote": "5pm GMT",
+  "fields": [
+   "literature",
+   "writing",
+   "humanities",
+   "PhD"
+  ],
+  "found": "2026-12-24",
+  "pay": "£38,000 per year",
+  "entryLevel": true
  },
  {
   "id": "yorkshire-contemporary-assistant-curator",
