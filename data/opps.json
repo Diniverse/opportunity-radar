@@ -1028,6 +1028,28 @@
   "entryLevel": true
  },
  {
+  "id": "an-icon-thanatomedia-cfp",
+  "title": "AN-ICON journal CFP: 'Thanatomedia – Death, Mourning, and Technological Afterlives'",
+  "org": "AN-ICON. Studies in Environmental Images (Milano University Press)",
+  "location": "Milan, Italy",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://riviste.unimi.it/index.php/anicon/announcement/view/1039",
+  "source": "AN-ICON (riviste.unimi.it)",
+  "deadline": "2027-01-31",
+  "deadlineNote": "",
+  "fields": [
+   "media archaeology",
+   "AI",
+   "digital afterlives",
+   "open access"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
+ },
+ {
   "id": "anf-kekere-storytellers-fund",
   "title": "Kekere Storytellers Fund",
   "org": "Africa No Filter",
@@ -1328,6 +1350,28 @@
   "entryLevel": true
  },
  {
+  "id": "arkipel-jakarta-2027-watch",
+  "title": "ARKIPEL Jakarta International Documentary & Experimental Film Festival: 2027 submissions (watch)",
+  "org": "Forum Lenteng / ARKIPEL",
+  "location": "Jakarta, Indonesia",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://arkipel.id/submission-guidelines-requirements/",
+  "source": "ARKIPEL",
+  "deadline": "",
+  "deadlineNote": "expected Feb-Apr 2027 (2026 call: 6 Feb-30 Apr, WIB)",
+  "fields": [
+   "experimental film",
+   "documentary",
+   "moving image",
+   "Southeast Asia"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
+ },
+ {
   "id": "arko-art-studio-2027-watch",
   "title": "ARKO Art Studio international residency, Seoul (next call)",
   "org": "Arts Council Korea (ARKO)",
@@ -1449,6 +1493,28 @@
   ],
   "found": "2026-12-14",
   "pay": "Small grants up to £2,000; larger grants available",
+  "entryLevel": true
+ },
+ {
+  "id": "arteacta-artistic-research-expositions-2027",
+  "title": "ArteActa: Open Call for Artistic Research Expositions (open theme, incl. video essays)",
+  "org": "ArteActa, Academy of Performing Arts in Prague (AMU)",
+  "location": "Prague, Czechia",
+  "region": "Remote",
+  "type": "Research / academic",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://www.akbild.ac.at/en/research/research-service/calls-contests",
+  "source": "Academy of Fine Arts Vienna calls listing",
+  "deadline": "2027-01-17",
+  "deadlineNote": "date from the listing; confirm on ArteActa site",
+  "fields": [
+   "artistic research",
+   "Research Catalogue",
+   "video essay",
+   "open access"
+  ],
+  "found": "2026-12-26",
   "entryLevel": true
  },
  {
@@ -2742,6 +2808,29 @@
   "sponsorship": "check"
  },
  {
+  "id": "blue-humanities-journal-rolling",
+  "title": "Blue Humanities journal: open submissions (research papers and creative 'Engagements')",
+  "org": "Blue Humanities / Island Dynamics",
+  "location": "Copenhagen, Denmark",
+  "region": "Remote",
+  "type": "Research / academic",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://bluehumanitiesjournal.org/index.php/bluehumanities/author_guidelines",
+  "source": "bluehumanitiesjournal.org",
+  "deadline": "",
+  "deadlineNote": "rolling",
+  "fields": [
+   "blue humanities",
+   "ocean",
+   "coast",
+   "creative writing",
+   "peer-reviewed"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
+ },
+ {
   "id": "blue-zoo-junior-3d-character-animator",
   "title": "Junior 3D Character Animator (UK only, fixed term)",
   "org": "Blue Zoo",
@@ -3402,6 +3491,28 @@
   "found": "2026-11-17",
   "pay": "KRW 380m production + KRW 20m fee",
   "entryLevel": false
+ },
+ {
+  "id": "business-ip-centre-hull-startup-support",
+  "title": "Business & IP Centre Hull: free start-up support, IP advice and workshops",
+  "org": "Hull Libraries / British Library Business & IP Centre network",
+  "location": "Hull, United Kingdom",
+  "region": "Hull & East Yorkshire",
+  "type": "Accelerator / support",
+  "label": "Studio & startup support",
+  "focus": [],
+  "url": "https://hulllibraries.co.uk/business-intellectual-property/business-ip-centre",
+  "source": "Hull Libraries",
+  "deadline": "",
+  "deadlineNote": "rolling",
+  "fields": [
+   "start-up support",
+   "intellectual property",
+   "business planning",
+   "Hull"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
  },
  {
   "id": "bwp-junior-videographer-manchester",
@@ -5101,6 +5212,29 @@
   "sponsorship": "no"
  },
  {
+  "id": "createch-frontiers-cda-watch-2027",
+  "title": "CreaTech Frontiers Collaborative Doctoral Awards (next round, watch)",
+  "org": "CreaTech Frontiers / University of Birmingham",
+  "location": "Birmingham, UK",
+  "region": "Midlands",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.birmingham.ac.uk/study/scholarships-funding/createch-project-collaborative-doctoral-awards",
+  "source": "University of Birmingham",
+  "deadline": "",
+  "deadlineNote": "expected 2027 (previous round closed 3 June 2026)",
+  "fields": [
+   "creative technology",
+   "collaborative doctorate",
+   "industry partner",
+   "PhD"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
+ },
+ {
   "id": "createch-icure-discover-jan-2027",
   "title": "CreaTech ICURe Discover (January 2027 cohort)",
   "org": "Innovate UK Business Connect (delivered by The Helix Way)",
@@ -5318,6 +5452,29 @@
   "found": "2026-11-24",
   "pay": "Monthly stipend + flat + flights",
   "entryLevel": false
+ },
+ {
+  "id": "daily-mail-editorial-training-scheme-2027",
+  "title": "Daily Mail / Mail on Sunday / MailOnline Editorial Training Scheme (trainee reporters and sub-editors), 2027 round (watch)",
+  "org": "DMG Media",
+  "location": "London, United Kingdom",
+  "region": "London",
+  "type": "Graduate scheme",
+  "label": "Graduate schemes & jobs",
+  "focus": [],
+  "url": "https://www.journoresources.org.uk/job/daily-mail-mail-on-sunday-mailonline-editorial-training-schemes/",
+  "source": "Journo Resources",
+  "deadline": "",
+  "deadlineNote": "expected to reopen Jan 2027 (last round closed mid-March)",
+  "fields": [
+   "journalism",
+   "editing",
+   "graduate scheme",
+   "writing"
+  ],
+  "found": "2026-12-26",
+  "pay": "salaried traineeship (check current advert)",
+  "entryLevel": true
  },
  {
   "id": "daiwa-small-grants-mar-2027",
@@ -5908,6 +6065,31 @@
   ],
   "found": "2026-11-16",
   "pay": "Overseas tuition + UKRI stipend (~£21.8k) for 3.5 yrs",
+  "entryLevel": true
+ },
+ {
+  "id": "earth-org-photo-story-2026",
+  "title": "Earth.Org Photo Story Competition 2026: 'One Place. One Change' (free entry)",
+  "org": "Earth.Org",
+  "location": "Hong Kong, China",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://earth.org/photography-competition/",
+  "source": "Earth.Org",
+  "deadline": "2027-02-28",
+  "deadlineNote": "Hong Kong time (HKT, 8 hours ahead of UK) assumed; confirm closing time",
+  "fields": [
+   "photography",
+   "environment",
+   "climate",
+   "photo story"
+  ],
+  "found": "2026-12-26",
+  "pay": "USD 500 prize money",
   "entryLevel": true
  },
  {
@@ -7518,6 +7700,28 @@
   "entryLevel": true
  },
  {
+  "id": "forum-wallis-2027-acousmatic-call",
+  "title": "Ars Electronica Forum Wallis 2027: XII Call for Acousmatic Works",
+  "org": "Forum Wallis / Ars Electronica",
+  "location": "Münster-Goms, Switzerland",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "http://forumwallis.ch/programm-2027arselectronicaforumwallis.htm",
+  "source": "forumwallis.ch / soundingfuture.com",
+  "deadline": "2026-12-31",
+  "deadlineNote": "10:00 UTC (10:00 UK); one listing says 23:59 Zurich time, so aim for the earlier time",
+  "fields": [
+   "sound art",
+   "acousmatic",
+   "electroacoustic",
+   "multichannel"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
+ },
+ {
   "id": "founders-fund-africa-creative-accelerator-2027-watch",
   "title": "Founders Fund Africa Creative Economy Accelerator (next cohort, watch)",
   "org": "Chocolate City Group with Argentil Capital and CcHUB",
@@ -7659,6 +7863,29 @@
    "Hull"
   ],
   "found": "2026-12-04",
+  "entryLevel": true
+ },
+ {
+  "id": "fresh-ink-hull-2028-writing-commissions-watch",
+  "title": "Fresh Ink: Hull Playwriting Festival, paid writing commissions for the 2028 festival (watch)",
+  "org": "Middle Child Theatre",
+  "location": "Hull, United Kingdom",
+  "region": "Hull & East Yorkshire",
+  "type": "Commission / prize",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://www.freshinkhull.co.uk/commissions",
+  "source": "Fresh Ink / Middle Child",
+  "deadline": "",
+  "deadlineNote": "expected summer 2027 (2027 round closed 28 Aug 2026)",
+  "fields": [
+   "playwriting",
+   "theatre",
+   "commission",
+   "Hull"
+  ],
+  "found": "2026-12-26",
+  "pay": "about £500 to £4,582 per commission (2025 rates)",
   "entryLevel": true
  },
  {
@@ -9320,6 +9547,29 @@
   "entryLevel": true
  },
  {
+  "id": "hugging-face-community-gpu-grants",
+  "title": "Hugging Face community GPU grants for Spaces (free hardware for AI demos)",
+  "org": "Hugging Face",
+  "location": "New York, USA",
+  "region": "Remote",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://huggingface.co/docs/hub/main/spaces-gpus",
+  "source": "Hugging Face Hub docs",
+  "deadline": "",
+  "deadlineNote": "rolling",
+  "fields": [
+   "creative AI",
+   "compute",
+   "in-kind",
+   "open source"
+  ],
+  "found": "2026-12-26",
+  "pay": "Free GPU hardware (in-kind)",
+  "entryLevel": true
+ },
+ {
   "id": "hull-campus-jobs",
   "title": "University of Hull Campus Jobs (e.g. Digital Content Creator, Sound & Lighting Technician)",
   "org": "University of Hull Careers Service / HUSU",
@@ -10816,6 +11066,30 @@
   "entryLevel": true
  },
  {
+  "id": "jku-linz-metaverse-lab-phd-2027",
+  "title": "PhD position in Metaverse Law and Design (Metaverse Lab, arts-based and design methods)",
+  "org": "Johannes Kepler University Linz (LIT / Metaverse Lab)",
+  "location": "Linz, Austria",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://phdfinder.com/2026/12/22/austria-phd-position-in-metaverse-law-and-design-at-jku-linz/",
+  "source": "PhDFinder (reposting JKU)",
+  "deadline": "2027-01-06",
+  "deadlineNote": "CET (UK time +1h); contract to 31 Dec 2028",
+  "fields": [
+   "metaverse",
+   "XR",
+   "design research",
+   "law and technology"
+  ],
+  "found": "2026-12-26",
+  "pay": "from EUR 3,836.10 gross/month x14 (B1)",
+  "entryLevel": true
+ },
+ {
   "id": "jobster-graduate-content-creator-remote",
   "title": "Graduate Content Creator (part-time, remote)",
   "org": "Jobster (via StudentJob UK)",
@@ -10936,6 +11210,29 @@
   "entryLevel": true,
   "sector": "Tech, data & digital",
   "sponsorship": "check"
+ },
+ {
+  "id": "kaggle-google-quantum-circuit-compilation",
+  "title": "Google Quantum AI: Verifiable Quantum Circuit Compilation (Kaggle competition)",
+  "org": "Google Quantum AI / Kaggle",
+  "location": "Santa Barbara, USA",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+  "source": "Kaggle",
+  "deadline": "2027-01-20",
+  "deadlineNote": "23:59 UTC (= 23:59 GMT); entry and team-merger deadline 13 January 2027",
+  "fields": [
+   "quantum computing",
+   "AI",
+   "competition",
+   "online"
+  ],
+  "found": "2026-12-26",
+  "pay": "Prize pool reported as $150,000",
+  "entryLevel": true
  },
  {
   "id": "kaist-intl-grad-scholarship-2028-watch",
@@ -11261,6 +11558,31 @@
   "entryLevel": true
  },
  {
+  "id": "kmopa-young-portfolio-2027-watch",
+  "title": "Young Portfolio 2027: K*MoPA acquisition call for photographers aged 35 and under (watch)",
+  "org": "Kiyosato Museum of Photographic Arts (K*MoPA)",
+  "location": "Hokuto, Yamanashi, Japan",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://www.kmopa.com/young-portfolio/",
+  "source": "K*MoPA",
+  "deadline": "",
+  "deadlineNote": "expected Feb-Mar 2027 (2026 window was 10 Feb-10 Mar, JST)",
+  "fields": [
+   "photography",
+   "acquisition",
+   "portfolio",
+   "Japan"
+  ],
+  "found": "2026-12-26",
+  "pay": "Museum purchase, from JPY 30,000 per print",
+  "entryLevel": true
+ },
+ {
   "id": "kritische-berichte-diasporic-experiments-2027",
   "title": "kritische berichte 4/2027 CFP: Diasporic Experiments with Art, Spirituality and Everyday Life in Contemporary Europe",
   "org": "kritische berichte (Ulmer Verein), eds. Mariama de Brito Henn & Sebastián Eduardo Dávila",
@@ -11409,6 +11731,31 @@
   "found": "2026-11-23",
   "pay": "Up to JPY 150,000/month production + travel + housing",
   "entryLevel": true
+ },
+ {
+  "id": "la-becque-principal-residency-2028-29-watch",
+  "title": "La Becque Principal Residency Program 2028/29 (next call, watch)",
+  "org": "La Becque (Fondation Françoise Siegfried-Meier)",
+  "location": "La Tour-de-Peilz, Switzerland",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://labecque.ch/en/?p=6860",
+  "source": "labecque.ch / e-flux",
+  "deadline": "",
+  "deadlineNote": "expected: call opens March 2027 for residencies May 2028-March 2029 (two-week window)",
+  "fields": [
+   "residency",
+   "interdisciplinary",
+   "Switzerland",
+   "stipend"
+  ],
+  "found": "2026-12-26",
+  "pay": "CHF 1,500/month (2026 terms)",
+  "entryLevel": false
  },
  {
   "id": "lacaixa-inphinit-incoming-2027",
@@ -13776,6 +14123,31 @@
   "found": "2026-11-11"
  },
  {
+  "id": "nccr-spin-quantart-bridge-residency",
+  "title": "QuantArt Bridge: artist residency with quantum physicists (rolling)",
+  "org": "NCCR SPIN (Spin Qubits in Silicon), University of Basel",
+  "location": "Basel, Switzerland",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.nccr-spin.ch/quantart-bridge",
+  "source": "NCCR SPIN",
+  "deadline": "",
+  "deadlineNote": "rolling (start within 6 months of award)",
+  "fields": [
+   "quantum",
+   "art-science",
+   "residency",
+   "Switzerland"
+  ],
+  "found": "2026-12-26",
+  "pay": "Funding by length of stay; economy travel reimbursed",
+  "entryLevel": true
+ },
+ {
   "id": "ndcs-media-communications-officer-2026",
   "title": "Media & Communications Officer",
   "org": "National Deaf Children's Society",
@@ -13846,6 +14218,28 @@
   "entryLevel": true,
   "sector": "Public sector",
   "sponsorship": "no"
+ },
+ {
+  "id": "necsus-autumn-2027-labour-cfp",
+  "title": "NECSUS European Journal of Media Studies CFP: Autumn 2027 #Labour",
+  "org": "NECSUS / NECS (European Network for Cinema and Media Studies)",
+  "location": "Amsterdam, Netherlands",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://necsus-ejms.org/autumn-2027_labour-call-for-papers/",
+  "source": "NECSUS",
+  "deadline": "2027-03-01",
+  "deadlineNote": "abstracts; full texts due 15 August 2027",
+  "fields": [
+   "media studies",
+   "video essay",
+   "labour",
+   "open access"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
  },
  {
   "id": "nemo-mobility-2027-watch",
@@ -14580,6 +14974,32 @@
   ],
   "found": "2026-12-15",
   "pay": "NTNU PhD salary (approx. NOK 550,000+ gross/yr, confirm)",
+  "entryLevel": true
+ },
+ {
+  "id": "ntnu-hf-artistic-research-phd-2027",
+  "title": "Up to two PhD Research Fellows in Artistic Research (Faculty of Humanities)",
+  "org": "NTNU Norwegian University of Science and Technology",
+  "location": "Trondheim, Norway",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "intlFees": "covered",
+  "url": "https://phdfinder.com/2026/12/15/norway-phd-position-in-artistic-research-at-ntnu/",
+  "source": "PhDFinder (Jobbnorge ID 313705)",
+  "deadline": "2027-02-08",
+  "deadlineNote": "CET (23:59 CET = 22:59 UK)",
+  "fields": [
+   "artistic research",
+   "photography",
+   "media studies",
+   "practice-based PhD"
+  ],
+  "found": "2026-12-26",
+  "pay": "approx. NOK 550,800-580,000/year (confirm)",
   "entryLevel": true
  },
  {
@@ -17127,6 +17547,30 @@
   "entryLevel": true
  },
  {
+  "id": "rencontres-internationales-paris-berlin-2027-28",
+  "title": "Rencontres Internationales Paris/Berlin 2027-2028: call for entries (main programme)",
+  "org": "Rencontres Internationales Paris/Berlin",
+  "location": "Paris, France",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://www.art-action.org/call",
+  "source": "art-action.org (official)",
+  "deadline": "2027-03-12",
+  "deadlineNote": "first part of the 2027-28 call; results end of Aug 2027",
+  "fields": [
+   "video art",
+   "moving image",
+   "new media",
+   "experimental film"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
+ },
+ {
   "id": "respondent-paid-research-panel-uk",
   "title": "Respondent: paid user research participant panel (UK)",
   "org": "Respondent",
@@ -17536,6 +17980,29 @@
   "entryLevel": false,
   "sector": "Heritage, museums & 3D capture",
   "sponsorship": "check"
+ },
+ {
+  "id": "runway-creative-partners-program",
+  "title": "Runway Creative Partners Program (free Max plan for AI artists)",
+  "org": "Runway",
+  "location": "New York, USA",
+  "region": "Remote",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://runway.com/creative-partners-program",
+  "source": "Runway",
+  "deadline": "",
+  "deadlineNote": "rolling",
+  "fields": [
+   "creative AI",
+   "generative video",
+   "in-kind",
+   "moving image"
+  ],
+  "found": "2026-12-26",
+  "pay": "Free Max plan (in-kind)",
+  "entryLevel": true
  },
  {
   "id": "rutland-science-lab-gallery-tender",
@@ -19561,6 +20028,30 @@
   "entryLevel": true
  },
  {
+  "id": "sussex-ai-phd-studentships-2027",
+  "title": "Sussex AI PhD Studentships 2027 (incl. creative human-AI interaction projects)",
+  "org": "University of Sussex, AI Research Group",
+  "location": "Brighton, UK",
+  "region": "South East",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://www.sussex.ac.uk/study/fees-funding/phd-funding/view/1807-Sussex-AI-PhD-Studentships",
+  "source": "University of Sussex",
+  "deadline": "2027-01-05",
+  "deadlineNote": "23:59 GMT",
+  "fields": [
+   "creative AI",
+   "HCI",
+   "machine learning",
+   "PhD"
+  ],
+  "found": "2026-12-26",
+  "pay": "£21,805/yr stipend + fees waived (UK or international rate)",
+  "entryLevel": true
+ },
+ {
   "id": "sussex-epsrc-informatics-2027",
   "title": "EPSRC Science & Engineering Research Scholarships 2027 (incl. Informatics)",
   "org": "University of Sussex",
@@ -19761,6 +20252,31 @@
   "entryLevel": true,
   "sector": "Heritage, museums & 3D capture",
   "sponsorship": "check"
+ },
+ {
+  "id": "taylor-bennett-summer-stars-2027",
+  "title": "Summer Stars Internship Programme 2027 (paid PR/communications placements)",
+  "org": "Taylor Bennett Foundation",
+  "location": "London, United Kingdom",
+  "region": "London",
+  "type": "Internship",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.taylorbennettfoundation.org/summer-stars-internship-programme/",
+  "source": "Taylor Bennett Foundation / PRmoment",
+  "deadline": "2027-01-04",
+  "deadlineNote": "11:59pm UK time; may close early if oversubscribed",
+  "fields": [
+   "PR",
+   "communications",
+   "internship",
+   "media"
+  ],
+  "found": "2026-12-26",
+  "pay": "paid placements (rate set by host employer)",
+  "entryLevel": true
  },
  {
   "id": "teamlab-year-round-engineer-recruitment",
@@ -20009,6 +20525,32 @@
   "entryLevel": true,
   "sector": "Employers & charities",
   "sponsorship": "check"
+ },
+ {
+  "id": "the-farm-margaret-river-2028-watch",
+  "title": "The Farm Margaret River funded residency, 2028 round (watch)",
+  "org": "The Farm Margaret River",
+  "location": "Margaret River, Australia",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts",
+   "Mobility"
+  ],
+  "url": "https://resartis.org/open-call/the-farm-2027-funded-residency/",
+  "source": "Res Artis",
+  "deadline": "",
+  "deadlineNote": "expected around June 2027 (2027 round closed 1 June 2026, 5pm AWST, 9am UK)",
+  "fields": [
+   "residency",
+   "visual art",
+   "Australia",
+   "funded travel"
+  ],
+  "found": "2026-12-26",
+  "pay": "AUD 15,000 artist fee plus travel",
+  "entryLevel": true
  },
  {
   "id": "the-first-line-spring-2027",
@@ -21379,6 +21921,30 @@
   "entryLevel": true
  },
  {
+  "id": "un-world-oceans-day-photo-2027-watch",
+  "title": "UN World Oceans Day Photo Competition 2027 (watch)",
+  "org": "DivePhotoGuide with UN World Oceans Day",
+  "location": "New York, USA",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://www.divephotoguide.com/wodphoto/",
+  "source": "DivePhotoGuide",
+  "deadline": "",
+  "deadlineNote": "expected mid-April 2027 (2026 deadline: 6 April)",
+  "fields": [
+   "photography",
+   "ocean",
+   "environment",
+   "competition"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
+ },
+ {
   "id": "unchange-ntnu-dc3-hyperspectral-heritage-phd",
   "title": "UNCHANGE MSCA Doctoral Network: PhD on hyperspectral imaging of non-flat cultural heritage objects (DC3, NTNU)",
   "org": "NTNU Department of Computer Science / UNCHANGE MSCA Doctoral Network",
@@ -22101,6 +22667,28 @@
   "entryLevel": true,
   "sector": "Public sector",
   "sponsorship": "check"
+ },
+ {
+  "id": "videoex-2027-call-watch",
+  "title": "Videoex 2027 International Experimental Film & Video Festival: call for entries",
+  "org": "Videoex",
+  "location": "Zurich, Switzerland",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://videoex.ch/videoex/festival-2026/team-2",
+  "source": "videoex.ch (Ausschreibung 2027 page) / FilmRun",
+  "deadline": "",
+  "deadlineNote": "expected around 1 Feb 2027 (estimate from usual schedule; confirm)",
+  "fields": [
+   "experimental film",
+   "video art",
+   "glitch",
+   "moving image"
+  ],
+  "found": "2026-12-26",
+  "entryLevel": true
  },
  {
   "id": "vis-nordic-journal-artistic-research-open-call-watch",
@@ -23505,6 +24093,29 @@
   "entryLevel": true,
   "sector": "Media & culture",
   "sponsorship": "check"
+ },
+ {
+  "id": "youth-music-nextgen-fund-round-15",
+  "title": "Youth Music NextGen Fund, Round 15 (grants up to £3,000 for emerging music creatives)",
+  "org": "Youth Music",
+  "location": "London, UK",
+  "region": "UK-wide",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.youthmusic.org.uk/news/changes-youth-musics-funding-programmes-2027",
+  "source": "Youth Music",
+  "deadline": "2027-03-08",
+  "deadlineNote": "application window 8 Feb - 8 Mar 2027 (UK time); check the closing hour on the NextGen page",
+  "fields": [
+   "music",
+   "sound",
+   "grant",
+   "emerging artists"
+  ],
+  "found": "2026-12-26",
+  "pay": "up to £3,000",
+  "entryLevel": true
  },
  {
   "id": "ysi-2027-commissions-watch",
