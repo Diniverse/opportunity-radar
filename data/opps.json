@@ -6532,6 +6532,31 @@
   "entryLevel": true
  },
  {
+  "id": "emb-embracing-the-ocean-2027-28-watch",
+  "title": "EMBracing the Ocean artist-in-residence 2027–2028 (watch for call)",
+  "org": "European Marine Board",
+  "location": "Ostend, Belgium",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://marineboard.eu/open-calls",
+  "source": "Web search; marineboard.eu open calls and 2026–2027 call page",
+  "deadline": "",
+  "deadlineNote": "expected: new call around Jan 2027; last edition closed 16 Feb 2026 (CET)",
+  "fields": [
+   "ocean",
+   "art-science",
+   "residency",
+   "climate"
+  ],
+  "found": "2026-12-27",
+  "pay": "EUR 10,000 grant",
+  "entryLevel": true
+ },
+ {
   "id": "emergence-magazine-pitches-refuge-seeds",
   "title": "Emergence Magazine: open pitches (featured themes 'Refuge' and 'Seeds & Structures')",
   "org": "Emergence Magazine",
@@ -7081,6 +7106,31 @@
   ],
   "found": "2026-12-01",
   "pay": "ETH doctoral salary (roughly CHF 50k+/yr, set by the ETH scale)",
+  "entryLevel": true
+ },
+ {
+  "id": "eumetsat-conference-2027-early-career-award-watch",
+  "title": "EUMETSAT Meteorological Satellite Conference 2027 – Early Career Scientists Initiative (watch for abstract call)",
+  "org": "EUMETSAT with IPMA",
+  "location": "Lisbon, Portugal",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "PhDs & research",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.eumetsat.int/science/early-career-scientists-initiative",
+  "source": "Web search; eumetsat.int conference 2027 page and Early Career Scientists Initiative page",
+  "deadline": "",
+  "deadlineNote": "expected: abstract deadline published with January 2027 first announcement",
+  "fields": [
+   "earth observation",
+   "satellite data",
+   "conference",
+   "travel award"
+  ],
+  "found": "2026-12-27",
+  "pay": "Travel, accommodation, per diem and free registration for 5 winners",
   "entryLevel": true
  },
  {
@@ -17173,6 +17223,32 @@
   "entryLevel": true
  },
  {
+  "id": "quai-branly-photography-prize-2027",
+  "title": "Musée du quai Branly Photography Prize 2027 (non-European photographers)",
+  "org": "Musée du quai Branly – Jacques Chirac",
+  "location": "Paris, France",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts",
+   "Black & Global Majority"
+  ],
+  "url": "https://demarche.numerique.gouv.fr/commencer/mqb_prixphoto_2027",
+  "source": "Web search; organiser application page (demarche.numerique.gouv.fr) and quaibranly.fr Photography Award page",
+  "deadline": "2027-03-15",
+  "deadlineNote": "23:59 Paris time (CET) = 22:59 UK",
+  "fields": [
+   "photography",
+   "prize",
+   "non-European artists",
+   "museum acquisition"
+  ],
+  "found": "2026-12-27",
+  "pay": "Production grant for winning projects (amount in 2027 rules)",
+  "entryLevel": false
+ },
+ {
   "id": "qub-dfe-phd-2027-watch",
   "title": "Queen's Belfast arts PhD studentships 2027",
   "org": "Queen's University Belfast",
@@ -20150,6 +20226,30 @@
   ],
   "found": "2026-12-09",
   "pay": "UKRI stipend (~£21,805 in 2026/27) + fees",
+  "entryLevel": true
+ },
+ {
+  "id": "sydney-quantum-academy-phd-scholarships-2027-watch",
+  "title": "Sydney Quantum Academy PhD Scholarships – 2027 round (watch)",
+  "org": "Sydney Quantum Academy (Macquarie, UNSW, Sydney, UTS)",
+  "location": "Sydney, Australia",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://sydneyquantum.org/program/sqa-phd-scholarships/",
+  "source": "Web search; sydneyquantum.org PhD Scholarships and PhD Programs pages",
+  "deadline": "",
+  "deadlineNote": "expected: next round opens early 2027 (last round 26 Aug–8 Oct 2026, Sydney time)",
+  "fields": [
+   "quantum computing",
+   "PhD",
+   "international",
+   "Australia"
+  ],
+  "found": "2026-12-27",
+  "pay": "Up to AU$42,754/yr stipend + international fee waiver",
   "entryLevel": true
  },
  {
