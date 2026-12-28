@@ -78,6 +78,30 @@
   "entryLevel": true
  },
  {
+  "id": "a-public-space-writing-fellowship-2027-watch",
+  "title": "A Public Space Writing Fellowship 2027 (watch)",
+  "org": "A Public Space",
+  "location": "Brooklyn, USA",
+  "region": "Remote",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://apublicspace.org/about/fellowships/writing-fellowship",
+  "source": "A Public Space fellowship page; aggregator listings",
+  "deadline": "",
+  "deadlineNote": "expected window 1–31 March 2027 (unconfirmed)",
+  "fields": [
+   "writing",
+   "essays",
+   "poetry",
+   "fiction",
+   "editorial mentoring"
+  ],
+  "found": "2026-12-28",
+  "pay": "$1,000 honorarium",
+  "entryLevel": true
+ },
+ {
   "id": "a4-chengdu-residency-2028",
   "title": "A4 Residency Art Center International Residency Fellowship 2028",
   "org": "A4 Art Museum",
@@ -11090,6 +11114,29 @@
   "entryLevel": false
  },
  {
+  "id": "jfe-soundtracks-2027",
+  "title": "Journal of Folklore and Education 2027 issue: 'Soundtracks: Community, Culture, and Music' (call for submissions)",
+  "org": "Journal of Folklore and Education (Local Learning)",
+  "location": "Online",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://jfepublications.org/for-authors/call-for-submissions/",
+  "source": "JFE call for submissions; American Folklore Society calls listing",
+  "deadline": "2027-02-01",
+  "deadlineNote": "full articles due; US journal, so check the time zone",
+  "fields": [
+   "sound",
+   "music",
+   "community arts",
+   "education",
+   "research"
+  ],
+  "found": "2026-12-28",
+  "entryLevel": true
+ },
+ {
   "id": "jias-writing-fellowship-2027",
   "title": "JIAS Writing Fellowships 2027",
   "org": "Johannesburg Institute for Advanced Study, University of Johannesburg",
@@ -15862,6 +15909,31 @@
   "sponsorship": "check"
  },
  {
+  "id": "oxbelly-fiction-writers-2027",
+  "title": "Oxbelly Retreat 2027: Fiction Writers Programme",
+  "org": "Oxbelly",
+  "location": "Costa Navarino, Greece",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://greekcitytimes.com/2026/12/10/applications-open-for-writing-and-film-programmes-in-greece/",
+  "source": "Greek City Times (Dec 2026); Reedsy retreat listing",
+  "deadline": "2027-01-12",
+  "deadlineNote": "date from one press report; confirm on the official site",
+  "fields": [
+   "fiction",
+   "writing",
+   "retreat",
+   "mentorship"
+  ],
+  "found": "2026-12-28",
+  "pay": "Travel and accommodation covered",
+  "entryLevel": true
+ },
+ {
   "id": "oxford-archaeology-fieldwork-graduate-trainee-2027",
   "title": "Fieldwork Graduate Trainee Programme (6 months)",
   "org": "Oxford Archaeology",
@@ -17250,17 +17322,17 @@
  },
  {
   "id": "qub-dfe-phd-2027-watch",
-  "title": "Queen's Belfast arts PhD studentships 2027",
+  "title": "Queen's Belfast DfE Fully Funded PhD Studentships 2027 (Arts, Humanities & Social Sciences)",
   "org": "Queen's University Belfast",
   "location": "Belfast",
   "region": "Northern Ireland",
   "type": "Funded PhD",
   "label": "PhDs & research",
-  "intlFees": "check",
-  "url": "https://www.qub.ac.uk/home/courses/postgraduate-research/phd-opportunities/dfe-fully-funded-phd-studentships--media-and-broadcast.html",
-  "source": "Queen's University Belfast",
-  "deadline": "",
-  "deadlineNote": "expected Jan 2027",
+  "intlFees": "covered",
+  "url": "https://www.jobs.ac.uk/job/DTZ536/fully-funded-phd-studentships-2027",
+  "source": "jobs.ac.uk (QUB DfE studentships 2027); QUB AHSS DfE page",
+  "deadline": "2027-01-14",
+  "deadlineNote": "14 Jan 2027 per jobs.ac.uk listing DTZ536; final decisions March 2027",
   "fields": [
    "PhD",
    "Northern Ireland",
@@ -19186,6 +19258,30 @@
    "digital practice"
   ],
   "found": "2026-12-02",
+  "entryLevel": true
+ },
+ {
+  "id": "solitude-web-residency-23-manuals-2027",
+  "title": "Web Residencies No. 23: 'WHAT IF …? Manuals for Uncertain Times' (online, with C-LAB Taipei)",
+  "org": "Akademie Schloss Solitude with C-LAB (Taiwan Contemporary Culture Lab)",
+  "location": "Stuttgart, Germany",
+  "region": "Remote",
+  "type": "Residency / open call",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://application.akademie-solitude.de/fellowship-information/web-residencies",
+  "source": "Akademie Schloss Solitude Web Residencies page",
+  "deadline": "2027-01-15",
+  "deadlineNote": "14:00 CET (13:00 UK)",
+  "fields": [
+   "creative coding",
+   "net art",
+   "AI",
+   "speculative design",
+   "online residency"
+  ],
+  "found": "2026-12-28",
+  "pay": "€2,400 grant",
   "entryLevel": true
  },
  {
