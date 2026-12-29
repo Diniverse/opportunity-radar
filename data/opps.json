@@ -764,6 +764,30 @@
   "entryLevel": true
  },
  {
+  "id": "aho-industrial-design-ai-phd-2027",
+  "title": "PhD Research Fellowship: Industrial Design and Artificial Intelligence (AHO, Jobbnorge 312858)",
+  "org": "Oslo School of Architecture and Design (AHO), Institute of Design",
+  "location": "Oslo, Norway",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "covered",
+  "url": "https://www.jobbnorge.no/en/available-jobs/job/312858/phd-research-fellowship",
+  "source": "Jobbnorge; Cumulus; Academic Positions",
+  "deadline": "2027-02-01",
+  "deadlineNote": "Monday 1 Feb 2027 (CET, an hour ahead of UK); start 1 Sept 2027",
+  "fields": [
+   "AI",
+   "design",
+   "3D",
+   "research"
+  ],
+  "found": "2026-12-29",
+  "pay": "Salaried PhD fellow post (Norwegian state scale)",
+  "entryLevel": true
+ },
+ {
   "id": "ai-creativity-edited-collection-curtin-2027",
   "title": "Call for chapters: 'AI and Creativity: Authorship, Identity and Practice in AI-Mediated Creative Work'",
   "org": "Curtin University editors (Sonia Tascon, Kara-Jane Lombard, Janey Umback)",
@@ -783,30 +807,6 @@
    "authorship"
   ],
   "found": "2026-12-21",
-  "entryLevel": true
- },
- {
-  "id": "aiav-fellowship-2027-watch",
-  "title": "Akiyoshidai International Art Village AIR Fellowship (next round)",
-  "org": "Akiyoshidai International Art Village (AIAV)",
-  "location": "Mine, Yamaguchi, Japan",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Art & open calls",
-  "focus": [
-   "Mobility"
-  ],
-  "url": "https://aiav.jp/en/tag/opencall",
-  "source": "AIAV / AIR-J",
-  "deadline": "",
-  "deadlineNote": "expected Dec 2026 – 31 Jan 2027 (based on 2025 and 2026 cycles; JST = GMT+9)",
-  "fields": [
-   "residency",
-   "Japan",
-   "fellowship",
-   "any discipline"
-  ],
-  "found": "2026-11-30",
   "entryLevel": true
  },
  {
@@ -1350,6 +1350,30 @@
   "entryLevel": true
  },
  {
+  "id": "ari-color-inquiry-fall-2027",
+  "title": "Art/Research International special issue (Fall 2027): Color Inquiry",
+  "org": "Art/Research International (University of Alberta)",
+  "location": "Edmonton, Canada",
+  "region": "Remote",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://journals.library.ualberta.ca/ari/index.php/ari/announcement/view/365",
+  "source": "ARI journal announcement",
+  "deadline": "",
+  "deadlineNote": "abstract deadline not stated; check the full call",
+  "fields": [
+   "artistic research",
+   "colour",
+   "photography",
+   "writing"
+  ],
+  "found": "2026-12-29",
+  "entryLevel": true
+ },
+ {
   "id": "aries-dtp-coastal-marine-phd-2027",
   "title": "ARIES NERC DTP PhD Studentships (October 2027): coastal, estuarine & marine projects",
   "org": "ARIES Doctoral Training Partnership (UEA, Plymouth, Essex, Kent and partners)",
@@ -1613,6 +1637,31 @@
   ],
   "found": "2026-11-20",
   "pay": "CARFAC artist fee + 3%",
+  "entryLevel": true
+ },
+ {
+  "id": "artlink-fort-dunree-international-residency-2027",
+  "title": "Artlink Fort Dunree Residencies 2027: international artist place",
+  "org": "Artlink",
+  "location": "Buncrana, Ireland",
+  "region": "Ireland",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://visualartists.ie/advert/open-call-2027-residency-at-artlink",
+  "source": "Visual Artists Ireland; IFTN; ReviewedByArtists",
+  "deadline": "2027-01-12",
+  "deadlineNote": "12 midnight Irish time (GMT), 12 January 2027; decisions by end Feb 2027",
+  "fields": [
+   "residency",
+   "coast",
+   "visual art",
+   "research"
+  ],
+  "found": "2026-12-29",
+  "pay": "EUR 7,500 all-in award",
   "entryLevel": true
  },
  {
@@ -4794,6 +4843,30 @@
   "entryLevel": false,
   "sector": "Media & culture",
   "sponsorship": "check"
+ },
+ {
+  "id": "colorado-review-cover-art-photography",
+  "title": "Colorado Review: cover art (photography), rolling call",
+  "org": "Colorado Review (Colorado State University)",
+  "location": "Fort Collins, USA",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://coloradoreview.submittable.com/submit/260790/cover-art-photography",
+  "source": "Colorado Review Submittable; Duotrope",
+  "deadline": "",
+  "deadlineNote": "rolling, considered year-round",
+  "fields": [
+   "photography",
+   "magazine",
+   "publication"
+  ],
+  "found": "2026-12-29",
+  "pay": "USD 100 per cover",
+  "entryLevel": true
  },
  {
   "id": "commonwealth-short-story-prize-2027-watch",
@@ -9094,10 +9167,10 @@
   "focus": [
    "Mobility"
   ],
-  "url": "https://www.e-flux.com/announcements/6785727/foundation-of-lower-saxony-grant-for-media-art",
+  "url": "https://hausmedienkunst.de/en/about-us/grants/",
   "source": "Haus für Medienkunst grants page; e-flux and noemalab listings of past rounds",
-  "deadline": "2027-02-27",
-  "deadlineNote": "Window 19 Dec 2026 to 27 Feb 2027, 23:59 CET (22:59 UK). One listing says 25 Feb, so confirm on the live call.",
+  "deadline": "2027-02-25",
+  "deadlineNote": "25 Feb 2027, 23:59 CET (22:59 UK), per the Haus fuer Medienkunst grants page and e-flux; one aggregator says 26/27 Feb, trust the organiser's date",
   "fields": [
    "media art",
    "moving image",
@@ -11309,6 +11382,28 @@
   "sponsorship": "check"
  },
  {
+  "id": "jsta-audiovisual-essays-open-call",
+  "title": "Journal of Science and Technology of the Arts: audiovisual essay submissions (always open)",
+  "org": "Journal of Science and Technology of the Arts (Universidade Católica Portuguesa, School of Arts)",
+  "location": "Porto, Portugal",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://journals.ucp.pt/index.php/jsta/callforpapers",
+  "source": "JSTA call for papers page",
+  "deadline": "",
+  "deadlineNote": "rolling",
+  "fields": [
+   "video essay",
+   "artistic research",
+   "art and technology",
+   "moving image"
+  ],
+  "found": "2026-12-29",
+  "entryLevel": true
+ },
+ {
   "id": "kaggle-google-quantum-circuit-compilation",
   "title": "Google Quantum AI: Verifiable Quantum Circuit Compilation (Kaggle competition)",
   "org": "Google Quantum AI / Kaggle",
@@ -11354,6 +11449,31 @@
   "found": "2026-12-05",
   "entryLevel": true,
   "cost": "Visa costs probably not covered"
+ },
+ {
+  "id": "kala-fellowship-2027-28",
+  "title": "Kala Fellowship 2027-28 (multimedia artists, Berkeley)",
+  "org": "Kala Art Institute",
+  "location": "Berkeley, USA",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.kala.org/residencies/fellowship-program/application-guidelines/",
+  "source": "Kala Art Institute fellowship pages",
+  "deadline": "2027-03-01",
+  "deadlineNote": "Free window 1 Jan to 1 Mar 2027; final deadline 1 Apr 2027 with USD 25 fee (Pacific Time, 8 hours behind UK)",
+  "fields": [
+   "printmaking",
+   "digital media",
+   "residency",
+   "new media"
+  ],
+  "found": "2026-12-29",
+  "pay": "USD 3,000 stipend + 1 month housing",
+  "entryLevel": true
  },
  {
   "id": "kala-media-arts-fellowship-2027",
@@ -19775,6 +19895,31 @@
   ],
   "found": "2026-11-24",
   "pay": "€2,000 (large-scale) or €900 (public square)",
+  "entryLevel": true
+ },
+ {
+  "id": "strange-horizons-art-commissions",
+  "title": "Strange Horizons: paid art commissions for speculative fiction (portfolio call)",
+  "org": "Strange Horizons",
+  "location": "Online, USA",
+  "region": "Remote",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://strangehorizons.com/submit/art-guidelines/",
+  "source": "Strange Horizons art guidelines",
+  "deadline": "",
+  "deadlineNote": "rolling",
+  "fields": [
+   "illustration",
+   "speculative",
+   "digital art",
+   "magazine"
+  ],
+  "found": "2026-12-29",
+  "pay": "about USD 200 per artwork",
   "entryLevel": true
  },
  {
