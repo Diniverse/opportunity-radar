@@ -788,6 +788,29 @@
   "entryLevel": true
  },
  {
+  "id": "ahrc-createch-icure-engage-feb-2027",
+  "title": "AHRC CreaTech ICURe Engage (February 2027 cohort)",
+  "org": "Innovate UK Business Connect / SETsquared (AHRC)",
+  "location": "Bristol, UK",
+  "region": "UK-wide",
+  "type": "Accelerator / support",
+  "label": "Studio & startup support",
+  "focus": [],
+  "url": "https://iuk-business-connect.org.uk/opportunities/ahrc-createch-icure-engage-february-2027/",
+  "source": "Innovate UK Business Connect opportunity page and key-dates guidance",
+  "deadline": "2027-01-22",
+  "deadlineNote": "22 Jan 2027, 17:00 GMT (listing) or 23:59 (guidance); programme runs 11 Feb – 8 Mar 2027",
+  "fields": [
+   "creative tech",
+   "commercialisation",
+   "XR",
+   "research",
+   "start-up"
+  ],
+  "found": "2026-12-30",
+  "entryLevel": true
+ },
+ {
   "id": "ai-creativity-edited-collection-curtin-2027",
   "title": "Call for chapters: 'AI and Creativity: Authorship, Identity and Practice in AI-Mediated Creative Work'",
   "org": "Curtin University editors (Sonia Tascon, Kara-Jane Lombard, Janey Umback)",
@@ -3635,6 +3658,28 @@
   ],
   "found": "2026-12-01",
   "pay": "CA$0.35-0.45/word",
+  "entryLevel": true
+ },
+ {
+  "id": "cac-geneve-agora-2027",
+  "title": "Agora 2027: A Gathering of Art and Philosophy (online programme)",
+  "org": "Centre d'Art Contemporain Genève",
+  "location": "Geneva, Switzerland",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://centre.ch/en/exhibitions/agora-open-call",
+  "source": "e-flux announcement (Call for applications: Agora, 2027 edition)",
+  "deadline": "2026-12-31",
+  "deadlineNote": "31 Dec 2026 (Geneva, CET = 23:00 UK if the deadline is midnight)",
+  "fields": [
+   "artistic research",
+   "philosophy",
+   "writing",
+   "online"
+  ],
+  "found": "2026-12-30",
   "entryLevel": true
  },
  {
@@ -8938,6 +8983,29 @@
   "sponsorship": "check"
  },
  {
+  "id": "guardian-positive-action-scheme-2027-watch",
+  "title": "Guardian Positive Action Scheme 2027: paid journalism work experience (watch)",
+  "org": "Guardian News & Media",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Internship",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.journoresources.org.uk/opportunities/the-guardian-positive-action-scheme-environment/",
+  "source": "Journo Resources listings for the 2025/2026 schemes",
+  "deadline": "",
+  "deadlineNote": "expected to open early 2027 (2026 deadline was 29 Mar)",
+  "fields": [
+   "journalism",
+   "writing",
+   "media"
+  ],
+  "found": "2026-12-30",
+  "entryLevel": true
+ },
+ {
   "id": "guildhe-communications-officer-remote",
   "title": "Communications Officer (remote)",
   "org": "GuildHE",
@@ -9278,6 +9346,29 @@
   "found": "2026-11-11",
   "sector": "Creative, XR & games",
   "sponsorship": "check"
+ },
+ {
+  "id": "help-musicians-fast-track",
+  "title": "Help Musicians Fast Track awards (up to £500)",
+  "org": "Help Musicians",
+  "location": "London, UK",
+  "region": "UK-wide",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://www.helpmusicians.org.uk/get-support/develop-as-a-musician/fast-track-grants",
+  "source": "Help Musicians Fast Track page and application guidance",
+  "deadline": "",
+  "deadlineNote": "several rounds a year; check the next round",
+  "fields": [
+   "music",
+   "sound",
+   "recording",
+   "release"
+  ],
+  "found": "2026-12-30",
+  "pay": "up to £500",
+  "entryLevel": true
  },
  {
   "id": "henry-moore-institute-visiting-fellowships-2027-watch",
@@ -10999,6 +11090,29 @@
   "found": "2026-11-28",
   "pay": "£1m contract (est.)",
   "entryLevel": false
+ },
+ {
+  "id": "ixda-teaching-design-after-genai-2027",
+  "title": "IxD&A special issue: 'Teaching Design After Generative AI: Rethinking Knowledge, Skills, and Pedagogy'",
+  "org": "Interaction Design & Architecture(s) Journal (IxD&A)",
+  "location": "Rome, Italy",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://ixdea.org/",
+  "source": "IxD&A call shared by guest editors; DOAJ listing (no APCs)",
+  "deadline": "2027-02-21",
+  "deadlineNote": "21 Feb 2027; publication summer 2027",
+  "fields": [
+   "AI",
+   "design education",
+   "immersive design",
+   "HCI",
+   "research"
+  ],
+  "found": "2026-12-30",
+  "entryLevel": true
  },
  {
   "id": "jaclr-communities-in-fiction-2027",
@@ -15978,6 +16092,28 @@
   "entryLevel": true
  },
  {
+  "id": "our-city-hull-2027-watch",
+  "title": "Our City 2027, Hull: register interest (watch for artist call-outs)",
+  "org": "Back to Ours (with Hull City Council)",
+  "location": "Hull, UK",
+  "region": "Hull & East Yorkshire",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://news.hull.gov.uk/08/10/2026/our-city-confirmed-to-return-to-hull-in-march-2027/",
+  "source": "Hull City Council news (8 Oct 2026)",
+  "deadline": "",
+  "deadlineNote": "event 13 Mar 2027; no call yet",
+  "fields": [
+   "community arts",
+   "performance",
+   "projection",
+   "Hull"
+  ],
+  "found": "2026-12-30",
+  "entryLevel": true
+ },
+ {
   "id": "our-stories-redefined-2027-flash",
   "title": "2027 Our Stories Redefined: An Anthology of African Writing (Flash Fiction Edition)",
   "org": "Mystery Publishers Limited",
@@ -16268,6 +16404,28 @@
   "entryLevel": true,
   "sector": "Public sector",
   "sponsorship": "no"
+ },
+ {
+  "id": "parse-conference-2027-leave-earth",
+  "title": "PARSE conference 2027: 'How to Leave Earth and Come Back Again?' (call for contributions)",
+  "org": "PARSE, University of Gothenburg",
+  "location": "Gothenburg, Sweden",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Calls for papers & festivals",
+  "focus": [],
+  "url": "https://www.e-flux.com/announcements/6788830/open-call-for-conference-submissions",
+  "source": "e-flux announcement (PARSE open call for conference submissions)",
+  "deadline": "2027-02-26",
+  "deadlineNote": "26 Feb 2027 (CET); conference 17–19 Nov 2027",
+  "fields": [
+   "artistic research",
+   "space",
+   "futures",
+   "speculative practice"
+  ],
+  "found": "2026-12-30",
+  "entryLevel": true
  },
  {
   "id": "pathways-to-planning-2027",
@@ -20716,6 +20874,32 @@
   "sponsorship": "check"
  },
  {
+  "id": "terra-med-cofund-phd-2027",
+  "title": "TERRA-MED MSCA COFUND: 33 PhD positions in water, land and energy for Mediterranean climate resilience",
+  "org": "TERRA-MED consortium (Euroregion Pyrenees-Mediterranean)",
+  "location": "Barcelona, Spain",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [
+   "Mobility"
+  ],
+  "intlFees": "covered",
+  "url": "https://terra-med.euroregio.eu/",
+  "source": "TERRA-MED programme site; researchersjob.com and ApplyKite listings",
+  "deadline": "2026-12-31",
+  "deadlineNote": "31 Dec 2026 (CET = 23:00 UK if midnight); confirm the exact time on the call page",
+  "fields": [
+   "coastal",
+   "remote sensing",
+   "climate resilience",
+   "energy",
+   "ecology"
+  ],
+  "found": "2026-12-30",
+  "entryLevel": true
+ },
+ {
   "id": "tft-site-data-capture-technician",
   "title": "Site Data Capture Technician",
   "org": "TFT",
@@ -21510,6 +21694,30 @@
   "found": "2026-11-27",
   "pay": "Honorarium (SAR 37,500 in the 2026 edition) plus flight, hotel and meals",
   "entryLevel": false
+ },
+ {
+  "id": "tuwien-iva3d-gaussian-splatting-phd",
+  "title": "Fully funded PhD (praedoc): IVA3D – instant visualisation of massive 3D data incl. 3D Gaussian Splatting",
+  "org": "TU Wien, Institute of Visual Computing & Human-Centered Technology",
+  "location": "Vienna, Austria",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://applications.cg.tuwien.ac.at/node/5",
+  "source": "TU Wien Computer Graphics applications page",
+  "deadline": "",
+  "deadlineNote": "no deadline in the listing: open until filled, so apply soon",
+  "fields": [
+   "Gaussian splatting",
+   "point clouds",
+   "real-time graphics",
+   "3D capture",
+   "research"
+  ],
+  "found": "2026-12-30",
+  "entryLevel": true
  },
  {
   "id": "twente-edge-ai-wildlife-monitoring-phd-2027",
