@@ -4546,6 +4546,30 @@
   "cost": "Paid CHI 2027 workshop/conference registration (Gary Marsden Travel Award can cover it)"
  },
  {
+  "id": "chineke-composer-in-residence-2027-28",
+  "title": "Chineke! Composer in Residence 2027/28",
+  "org": "Chineke! Foundation",
+  "location": "London, UK",
+  "region": "London",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.chineke.org/composer-in-residence",
+  "source": "Chineke! website",
+  "deadline": "2027-01-29",
+  "deadlineNote": "17:00 GMT, 29 Jan 2027",
+  "fields": [
+   "music",
+   "composition",
+   "orchestral",
+   "sound"
+  ],
+  "found": "2026-12-31",
+  "entryLevel": false
+ },
+ {
   "id": "chizi-wigwe-african-futurism-prize-2027-watch",
   "title": "Chizi Wigwe Prize for African Futurism (next edition, watch)",
   "org": "1952 Africa Foundation with HOW Foundation",
@@ -5806,6 +5830,30 @@
    "Screening"
   ],
   "found": "2026-11-12",
+  "entryLevel": true
+ },
+ {
+  "id": "dek-unu-march-2027-edition",
+  "title": "Dek Unu Magazine: International Call for Photography (March 2027 edition)",
+  "org": "Dek Unu Magazine",
+  "location": "Venice, USA",
+  "region": "Remote",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts"
+  ],
+  "url": "https://artdeadline.com/ops/dekunu/",
+  "source": "ArtDeadline listing (posted 28 Dec 2026)",
+  "deadline": "2027-01-20",
+  "deadlineNote": "20 Jan 2027 international deadline (US time; end of day ET is about 05:00 UK on 21 Jan)",
+  "fields": [
+   "photography",
+   "fine art photography",
+   "magazine",
+   "publication"
+  ],
+  "found": "2026-12-31",
   "entryLevel": true
  },
  {
@@ -7221,6 +7269,30 @@
    "media studies"
   ],
   "found": "2026-12-02",
+  "entryLevel": true
+ },
+ {
+  "id": "essex-ktp-spatial-computing-ai-engineer",
+  "title": "Spatial Computing and AI Engineer (KTP Associate): Gaussian splat models of railway stations",
+  "org": "University of Essex (Knowledge Transfer Partnership)",
+  "location": "Rayleigh, UK",
+  "region": "East of England",
+  "type": "Job",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://www.jobs.ac.uk/job/DSX345/spatial-computing-and-artificial-intelligence-engineer-ktp-associate",
+  "source": "jobs.ac.uk",
+  "deadline": "",
+  "deadlineNote": "closing date not shown; check the jobs.ac.uk listing",
+  "fields": [
+   "Gaussian splatting",
+   "spatial computing",
+   "AI",
+   "AR/VR",
+   "3D capture"
+  ],
+  "found": "2026-12-31",
+  "pay": "£41,780–£51,780",
   "entryLevel": true
  },
  {
@@ -9237,8 +9309,8 @@
   ],
   "url": "https://hausmedienkunst.de/en/about-us/grants/",
   "source": "Haus für Medienkunst grants page; e-flux and noemalab listings of past rounds",
-  "deadline": "2027-02-25",
-  "deadlineNote": "25 Feb 2027, 23:59 CET (22:59 UK), per the Haus fuer Medienkunst grants page and e-flux; one aggregator says 26/27 Feb, trust the organiser's date",
+  "deadline": "2027-02-27",
+  "deadlineNote": "Application period 19 Dec 2026 to 27 Feb 2027, 23:59 CET (22:59 UK), per the e-flux announcement of the 2027 call",
   "fields": [
    "media art",
    "moving image",
@@ -13191,6 +13263,33 @@
   "entryLevel": true
  },
  {
+  "id": "macquarie-nthu-cultural-cold-war-phd-2027",
+  "title": "Global PhD: Engendering the Cultural Cold War – censorship and cultural flows between Taiwan and Australia",
+  "org": "Macquarie University and National Tsing Hua University",
+  "location": "Hsinchu, Taiwan",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [
+   "Mobility"
+  ],
+  "intlFees": "covered",
+  "url": "https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/scholarship-opportunities/scholarship-search/global-phd-in-engendering-the-cultural-cold-war",
+  "source": "Macquarie University scholarship listing",
+  "deadline": "2027-01-08",
+  "deadlineNote": "",
+  "fields": [
+   "media history",
+   "film",
+   "censorship",
+   "cultural studies",
+   "research"
+  ],
+  "found": "2026-12-31",
+  "pay": "AUD 40,900 p.a. at Macquarie (2027 rate); NTD 15,000/month at NTHU",
+  "entryLevel": true
+ },
+ {
   "id": "magic-lantern-mervyn-heard-award-2026",
   "title": "Mervyn Heard Award (magic lantern / optical projection work in progress)",
   "org": "The Magic Lantern Society",
@@ -14042,6 +14141,32 @@
   ],
   "found": "2026-11-24",
   "pay": "AUD ~37,145/yr stipend; tuition scholarship may be packaged",
+  "entryLevel": true
+ },
+ {
+  "id": "mongabay-eva-tan-fellowship-2027",
+  "title": "Mongabay Y. Eva Tan Conservation Reporting Fellowship 2027 (English programme)",
+  "org": "Mongabay",
+  "location": "Menlo Park, USA",
+  "region": "Remote",
+  "type": "Grant / bursary",
+  "label": "Art & open calls",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://mongabay.org/opportunity/the-y-eva-tan-conservation-reporting-fellowship/",
+  "source": "Mongabay fellowship page; SEJ and fundsforNGOs listings",
+  "deadline": "2027-02-05",
+  "deadlineNote": "Applications 10 Dec 2026 to 5 Feb 2027; time zone not stated (assume US Pacific, 08:00 UK next day)",
+  "fields": [
+   "environmental journalism",
+   "writing",
+   "conservation",
+   "ecology",
+   "ocean"
+  ],
+  "found": "2026-12-31",
+  "pay": "About $500/month for 6 months (aggregator figure)",
   "entryLevel": true
  },
  {
@@ -15704,6 +15829,29 @@
   "entryLevel": true
  },
  {
+  "id": "om-fish-hackweek-2027",
+  "title": "OM-Fish HackWeek 2027: ocean model data for fisheries (virtual)",
+  "org": "NOAA Fisheries (NMFS Open Science)",
+  "location": "Silver Spring, USA",
+  "region": "Remote",
+  "type": "Residency / open call",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://nmfs-opensci.github.io/om-fish-2027/",
+  "source": "NMFS Open Science event site",
+  "deadline": "",
+  "deadlineNote": "event Feb 2027; application deadline not yet confirmed",
+  "fields": [
+   "ocean",
+   "climate data",
+   "Python",
+   "hackathon",
+   "data visualisation"
+  ],
+  "found": "2026-12-31",
+  "entryLevel": true
+ },
+ {
   "id": "omenana-next-window",
   "title": "Omenana Speculative Fiction Magazine: next submissions window (watch)",
   "org": "Omenana",
@@ -16089,6 +16237,31 @@
   ],
   "found": "2026-12-01",
   "pay": "NZ$34,128/yr + tuition waiver",
+  "entryLevel": true
+ },
+ {
+  "id": "otago-shelf-sea-extreme-weather-phd-2027",
+  "title": "PhD: Impact of extreme weather events on shelf sea physics in Aotearoa New Zealand",
+  "org": "University of Otago, Department of Marine Science / Physics",
+  "location": "Dunedin, New Zealand",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.otago.ac.nz/international/future-students/subjects-courses/postgraduate-study/research-opportunities/impact-of-extreme-weather-events-on-shelf-sea-physics-in-aotearoa-new-zealand-physical-oceanography",
+  "source": "University of Otago research opportunities; EGU jobs repost",
+  "deadline": "",
+  "deadlineNote": "rolling: start Q1 or Q2 2027; email Dr Robert Smith with CV, transcripts and research statement",
+  "fields": [
+   "ocean",
+   "coastal",
+   "numerical modelling",
+   "climate",
+   "research"
+  ],
+  "found": "2026-12-31",
+  "pay": "NZ$35,000 p.a. tax-free + tuition (per EGU repost)",
   "entryLevel": true
  },
  {
@@ -18641,6 +18814,31 @@
   "found": "2026-11-11",
   "sector": "Creative, XR & games",
   "sponsorship": "check"
+ },
+ {
+  "id": "sam-residencies-cycle-5-watch",
+  "title": "Singapore Art Museum Residencies: next open call (Cycle 5, watch)",
+  "org": "Singapore Art Museum",
+  "location": "Singapore, Singapore",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://singaporeartmuseum.sg/Residencies/Announcements/Open-Call-Cycle-4",
+  "source": "Singapore Art Museum; e-flux; ArtsHub",
+  "deadline": "",
+  "deadlineNote": "expected: next call around mid-2028 (Cycle 4 closed 30 Sep 2026, 23:59 GMT+8)",
+  "fields": [
+   "residency",
+   "research",
+   "visual art",
+   "curating"
+  ],
+  "found": "2026-12-31",
+  "pay": "S$1,500/month + flight + housing",
+  "entryLevel": true
  },
  {
   "id": "sanford-lab-surf-air-2028-watch",
