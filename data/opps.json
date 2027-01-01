@@ -25105,5 +25105,131 @@
   "pay": "Funding packages generally available, not guaranteed",
   "entryLevel": true,
   "cost": "Application fee applies (CA$103 listed for another Concordia PhD; confirm)"
+ },
+ {
+  "id": "nz-skilled-migrant-residence",
+  "title": "New Zealand Skilled Migrant residence (6 points plus a skilled job)",
+  "org": "Immigration New Zealand",
+  "location": "Wellington, New Zealand",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/",
+  "source": "immigration.govt.nz (checked 1 Jan 2027)",
+  "deadline": "",
+  "deadlineNote": "rolling; 6 points and a skilled job or offer with an accredited employer; age 55 or under",
+  "fields": [
+   "PR pathway",
+   "New Zealand",
+   "residence"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "visaRoute": "NZ Skilled Migrant Category",
+  "cost": "From NZ$6,450 government fee"
+ },
+ {
+  "id": "canada-experience-class-pr",
+  "title": "Canadian Experience Class: PR after one year of skilled work in Canada",
+  "org": "Immigration, Refugees and Citizenship Canada (IRCC)",
+  "location": "Ottawa, Ontario, Canada",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html",
+  "source": "canada.ca (checked 1 Jan 2027); score from third-party draw trackers",
+  "deadline": "",
+  "deadlineNote": "rolling draws; last reported cut-off 550 on 9 Dec 2026",
+  "fields": [
+   "PR pathway",
+   "Canada",
+   "Express Entry"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "visaRoute": "Canadian Experience Class",
+  "cost": "Government and language-test fees apply"
+ },
+ {
+  "id": "canada-express-entry-french",
+  "title": "Canada Express Entry: French-language draws (much lower cut-off)",
+  "org": "Immigration, Refugees and Citizenship Canada (IRCC)",
+  "location": "Ottawa, Ontario, Canada",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html",
+  "source": "canada.ca (checked 1 Jan 2027); score from third-party draw trackers",
+  "deadline": "",
+  "deadlineNote": "rolling draws; last reported cut-off 424 on 16 Dec 2026, against 547 for STEM. Needs French NCLC 7 in all four skills",
+  "fields": [
+   "PR pathway",
+   "Canada",
+   "French"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "visaRoute": "Express Entry French category",
+  "cost": "Government and language-test fees apply"
+ },
+ {
+  "id": "australia-points-test-pr-2027",
+  "title": "Australia skilled visas (189, 190, 491): new points test from 1 July 2027",
+  "org": "Australian Department of Home Affairs",
+  "location": "Canberra, Australia",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.legal500.com/intelligence/australia/immigration/new-skilled-migration-points-test-what-changes-on-1-july-2027",
+  "source": "Legal 500 law-firm summary (checked 1 Jan 2027); not confirmed on Home Affairs",
+  "deadline": "",
+  "deadlineNote": "new test applies from 1 July 2027; expressions of interest for it open 2 April 2027. New pass mark not announced",
+  "fields": [
+   "PR pathway",
+   "Australia",
+   "points test"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "visaRoute": "Australia 189 / 190 / 491",
+  "cost": "Government, skills-assessment and English-test fees apply"
+ },
+ {
+  "id": "australia-national-innovation-visa-858",
+  "title": "Australia National Innovation visa (858): direct PR, arts included",
+  "org": "Australian Department of Home Affairs",
+  "location": "Canberra, Australia",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.migration.qld.gov.au/visa-options/national-innovation-visa",
+  "source": "Queensland Government migration page; agent guides (checked 1 Jan 2027)",
+  "deadline": "",
+  "deadlineNote": "by invitation after an expression of interest; Queensland nominations for 2026-27 due to reopen",
+  "fields": [
+   "PR pathway",
+   "Australia",
+   "arts",
+   "talent visa"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": false,
+  "visaRoute": "Australia National Innovation 858",
+  "cost": "Government fees apply"
  }
 ]
