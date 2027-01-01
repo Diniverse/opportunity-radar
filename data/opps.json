@@ -23438,6 +23438,32 @@
   "entryLevel": true
  },
  {
+  "id": "villa-albertine-general-call-2028",
+  "title": "Villa Albertine residencies 2028: general call for applications",
+  "org": "Villa Albertine",
+  "location": "New York, USA",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www2.fundsforngos.org/fellowships/applications-open-villa-albertine-residency-program/",
+  "source": "fundsforNGOs / villa-albertine.org",
+  "deadline": "2027-01-21",
+  "deadlineNote": "23:59 Paris time (22:59 UK)",
+  "fields": [
+   "residency",
+   "writing",
+   "new media",
+   "research",
+   "AI"
+  ],
+  "found": "2027-01-01",
+  "pay": "Travel, housing, daily living allowance and insurance",
+  "entryLevel": false
+ },
+ {
   "id": "vis-nordic-journal-artistic-research-open-call-watch",
   "title": "VIS – Nordic Journal for Artistic Research, next open call for expositions",
   "org": "VIS / Stockholm University of the Arts (Uniarts)",
@@ -24644,6 +24670,29 @@
   "found": "2026-12-04",
   "entryLevel": true,
   "cost": "In-person presentation; registration fee not yet published and no waiver found"
+ },
+ {
+  "id": "xu-bing-space-art-residency-watch",
+  "title": "Xu Bing Space Art Residency Program: art on the SCA-3 satellite (watch for next call)",
+  "org": "Xu Bing Studio / Star Chain of Arts Project",
+  "location": "Beijing, China",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://xubing.com/en/news/details/762",
+  "source": "xubing.com",
+  "deadline": "",
+  "deadlineNote": "watch: last call closed 31 Dec 2025; next round not yet announced",
+  "fields": [
+   "space",
+   "satellite",
+   "earth observation",
+   "new media",
+   "art-science"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true
  },
  {
   "id": "y-not-festival-2027-band-app",
