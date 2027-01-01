@@ -1,65 +1,138 @@
 [
  {
-  "id": "auto-098ab2c87267",
-  "title": "Halcyon Climate Innovation Program in Mexico 2027",
+  "id": "auto-f1f3d79f5847",
+  "title": "AfricaTech Prize 2027 for African Startups",
   "org": "Opportunity Desk",
   "location": "See listing",
   "region": "International",
-  "type": "Residency / open call",
+  "type": "Accelerator / support",
   "label": "Studio & startup support",
-  "focus": [],
-  "url": "https://opportunitydesk.org/2026/12/31/halcyon-climate-innovation-program-in-mexico-2027/",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
   "source": "Opportunity Desk (auto)",
-  "note": "Deadline: February 16, 2027 Applications are open for the Halcyon Climate Innovation Program in Mexico 2027. The Halcyon 2027 Climate Innovation program in Mexico is aimed at founders across the country who develop solutions to address urgent challenges related to climate change adaptation and strengthening climate res…",
-  "deadline": "2027-02-16",
+  "note": "Deadline: February 10, 2027 Applications are open for the AfricaTech Prize 2027. The AfricaTech Prize recognizes African startups that use technology to address major economic, social, and environmental challenges across the continent. Since 2022, this Prize has highlighted Africa’s entrepreneurial talent and connected…",
+  "deadline": "2027-02-10",
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "climate",
+   "Africa",
    "auto-found"
   ],
-  "found": "2026-12-31",
+  "found": "2027-01-01",
   "entryLevel": true,
   "auto": true
  },
  {
-  "id": "auto-d48d686e55b6",
-  "title": "EJN Virtual Media Workshop on Methane Reporting 2027",
+  "id": "auto-6b1f68e29b18",
+  "title": "One Family Foundation Regional Engagement Fellow – Europe 2027",
   "org": "Opportunity Desk",
   "location": "See listing",
   "region": "International",
   "type": "Residency / open call",
   "label": "Art & open calls",
   "focus": [],
-  "url": "https://opportunitydesk.org/2026/12/31/ejn-virtual-media-workshop-on-methane-reporting-2027/",
+  "url": "https://opportunitydesk.org/2027/01/01/one-family-foundation-regional-engagement-fellow-europe-2027/",
   "source": "Opportunity Desk (auto)",
-  "note": "Deadline: January 15, 2027 Applications are open for the EJN Virtual Media Workshop on Methane Reporting 2027. Control of methane emissions needs public discussion, support from industry and enabling policies, all of which can be catalyzed through media coverage. To spark such coverage in southeast Asia, the Earth Jour…",
-  "deadline": "2027-01-15",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "note": "Deadline: Unspecified Applications are open for the One Family Foundation Regional Engagement Fellow – Europe 2027. The Regional Engagement Fellow will support the Regional Coordinator in engaging with governments, regional institutions, and ecosystem partners. The role is designed to provide exposure to regional socia…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "auto-found"
   ],
-  "found": "2026-12-31",
+  "found": "2027-01-01",
   "entryLevel": true,
   "auto": true
  },
  {
-  "id": "auto-50ca7fe419fa",
-  "title": "EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India",
+  "id": "auto-c8402b1e88bf",
+  "title": "National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027",
   "org": "Opportunity Desk",
   "location": "See listing",
   "region": "International",
   "type": "Residency / open call",
   "label": "Art & open calls",
   "focus": [],
-  "url": "https://opportunitydesk.org/2026/12/31/ejn-workshop-for-communicators-content-creators-on-renewable-energy-in-mumbai-india/",
+  "url": "https://opportunitydesk.org/2027/01/01/marine-and-community-conservation-externship-2027/",
   "source": "Opportunity Desk (auto)",
-  "note": "Deadline: January 10, 2027 Applications are open for the EJN Workshop for Communicators &#38; Content Creators on Renewable Energy in Mumbai, India. The Earth Journalism Network (EJN) invites communicators and content creators to join a workshop on renewable energy in Mumbai from February 22-24, 2027. This opportunity …",
-  "deadline": "2027-01-10",
+  "note": "Deadline: January 24, 2027 Applications are invited for the National Geographic Society &#38; The Nature Conservancy Marine and Community Conservation Externship 2027. The National Geographic Society + The Nature Conservancy Marine and Community Conservation Externship is an 8-week, part-time, fully remote experience w…",
+  "deadline": "2027-01-24",
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
+   "ocean",
    "auto-found"
   ],
-  "found": "2026-12-31",
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-23970acc0d39",
+  "title": "AWS Student Builder Group Leaders Program 2027: Applications Open for Students to Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Creative tech & XR",
+  "focus": [],
+  "url": "https://opportunitiesforyouth.org/2027/01/01/aws-student-builder-group-leaders-program-2027-applications-open-for-students-to-lead-campus-tech-communities-build-cloud-and-ai-skills-and-connect-with-aws-professionals/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "Are you a university or college student passionate about technology, cloud computing, artificial intelligence, innovation, and community leadership? The AWS Student Builder Group Leaders Program offers an exciting opportunity to take your passion beyond the classroom, build a community of technology enthusiasts on your…",
+  "deadline": "2027-01-24",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "AI",
+   "auto-found"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-3daf91ef813c",
+  "title": "The New York Community Trust 2027 Paid Philanthropy Fellowships: Earn $25 Per Hour Through a One-Year Fellowship in New York, USA",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Graduate scheme",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://opportunitiesforyouth.org/2027/01/01/the-new-york-community-trust-2027-paid-philanthropy-fellowships-earn-25-per-hour-through-a-one-year-fellowship-in-new-york-usa/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "Are you a graduate student interested in philanthropy, public policy, community development, social impact, nonprofit management, marketing and communications, or legal research? The New York Community Trust (NYCT) is offering exciting one-year paid fellowship opportunities for graduate students seeking practical exper…",
+  "deadline": "2027-01-29",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "writing",
+   "research",
+   "climate",
+   "auto-found"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-73645ed76417",
+  "title": "Baldy Center Fellowship 2027–2028 in the USA: Earn $2,200 Monthly Research Funding at the University at Buffalo – International Scholars Eligible",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "The Baldy Center Fellowship 2027–2028 at the University at Buffalo, New York, USA, presents an excellent academic research opportunity for established mid-career and senior scholars interested in law, legal institutions, public policy, and social sciences. Organised by the Baldy Center for Law and Social Policy at the …",
+  "deadline": "2027-02-21",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "research",
+   "climate",
+   "auto-found"
+  ],
+  "found": "2027-01-01",
   "entryLevel": true,
   "auto": true
  },
@@ -79,54 +152,6 @@
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "AI",
-   "auto-found"
-  ],
-  "found": "2026-12-31",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-dee285497417",
-  "title": "Docusign Customer Awards 2027",
-  "org": "Opportunity Desk",
-  "location": "See listing",
-  "region": "International",
-  "type": "Commission / prize",
-  "label": "Art & open calls",
-  "focus": [],
-  "url": "https://opportunitydesk.org/2026/12/31/docusign-customer-awards-2027/",
-  "source": "Opportunity Desk (auto)",
-  "note": "Deadline: February 23, 2027 Are you transforming how your organization moves business forward? Nominations are officially open for the Docusign Customer Awards 2027! They are celebrating the innovators, builders, and leaders turning agreement workflows into a competitive advantage. Whether you're streamlining operation…",
-  "deadline": "2027-02-23",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "AI",
-   "auto-found"
-  ],
-  "found": "2026-12-31",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-5dbb558fb66e",
-  "title": "Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and Master’s Students",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Funding & grants",
-  "focus": [
-   "Mobility"
-  ],
-  "url": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "International students looking to study in France may be eligible for the Émile Boutmy Scholarship at Sciences Po , a merit-based scholarship created to attract outstanding students from outside the European Union. Named after Sciences Po's founder, the scholarship supports academically excellent international applican…",
-  "deadline": "",
-  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "research",
-   "climate",
-   "residency",
    "auto-found"
   ],
   "found": "2026-12-31",
@@ -159,43 +184,19 @@
   "auto": true
  },
  {
-  "id": "auto-16bcb7d72c4c",
-  "title": "Global Artivism Program Director 2027: Remote Global Opportunity Offering $5,000–$6,000 Monthly for Movement-Building and Cultural Activism Leaders",
-  "org": "Opportunities for Youth",
+  "id": "auto-e394ded4b195",
+  "title": "20 Hot Job Opportunities Across Various Sectors Currently Open – December 31, 2026",
+  "org": "Opportunity Desk",
   "location": "See listing",
   "region": "International",
-  "type": "Grant / bursary",
-  "label": "Funding & grants",
-  "focus": [
-   "Black & Global Majority"
-  ],
-  "url": "https://opportunitiesforyouth.org/2026/12/31/global-artivism-program-director-2027-remote-global-opportunity-offering-5000-6000-monthly-for-movement-building-and-cultural-activism-leaders/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "Global Artivism is inviting expressions of interest from experienced program leaders, movement organisers, cultural activists and arts practitioners for the position of Program Director . This is a fully remote, globally open independent contractor engagement, with priority given to applicants from the Global South and…",
-  "deadline": "2027-01-08",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "climate",
-   "auto-found"
-  ],
-  "found": "2026-12-31",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-058734f31e8f",
-  "title": "AI for Good Humanitarian Challenge 2027: Apply for Advanced AI, GPU Computing, Cloud Credits and Technical Support to Develop Humanitarian Solutions",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Accelerator / support",
-  "label": "Creative tech & XR",
+  "type": "Job",
+  "label": "Graduate schemes & jobs",
   "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/31/ai-for-good-humanitarian-challenge-2027-apply-for-advanced-ai-gpu-computing-cloud-credits-and-technical-support-to-develop-humanitarian-solutions/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "The AI for Good Humanitarian Challenge 2027 , organized by the Spirit of St. Louis AI Innovation Center, is inviting researchers, entrepreneurs, startups, small businesses, technology innovators and humanitarian organizations to develop practical artificial intelligence (AI) solutions that address some of the world's m…",
-  "deadline": "2027-01-04",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "url": "https://opportunitydesk.org/2026/12/31/20-hot-job-opportunities-across-various-sectors-currently-open-december-31-2026/",
+  "source": "Opportunity Desk (auto)",
+  "note": "1. Community and Methods Co-ordinator – Cochrane, RemoteCochrane is recruiting a full-time co-ordinator on a 12-month contract to support its research, development and innovation team. The successful candidate will organise collaboration with researchers and methods specialists, help test approaches to the responsible …",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "AI",
    "research",
@@ -206,19 +207,113 @@
   "auto": true
  },
  {
-  "id": "auto-b24dd677d130",
-  "title": "University of Glasgow ASBS Bangladeshi Excellence Award 2027: £12,500 Scholarship for Bangladeshi Students Pursuing a Master’s Degree in the UK",
+  "id": "auto-b65c17358064",
+  "title": "10 Grant Opportunities for NGOs and Businesses in 2027 – December 31, 2027",
+  "org": "Opportunity Desk",
+  "location": "See listing",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Funding & grants",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+  "source": "Opportunity Desk (auto)",
+  "note": "1. SEARCA Travel Grant Program 2027SEARCA offers funding of up to US$1,200 to agricultural professionals, social scientists and graduate students from Southeast Asia to participate in scientific conferences. The programme prioritises research presentations that contribute to food security, farmers’ livelihoods, climate…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "research",
+   "climate",
+   "auto-found"
+  ],
+  "found": "2026-12-31",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-03efc7351302",
+  "title": "One Family Foundation Regional Engagement Fellowship 2027 in Europe: Full-Time Opportunity for Policy, International Development and Social Innovation Professionals",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://opportunitiesforyouth.org/2026/12/31/one-family-foundation-regional-engagement-fellowship-2027-in-europe-full-time-opportunity-for-policy-international-development-and-social-innovation-professionals/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "Are you a graduate with experience in public policy, international relations, government affairs, political science or international development? Are you passionate about social innovation, sustainable development, government engagement and building partnerships that create meaningful change in communities? The One Fam…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "research",
+   "climate",
+   "auto-found"
+  ],
+  "found": "2026-12-31",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-304d853eb03b",
+  "title": "Nike N7 Fund 2026–2027: Annual Grant Funding to Empower Indigenous Youth Through Sports in North America",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://opportunitiesforyouth.org/2026/12/31/nike-n7-fund-2026-2027-annual-grant-funding-to-empower-indigenous-youth-through-sports-in-north-america/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "Nike, Inc. has announced the N7 Fund 2026–2027 , a major funding opportunity designed to support nonprofit organizations working to empower Indigenous youth through sports across North America. With an annual investment of $625,000 in grant funding , the initiative aims to strengthen Indigenous communities, expand acce…",
+  "deadline": "2027-01-30",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "climate",
+   "auto-found"
+  ],
+  "found": "2026-12-31",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-589a65fbfcde",
+  "title": "Harvard Berkman Klein Center 2027–2028 Fellowship Program: Apply for a Research Fellowship in Artificial Intelligence, Youth Safety and AI Transparency with Funding of Up to $75,000",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "PhDs & research",
+  "focus": [],
+  "url": "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "The Berkman Klein Center for Internet & Society at Harvard University is inviting applications for its prestigious 2027–2028 Fellowship Program , an opportunity designed for researchers, professionals, practitioners and other qualified individuals interested in exploring the relationship between artificial intelligence…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "AI",
+   "research",
+   "climate",
+   "auto-found"
+  ],
+  "found": "2026-12-31",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-a2f512db821f",
+  "title": "White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U.S. Citizens",
   "org": "Opportunities for Youth",
   "location": "See listing",
   "region": "International",
   "type": "Commission / prize",
   "label": "Funding & grants",
   "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/31/university-of-glasgow-asbs-bangladeshi-excellence-award-2027-12500-scholarship-for-bangladeshi-students-pursuing-a-masters-degree-in-the-uk/",
+  "url": "https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/",
   "source": "Opportunities for Youth (auto)",
-  "note": "The University of Glasgow ASBS Bangladeshi Excellence Award 2027 is an exciting scholarship opportunity for academically outstanding students from Bangladesh who wish to pursue a postgraduate taught master’s degree at the prestigious Adam Smith Business School (ASBS), University of Glasgow, in the United Kingdom. The a…",
-  "deadline": "2027-04-29",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "note": "The White House Fellows Program is accepting applications for its 2027–2028 class, offering an opportunity for outstanding individuals to gain first-hand experience in the United States federal government while working alongside senior government leaders. Established in 1964, the programme is one of the United States' …",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "auto-found"
   ],
@@ -227,22 +322,73 @@
   "auto": true
  },
  {
-  "id": "auto-a82b2db98407",
-  "title": "Asian Development Bank (ADB) Gender Specialist Job 2027 in the Philippines: Apply for a Senior International Development Career in Gender Equality and Women’s Empowerment",
+  "id": "auto-6276654d4331",
+  "title": "IESE Business School: Explore World-Class MBA, Master’s, PhD and Executive Education Programmes Across Five Global Campuses",
   "org": "Opportunities for Youth",
   "location": "See listing",
   "region": "International",
-  "type": "Job",
-  "label": "Graduate schemes & jobs",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
   "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/31/asian-development-bank-adb-gender-specialist-job-2027-in-the-philippines-apply-for-a-senior-international-development-career-in-gender-equality-and-womens-empowerment/",
+  "url": "https://opportunitiesforyouth.org/2026/12/31/iese-business-school-explore-world-class-mba-masters-phd-and-executive-education-programmes-across-five-global-campuses/",
   "source": "Opportunities for Youth (auto)",
-  "note": "The Asian Development Bank (ADB) is inviting applications for the position of Gender Specialist (Job ID: 260589) at its headquarters in Manila, Philippines. This is an opportunity for experienced professionals in gender equality, women's empowerment, international development, public policy, and sustainable development…",
-  "deadline": "2027-01-04",
+  "note": "Are you looking to advance your career, develop your leadership capabilities, strengthen your business knowledge or pursue postgraduate education at an internationally recognised business school? IESE Business School offers a wide range of management education programmes designed to equip professionals, graduates and b…",
+  "deadline": "",
+  "deadlineNote": "Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "research",
+   "climate",
+   "auto-found"
+  ],
+  "found": "2026-12-31",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-d5781aead5f9",
+  "title": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservation Research Programme Offering $7,000 Stipend, Travel Support, Accommodation and Meals",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Funding & grants",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "Students interested in conservation biology, wildlife research, biodiversity protection, ecological studies and environmental sustainability have an opportunity to gain practical research experience through the Smithsonian-Mason School of Conservation (SMSC) Summer 2027 Research Experiences for Undergraduates (REU) pro…",
+  "deadline": "2027-01-15",
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "research",
    "climate",
+   "residency",
+   "auto-found"
+  ],
+  "found": "2026-12-31",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-ae41dbd49f4e",
+  "title": "Expertise France RTIA Foundational Learning and Numeracy Thematic Expert 2027: Apply for a 12-Month International Education Consultancy Contract Supporting Teacher Development Across Africa",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Commission / prize",
+  "label": "Funding & grants",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://opportunitiesforyouth.org/2026/12/31/expertise-france-rtia-foundational-learning-and-numeracy-thematic-expert-2027-apply-for-a-12-month-international-education-consultancy-contract-supporting-teacher-development-across-africa/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "Education professionals, researchers, policy specialists and experienced consultants with expertise in foundational learning and numeracy have an opportunity to contribute to education development across Africa through an international consultancy assignment coordinated by Expertise France. Expertise France is recruiti…",
+  "deadline": "2027-01-10",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "research",
+   "Africa",
    "auto-found"
   ],
   "found": "2026-12-31",
@@ -340,6 +486,53 @@
   "auto": true
  },
  {
+  "id": "auto-899861024720",
+  "title": "HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship II for community journalists and advocates (Monthly Stipend)",
+  "org": "Opportunities for Africans",
+  "location": "See listing",
+  "region": "International",
+  "type": "Grant / bursary",
+  "label": "Funding & grants",
+  "focus": [
+   "Black & Global Majority"
+  ],
+  "url": "https://www.opportunitiesforafricans.com/humangle-strengthening-community-journalism-and-human-rights-advocacy-in-northern-nigeria-fellowship-ii/",
+  "source": "Opportunities for Africans (auto)",
+  "note": "Application Deadline: January 8, 2027. Applications are now open for the HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship. With the aim of promoting accountability for&#8230; The post HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Ni…",
+  "deadline": "2027-01-08",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "Africa",
+   "auto-found"
+  ],
+  "found": "2026-12-30",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
+  "id": "auto-1e56f16d522d",
+  "title": "FAO–GEF Small Grants Programme 2027: Apply for Up to $75,000 to Fund Community-Led Environmental and Sustainable Development Projects in Uganda",
+  "org": "Opportunities for Youth",
+  "location": "See listing",
+  "region": "International",
+  "type": "Call for papers / festival",
+  "label": "Funding & grants",
+  "focus": [],
+  "url": "https://opportunitiesforyouth.org/2026/12/30/fao-gef-small-grants-programme-2027-apply-for-up-to-75000-to-fund-community-led-environmental-and-sustainable-development-projects-in-uganda/",
+  "source": "Opportunities for Youth (auto)",
+  "note": "The Food and Agriculture Organization of the United Nations (FAO), in collaboration with the Global Environment Facility (GEF) and the Government of Uganda, has announced a new funding opportunity under the Eighth Operational Phase of the GEF Small Grants Programme (SGP OP8 – Tranche II) . This funding opportunity is d…",
+  "deadline": "2027-01-12",
+  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
+  "fields": [
+   "climate",
+   "Africa",
+   "auto-found"
+  ],
+  "found": "2026-12-30",
+  "entryLevel": true,
+  "auto": true
+ },
+ {
   "id": "auto-a38567da6d9d",
   "title": "The Centre for Journalism Innovation and Development (CJID)/DUBAWA Practical AI for Ghanaian Media Professionals.",
   "org": "Opportunities for Africans",
@@ -357,30 +550,6 @@
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "AI",
-   "Africa",
-   "auto-found"
-  ],
-  "found": "2026-12-30",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-899861024720",
-  "title": "HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship II for community journalists and advocates (Monthly Stipend)",
-  "org": "Opportunities for Africans",
-  "location": "See listing",
-  "region": "International",
-  "type": "Grant / bursary",
-  "label": "Funding & grants",
-  "focus": [
-   "Black & Global Majority"
-  ],
-  "url": "https://www.opportunitiesforafricans.com/humangle-strengthening-community-journalism-and-human-rights-advocacy-in-northern-nigeria-fellowship-ii/",
-  "source": "Opportunities for Africans (auto)",
-  "note": "Application Deadline: January 8, 2027. Applications are now open for the HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship. With the aim of promoting accountability for&#8230; The post HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Ni…",
-  "deadline": "2027-01-08",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
    "Africa",
    "auto-found"
   ],
@@ -431,50 +600,6 @@
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "Africa",
-   "auto-found"
-  ],
-  "found": "2026-12-30",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-1e56f16d522d",
-  "title": "FAO–GEF Small Grants Programme 2027: Apply for Up to $75,000 to Fund Community-Led Environmental and Sustainable Development Projects in Uganda",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Call for papers / festival",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/30/fao-gef-small-grants-programme-2027-apply-for-up-to-75000-to-fund-community-led-environmental-and-sustainable-development-projects-in-uganda/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "The Food and Agriculture Organization of the United Nations (FAO), in collaboration with the Global Environment Facility (GEF) and the Government of Uganda, has announced a new funding opportunity under the Eighth Operational Phase of the GEF Small Grants Programme (SGP OP8 – Tranche II) . This funding opportunity is d…",
-  "deadline": "2027-01-12",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "climate",
-   "Africa",
-   "auto-found"
-  ],
-  "found": "2026-12-30",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-4930a8fdb04c",
-  "title": "EmpowerED Youth Advisory Group 2027: Apply for a €150 Monthly Stipend to Shape Global Comprehensive Sexuality Education",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Grant / bursary",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/30/empowered-youth-advisory-group-2027-apply-for-a-e150-monthly-stipend-to-shape-global-comprehensive-sexuality-education/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "Young people interested in sexual and reproductive health, gender equality, youth participation and education have an opportunity to contribute to global development initiatives through the 2027 EmpowerED Youth Advisory Group. Under the global EmpowerED programme, the United Nations Population Fund (UNFPA) and CHOICE f…",
-  "deadline": "2027-01-05",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
    "auto-found"
   ],
   "found": "2026-12-30",
@@ -640,30 +765,6 @@
   "source": "Opportunities for Africans (auto)",
   "note": "Application Deadline: 12 March 2027 Applications are now open for the 2028 Allan Gray Graduate Analyst Programme. GAP is a rotational programme that is designed to deepen your analytical strength,&#8230; The post Allan Gray Graduate Analyst Programme 2028 for final‑year South African students. appeared first on Opportu…",
   "deadline": "2027-03-12",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "Africa",
-   "auto-found"
-  ],
-  "found": "2026-12-29",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-fd638657a54b",
-  "title": "The UNESCO-UNEVOC TVET Leadership Programme (TLP) 2027 for mid- to senior-level TVET leaders",
-  "org": "Opportunities for Africans",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Art & open calls",
-  "focus": [
-   "Black & Global Majority"
-  ],
-  "url": "https://www.opportunitiesforafricans.com/the-unesco-unevoc-tvet-leadership-programme-tlp-2027-for-mid-to-senior-level-tvet-leaders/",
-  "source": "Opportunities for Africans (auto)",
-  "note": "Application Deadline: 31 January 2027. Applications are now open for the 2027 UNESCO-UNEVOC TVET Leadership Programme. The UNESCO-UNEVOC TVET Leadership Programme (TLP) is a flagship global programme designed to strengthen&#8230; The post The UNESCO-UNEVOC TVET Leadership Programme (TLP) 2027 for mid- to senior-level T…",
-  "deadline": "2027-01-31",
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "Africa",
@@ -1152,29 +1253,6 @@
    "auto-found"
   ],
   "found": "2026-12-23",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-c6e41065dfa5",
-  "title": "WTO Ethics, Risk and Compliance Internship 2027 in Switzerland – Apply for a 6-Month International Internship in Geneva",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Internship",
-  "label": "Graduate schemes & jobs",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/22/wto-ethics-risk-and-compliance-internship-2027-in-switzerland-apply-for-a-6-month-international-internship-in-geneva/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "The World Trade Organization (WTO) is inviting applications for an exciting six-month internship opportunity in its Ethics, Risk and Compliance Office in Geneva, Switzerland. This opportunity is designed for qualified postgraduate students and recent postgraduate graduates who want to gain practical experience in an in…",
-  "deadline": "2026-12-31",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "AI",
-   "climate",
-   "auto-found"
-  ],
-  "found": "2026-12-22",
   "entryLevel": true,
   "auto": true
  },
@@ -2438,27 +2516,6 @@
   "auto": true
  },
  {
-  "id": "auto-9e595c85dd55",
-  "title": "L’Oréal Paris Women for Worth Award 2027: Win an AU$32,000 Grant, 12-Month Mentorship and Global Recognition for Advancing Women’s Empowermen",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Commission / prize",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/11/loreal-paris-women-for-worth-award-2027-win-an-au32000-grant-12-month-mentorship-and-global-recognition-for-advancing-womens-empowermen/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "L’Oréal Paris has launched the Women for Worth Award 2027 , an initiative designed to recognise and support individuals who are making meaningful contributions to women’s empowerment, gender equality and social progress. Through this award, the global beauty brand is extending its commitment to women's self-worth beyon…",
-  "deadline": "2026-12-31",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "auto-found"
-  ],
-  "found": "2026-12-11",
-  "entryLevel": true,
-  "auto": true
- },
- {
   "id": "auto-46d408666413",
   "title": "UNAOC Generation Dialogue 2027: Apply for Peacebuilding Training, Regional Networking and Grants of Up to US$7,000 for African Youth and Youth-Led Organisations",
   "org": "Opportunities for Youth",
@@ -2476,52 +2533,6 @@
   "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
   "fields": [
    "Africa",
-   "auto-found"
-  ],
-  "found": "2026-12-11",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-9fd09bd48393",
-  "title": "UNCCD Youth Caucus Leadership Opportunities 2026: Applications Open for Thematic, Regional, Communications and Partnerships Leaders Across Central and Eastern Europe",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Residency / open call",
-  "label": "Art & open calls",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/11/unccd-youth-caucus-leadership-opportunities-2026-applications-open-for-thematic-regional-communications-and-partnerships-leaders-across-central-and-eastern-europe/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "An Exciting International Youth Leadership Opportunity in Land Restoration, Climate Action and Environmental Policy Are you a young leader passionate about environmental sustainability, climate action, land restoration and international advocacy? Are you interested in representing young people, influencing environmenta…",
-  "deadline": "2026-12-31",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "research",
-   "climate",
-   "auto-found"
-  ],
-  "found": "2026-12-11",
-  "entryLevel": true,
-  "auto": true
- },
- {
-  "id": "auto-83919003b32d",
-  "title": "Youth Climate Grants 2026: Get Up to $1,000 for Your Climate Action Project",
-  "org": "Opportunities for Youth",
-  "location": "See listing",
-  "region": "International",
-  "type": "Commission / prize",
-  "label": "Funding & grants",
-  "focus": [],
-  "url": "https://opportunitiesforyouth.org/2026/12/11/youth-climate-grants-2026-get-up-to-1000-for-your-climate-action-project/",
-  "source": "Opportunities for Youth (auto)",
-  "note": "Have a climate solution for your community? Youth climate grants of up to US$1,000 are open until December 31, 2026. The Global Youth Climate Action Fund (GYCAF) will select up to five youth-led projects in its 2026 Microgrants cycle. Here is who qualifies, what gets funded, and how to apply. GYCAF 2026 Microgrants at …",
-  "deadline": "2026-12-31",
-  "deadlineNote": "Read from the listing text; double-check it. Auto-found: open the listing to confirm eligibility and that it's free",
-  "fields": [
-   "ocean",
-   "climate",
    "auto-found"
   ],
   "found": "2026-12-11",
