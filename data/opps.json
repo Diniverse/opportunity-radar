@@ -15926,7 +15926,7 @@
  },
  {
   "id": "ontario-oinp-phd-graduate-stream",
-  "title": "Ontario Immigrant Nominee Program: PhD Graduate stream",
+  "title": "CLOSED: Ontario Immigrant Nominee Program, PhD Graduate stream",
   "org": "Government of Ontario (OINP)",
   "location": "Toronto, Ontario, Canada",
   "region": "International",
@@ -15936,9 +15936,9 @@
    "Visa & residency routes"
   ],
   "url": "https://www.ontario.ca/page/oinp-phd-graduate-stream",
-  "source": "ontario.ca; CIC News (April 2026 Master's/PhD draws)",
-  "deadline": "",
-  "deadlineNote": "rolling; invitations through periodic OINP draws",
+  "source": "ontario.ca (re-checked 1 Jan 2027)",
+  "deadline": "2026-05-30",
+  "deadlineNote": "Stream closed 30 May 2026. Ontario's replacement, the Workforce Priority stream, needs a job offer",
   "fields": [
    "PR pathway",
    "Canada",
@@ -25053,5 +25053,57 @@
   "found": "2026-11-30",
   "pay": "US$1,000 plus publication and a public reading",
   "entryLevel": true
+ },
+ {
+  "id": "sfu-siat-phd-thesis-masters-2027",
+  "title": "SFU Interactive Arts & Technology (SIAT): PhD or thesis-based MA/MSc, September 2027",
+  "org": "Simon Fraser University, School of Interactive Arts and Technology",
+  "location": "Surrey, British Columbia, Canada",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.sfu.ca/siat/programs/graduate/admissions.html",
+  "source": "sfu.ca",
+  "deadline": "2027-02-19",
+  "deadlineNote": "19 Feb 2027 for thesis master's and PhD (Pacific Time, 8 hours behind the UK; cutoff time not stated). Project-based master's closes 7 Jan 2027",
+  "fields": [
+   "XR",
+   "HCI",
+   "interactive arts",
+   "PhD",
+   "Canada"
+  ],
+  "found": "2027-01-01",
+  "pay": "PhD: guaranteed minimum funding, amount to confirm",
+  "entryLevel": true,
+  "cost": "Application fee about CA$160 with international transcripts (Fall 2025 figure); the school cannot waive it"
+ },
+ {
+  "id": "concordia-communication-phd-2027",
+  "title": "PhD in Communication (digital media, research-creation), Fall 2027",
+  "org": "Concordia University, Department of Communication Studies",
+  "location": "Montréal, Quebec, Canada",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.concordia.ca/academics/graduate/communication-phd.html",
+  "source": "concordia.ca",
+  "deadline": "2027-01-15",
+  "deadlineNote": "15 Jan 2027 for international applicants (Montréal, ET, 5 hours behind the UK; cutoff time not stated)",
+  "fields": [
+   "digital media",
+   "research-creation",
+   "game studies",
+   "PhD",
+   "Canada"
+  ],
+  "found": "2027-01-01",
+  "pay": "Funding packages generally available, not guaranteed",
+  "entryLevel": true,
+  "cost": "Application fee applies (CA$103 listed for another Concordia PhD; confirm)"
  }
 ]
