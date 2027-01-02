@@ -1856,6 +1856,57 @@
   "entryLevel": true
  },
  {
+  "id": "australia-national-innovation-visa-858",
+  "title": "Australia National Innovation visa (858): direct PR, arts included",
+  "org": "Australian Department of Home Affairs",
+  "location": "Canberra, Australia",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.migration.qld.gov.au/visa-options/national-innovation-visa",
+  "source": "Queensland Government migration page; agent guides (checked 1 Jan 2027)",
+  "deadline": "",
+  "deadlineNote": "by invitation after an expression of interest; Queensland nominations for 2026-27 due to reopen",
+  "fields": [
+   "PR pathway",
+   "Australia",
+   "arts",
+   "talent visa"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": false,
+  "visaRoute": "Australia National Innovation 858",
+  "cost": "Government fees apply"
+ },
+ {
+  "id": "australia-points-test-pr-2027",
+  "title": "Australia skilled visas (189, 190, 491): new points test from 1 July 2027",
+  "org": "Australian Department of Home Affairs",
+  "location": "Canberra, Australia",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.legal500.com/intelligence/australia/immigration/new-skilled-migration-points-test-what-changes-on-1-july-2027",
+  "source": "Legal 500 law-firm summary (checked 1 Jan 2027); not confirmed on Home Affairs",
+  "deadline": "",
+  "deadlineNote": "new test applies from 1 July 2027; expressions of interest for it open 2 April 2027. New pass mark not announced",
+  "fields": [
+   "PR pathway",
+   "Australia",
+   "points test"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "visaRoute": "Australia 189 / 190 / 491",
+  "cost": "Government, skills-assessment and English-test fees apply"
+ },
+ {
   "id": "aut-doctoral-scholarship-2027",
   "title": "AUT Doctoral Scholarship (2027 rounds)",
   "org": "Auckland University of Technology",
@@ -3540,6 +3591,30 @@
   "entryLevel": true
  },
  {
+  "id": "bundanon-air-2028-watch",
+  "title": "Bundanon Artists in Residence 2028 (watch: applications open early 2027)",
+  "org": "Bundanon",
+  "location": "Illaroo, Australia",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Mobility"
+  ],
+  "url": "https://www.bundanon.com.au/residencies/apply/",
+  "source": "Bundanon",
+  "deadline": "",
+  "deadlineNote": "expected: opens early 2027 (2027 round opened 20 Apr 2026 for ~6 weeks)",
+  "fields": [
+   "residency",
+   "interdisciplinary",
+   "ecology",
+   "research"
+  ],
+  "found": "2027-01-02",
+  "entryLevel": true
+ },
+ {
   "id": "buro-happold-graduate-av-engineer-2027",
   "title": "Graduate Audio-Visual Engineer (Autumn 2027)",
   "org": "Buro Happold",
@@ -3953,6 +4028,56 @@
   "entryLevel": true,
   "sector": "Media & culture",
   "sponsorship": "check"
+ },
+ {
+  "id": "canada-experience-class-pr",
+  "title": "Canadian Experience Class: PR after one year of skilled work in Canada",
+  "org": "Immigration, Refugees and Citizenship Canada (IRCC)",
+  "location": "Ottawa, Ontario, Canada",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html",
+  "source": "canada.ca (checked 1 Jan 2027); score from third-party draw trackers",
+  "deadline": "",
+  "deadlineNote": "rolling draws; last reported cut-off 550 on 9 Dec 2026",
+  "fields": [
+   "PR pathway",
+   "Canada",
+   "Express Entry"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "visaRoute": "Canadian Experience Class",
+  "cost": "Government and language-test fees apply"
+ },
+ {
+  "id": "canada-express-entry-french",
+  "title": "Canada Express Entry: French-language draws (much lower cut-off)",
+  "org": "Immigration, Refugees and Citizenship Canada (IRCC)",
+  "location": "Ottawa, Ontario, Canada",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html",
+  "source": "canada.ca (checked 1 Jan 2027); score from third-party draw trackers",
+  "deadline": "",
+  "deadlineNote": "rolling draws; last reported cut-off 424 on 16 Dec 2026, against 547 for STEM. Needs French NCLC 7 in all four skills",
+  "fields": [
+   "PR pathway",
+   "Canada",
+   "French"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "visaRoute": "Express Entry French category",
+  "cost": "Government and language-test fees apply"
  },
  {
   "id": "canada-express-entry-fsw",
@@ -4960,6 +5085,32 @@
   ],
   "found": "2026-11-30",
   "entryLevel": true
+ },
+ {
+  "id": "concordia-communication-phd-2027",
+  "title": "PhD in Communication (digital media, research-creation), Fall 2027",
+  "org": "Concordia University, Department of Communication Studies",
+  "location": "Montréal, Quebec, Canada",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.concordia.ca/academics/graduate/communication-phd.html",
+  "source": "concordia.ca",
+  "deadline": "2027-01-15",
+  "deadlineNote": "15 Jan 2027 for international applicants (Montréal, ET, 5 hours behind the UK; cutoff time not stated)",
+  "fields": [
+   "digital media",
+   "research-creation",
+   "game studies",
+   "PhD",
+   "Canada"
+  ],
+  "found": "2027-01-01",
+  "pay": "Funding packages generally available, not guaranteed",
+  "entryLevel": true,
+  "cost": "Application fee applies (CA$103 listed for another Concordia PhD; confirm)"
  },
  {
   "id": "concordia-film-moving-image-phd-2027",
@@ -9309,8 +9460,8 @@
   ],
   "url": "https://hausmedienkunst.de/en/about-us/grants/",
   "source": "Haus für Medienkunst grants page; e-flux and noemalab listings of past rounds",
-  "deadline": "2027-02-27",
-  "deadlineNote": "Application period 19 Dec 2026 to 27 Feb 2027, 23:59 CET (22:59 UK), per the e-flux announcement of the 2027 call",
+  "deadline": "2027-02-25",
+  "deadlineNote": "Official Haus für Medienkunst page: 25 Feb 2027, 23:59 CET (22:59 UK). e-flux says the application period runs to 27 Feb, so treat 25 Feb as the safe cutoff.",
   "fields": [
    "media art",
    "moving image",
@@ -15710,6 +15861,31 @@
   "cost": "NYU GSAS application fee may apply."
  },
  {
+  "id": "nz-skilled-migrant-residence",
+  "title": "New Zealand Skilled Migrant residence (6 points plus a skilled job)",
+  "org": "Immigration New Zealand",
+  "location": "Wellington, New Zealand",
+  "region": "International",
+  "type": "Accelerator / support",
+  "label": "Graduate schemes & jobs",
+  "focus": [
+   "Visa & residency routes"
+  ],
+  "url": "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/",
+  "source": "immigration.govt.nz (checked 1 Jan 2027)",
+  "deadline": "",
+  "deadlineNote": "rolling; 6 points and a skilled job or offer with an accredited employer; age 55 or under",
+  "fields": [
+   "PR pathway",
+   "New Zealand",
+   "residence"
+  ],
+  "found": "2027-01-01",
+  "entryLevel": true,
+  "visaRoute": "NZ Skilled Migrant Category",
+  "cost": "From NZ$6,450 government fee"
+ },
+ {
   "id": "oberhausen-2027-international-competition",
   "title": "73rd Oberhausen Short Film Festival: International Competition 2027",
   "org": "Internationale Kurzfilmtage Oberhausen",
@@ -16336,6 +16512,32 @@
   "entryLevel": true,
   "sector": "Tech, data & digital",
   "sponsorship": "check"
+ },
+ {
+  "id": "ox-bow-summer-fellowship-2027",
+  "title": "Ox-Bow Summer Fellowship 2027 (fully funded, 18 fellows)",
+  "org": "Ox-Bow School of Art & Artists' Residency",
+  "location": "Saugatuck, USA",
+  "region": "International",
+  "type": "Residency / open call",
+  "label": "Art & open calls",
+  "focus": [
+   "Photography & visual arts",
+   "Mobility"
+  ],
+  "url": "https://www.ox-bow.org/fellowship-program",
+  "source": "Alliance of Artists Communities / Ox-Bow",
+  "deadline": "2027-01-03",
+  "deadlineNote": "International deadline 3 Jan 2027 (US time zone not stated; treat as end of 2 Jan UK to be safe)",
+  "fields": [
+   "visual art",
+   "studio practice",
+   "residency",
+   "fellowship"
+  ],
+  "found": "2027-01-02",
+  "pay": "$300/week + room, board and travel stipend",
+  "entryLevel": true
  },
  {
   "id": "oxbelly-fiction-writers-2027",
@@ -19202,6 +19404,32 @@
   "entryLevel": true,
   "sector": "Tech, data & digital",
   "sponsorship": "check"
+ },
+ {
+  "id": "sfu-siat-phd-thesis-masters-2027",
+  "title": "SFU Interactive Arts & Technology (SIAT): PhD or thesis-based MA/MSc, September 2027",
+  "org": "Simon Fraser University, School of Interactive Arts and Technology",
+  "location": "Surrey, British Columbia, Canada",
+  "region": "International",
+  "type": "Funded PhD",
+  "label": "PhDs & research",
+  "focus": [],
+  "intlFees": "check",
+  "url": "https://www.sfu.ca/siat/programs/graduate/admissions.html",
+  "source": "sfu.ca",
+  "deadline": "2027-02-19",
+  "deadlineNote": "19 Feb 2027 for thesis master's and PhD (Pacific Time, 8 hours behind the UK; cutoff time not stated). Project-based master's closes 7 Jan 2027",
+  "fields": [
+   "XR",
+   "HCI",
+   "interactive arts",
+   "PhD",
+   "Canada"
+  ],
+  "found": "2027-01-01",
+  "pay": "PhD: guaranteed minimum funding, amount to confirm",
+  "entryLevel": true,
+  "cost": "Application fee about CA$160 with international transcripts (Fall 2025 figure); the school cannot waive it"
  },
  {
   "id": "sharjah-sfp-production-grant-2027-watch",
@@ -24891,6 +25119,29 @@
   "sponsorship": "check"
  },
  {
+  "id": "yorkshire-dance-partner-projects-2027-watch",
+  "title": "Yorkshire Dance: Dance Partner Projects 2027-28 (£3,000 commission, watch)",
+  "org": "Yorkshire Dance",
+  "location": "Leeds, UK",
+  "region": "Yorkshire",
+  "type": "Commission / prize",
+  "label": "Art & open calls",
+  "focus": [],
+  "url": "https://yorkshiredance.com/opportunity/dance-partner-projects-2026-27",
+  "source": "Yorkshire Dance",
+  "deadline": "",
+  "deadlineNote": "expected: announced ~Jan 2027, closing ~mid-March (2026 round closed 16 Mar 2026, 10:00)",
+  "fields": [
+   "performance",
+   "dance",
+   "movement",
+   "commission"
+  ],
+  "found": "2027-01-02",
+  "pay": "£3,000",
+  "entryLevel": true
+ },
+ {
   "id": "youth-music-nextgen-fund-round-15",
   "title": "Youth Music NextGen Fund, Round 15 (grants up to £3,000 for emerging music creatives)",
   "org": "Youth Music",
@@ -25053,183 +25304,5 @@
   "found": "2026-11-30",
   "pay": "US$1,000 plus publication and a public reading",
   "entryLevel": true
- },
- {
-  "id": "sfu-siat-phd-thesis-masters-2027",
-  "title": "SFU Interactive Arts & Technology (SIAT): PhD or thesis-based MA/MSc, September 2027",
-  "org": "Simon Fraser University, School of Interactive Arts and Technology",
-  "location": "Surrey, British Columbia, Canada",
-  "region": "International",
-  "type": "Funded PhD",
-  "label": "PhDs & research",
-  "focus": [],
-  "intlFees": "check",
-  "url": "https://www.sfu.ca/siat/programs/graduate/admissions.html",
-  "source": "sfu.ca",
-  "deadline": "2027-02-19",
-  "deadlineNote": "19 Feb 2027 for thesis master's and PhD (Pacific Time, 8 hours behind the UK; cutoff time not stated). Project-based master's closes 7 Jan 2027",
-  "fields": [
-   "XR",
-   "HCI",
-   "interactive arts",
-   "PhD",
-   "Canada"
-  ],
-  "found": "2027-01-01",
-  "pay": "PhD: guaranteed minimum funding, amount to confirm",
-  "entryLevel": true,
-  "cost": "Application fee about CA$160 with international transcripts (Fall 2025 figure); the school cannot waive it"
- },
- {
-  "id": "concordia-communication-phd-2027",
-  "title": "PhD in Communication (digital media, research-creation), Fall 2027",
-  "org": "Concordia University, Department of Communication Studies",
-  "location": "Montréal, Quebec, Canada",
-  "region": "International",
-  "type": "Funded PhD",
-  "label": "PhDs & research",
-  "focus": [],
-  "intlFees": "check",
-  "url": "https://www.concordia.ca/academics/graduate/communication-phd.html",
-  "source": "concordia.ca",
-  "deadline": "2027-01-15",
-  "deadlineNote": "15 Jan 2027 for international applicants (Montréal, ET, 5 hours behind the UK; cutoff time not stated)",
-  "fields": [
-   "digital media",
-   "research-creation",
-   "game studies",
-   "PhD",
-   "Canada"
-  ],
-  "found": "2027-01-01",
-  "pay": "Funding packages generally available, not guaranteed",
-  "entryLevel": true,
-  "cost": "Application fee applies (CA$103 listed for another Concordia PhD; confirm)"
- },
- {
-  "id": "nz-skilled-migrant-residence",
-  "title": "New Zealand Skilled Migrant residence (6 points plus a skilled job)",
-  "org": "Immigration New Zealand",
-  "location": "Wellington, New Zealand",
-  "region": "International",
-  "type": "Accelerator / support",
-  "label": "Graduate schemes & jobs",
-  "focus": [
-   "Visa & residency routes"
-  ],
-  "url": "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/",
-  "source": "immigration.govt.nz (checked 1 Jan 2027)",
-  "deadline": "",
-  "deadlineNote": "rolling; 6 points and a skilled job or offer with an accredited employer; age 55 or under",
-  "fields": [
-   "PR pathway",
-   "New Zealand",
-   "residence"
-  ],
-  "found": "2027-01-01",
-  "entryLevel": true,
-  "visaRoute": "NZ Skilled Migrant Category",
-  "cost": "From NZ$6,450 government fee"
- },
- {
-  "id": "canada-experience-class-pr",
-  "title": "Canadian Experience Class: PR after one year of skilled work in Canada",
-  "org": "Immigration, Refugees and Citizenship Canada (IRCC)",
-  "location": "Ottawa, Ontario, Canada",
-  "region": "International",
-  "type": "Accelerator / support",
-  "label": "Graduate schemes & jobs",
-  "focus": [
-   "Visa & residency routes"
-  ],
-  "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html",
-  "source": "canada.ca (checked 1 Jan 2027); score from third-party draw trackers",
-  "deadline": "",
-  "deadlineNote": "rolling draws; last reported cut-off 550 on 9 Dec 2026",
-  "fields": [
-   "PR pathway",
-   "Canada",
-   "Express Entry"
-  ],
-  "found": "2027-01-01",
-  "entryLevel": true,
-  "visaRoute": "Canadian Experience Class",
-  "cost": "Government and language-test fees apply"
- },
- {
-  "id": "canada-express-entry-french",
-  "title": "Canada Express Entry: French-language draws (much lower cut-off)",
-  "org": "Immigration, Refugees and Citizenship Canada (IRCC)",
-  "location": "Ottawa, Ontario, Canada",
-  "region": "International",
-  "type": "Accelerator / support",
-  "label": "Graduate schemes & jobs",
-  "focus": [
-   "Visa & residency routes"
-  ],
-  "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html",
-  "source": "canada.ca (checked 1 Jan 2027); score from third-party draw trackers",
-  "deadline": "",
-  "deadlineNote": "rolling draws; last reported cut-off 424 on 16 Dec 2026, against 547 for STEM. Needs French NCLC 7 in all four skills",
-  "fields": [
-   "PR pathway",
-   "Canada",
-   "French"
-  ],
-  "found": "2027-01-01",
-  "entryLevel": true,
-  "visaRoute": "Express Entry French category",
-  "cost": "Government and language-test fees apply"
- },
- {
-  "id": "australia-points-test-pr-2027",
-  "title": "Australia skilled visas (189, 190, 491): new points test from 1 July 2027",
-  "org": "Australian Department of Home Affairs",
-  "location": "Canberra, Australia",
-  "region": "International",
-  "type": "Accelerator / support",
-  "label": "Graduate schemes & jobs",
-  "focus": [
-   "Visa & residency routes"
-  ],
-  "url": "https://www.legal500.com/intelligence/australia/immigration/new-skilled-migration-points-test-what-changes-on-1-july-2027",
-  "source": "Legal 500 law-firm summary (checked 1 Jan 2027); not confirmed on Home Affairs",
-  "deadline": "",
-  "deadlineNote": "new test applies from 1 July 2027; expressions of interest for it open 2 April 2027. New pass mark not announced",
-  "fields": [
-   "PR pathway",
-   "Australia",
-   "points test"
-  ],
-  "found": "2027-01-01",
-  "entryLevel": true,
-  "visaRoute": "Australia 189 / 190 / 491",
-  "cost": "Government, skills-assessment and English-test fees apply"
- },
- {
-  "id": "australia-national-innovation-visa-858",
-  "title": "Australia National Innovation visa (858): direct PR, arts included",
-  "org": "Australian Department of Home Affairs",
-  "location": "Canberra, Australia",
-  "region": "International",
-  "type": "Accelerator / support",
-  "label": "Graduate schemes & jobs",
-  "focus": [
-   "Visa & residency routes"
-  ],
-  "url": "https://www.migration.qld.gov.au/visa-options/national-innovation-visa",
-  "source": "Queensland Government migration page; agent guides (checked 1 Jan 2027)",
-  "deadline": "",
-  "deadlineNote": "by invitation after an expression of interest; Queensland nominations for 2026-27 due to reopen",
-  "fields": [
-   "PR pathway",
-   "Australia",
-   "arts",
-   "talent visa"
-  ],
-  "found": "2027-01-01",
-  "entryLevel": false,
-  "visaRoute": "Australia National Innovation 858",
-  "cost": "Government fees apply"
  }
 ]
